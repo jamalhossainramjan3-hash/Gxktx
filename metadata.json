@@ -1,0 +1,6 @@
+{
+  "name": "BornoSathi — Bengali Book OCR & Study Archive",
+  "description": "AI-powered Bengali and English PDF book OCR, verbatim question extraction, automatic writer chapter organization, duplicate detection, and competitive exam study platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

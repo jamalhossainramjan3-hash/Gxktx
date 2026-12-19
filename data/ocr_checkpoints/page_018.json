@@ -1,0 +1,114 @@
+{
+  "pdfPage": 18,
+  "printedPages": "৩৪-৩৫",
+  "sectionHeading": "বৈষ্ণব পদাবলি ও মঙ্গলকাব্য",
+  "status": "ok",
+  "reviewNote": "",
+  "questions": [
+    {
+      "questionType": "mcq",
+      "questionText": "বাংলা ভাষার নান্দনিক রূপ সৃষ্টি করে কে?",
+      "options": [
+        "ক) মৌখিকতা",
+        "খ) লিপি ও বর্ণমালা",
+        "গ) অলংকার",
+        "ঘ) জ্ঞানদাস"
+      ],
+      "correctAnswer": "গ) অলংকার",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "বাংলা সাহিত্যের অলংকার কাব্যসৌন্দর্য বৃদ্ধি করে। এটি ব্যাকরণের একটি গুরুত্বপূর্ণ অংশ।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "পরীক্ষায় আসা প্রশ্ন",
+      "literaryWork": "",
+      "examNameYear": "২২তম বিসিএস",
+      "printedPage": "৩৪",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "আব্দুল মজিদের প্রতীক্ষায় প্রহর গণনা নাটকের নাট্যকার কে?",
+      "options": [
+        "ক) মুনীর চৌধুরী",
+        "খ) শওকত ওসমান",
+        "গ) সেলিম আল দীন",
+        "ঘ) সৈয়দ ওয়ালীউল্লাহ"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ ওয়ালীউল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সৈয়দ ওয়ালীউল্লাহ বাংলা সাহিত্যের একজন প্রখ্যাত ঔপন্যাসিক ও নাট্যকার। তার বিখ্যাত নাটক 'বহিপীর' ও 'তরঙ্গভঙ্গ'।",
+      "writerName": "",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "প্রহর গণনা",
+      "examNameYear": "৪২তম বিসিএস",
+      "printedPage": "৩৪",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'নগর পুড়ে দেবালয় কি এড়ায়?'—এর সঠিক অর্থ কোনটি?",
+      "options": [
+        "ক) দুষ্ট মানুষের কার্য",
+        "খ) যার দোষ নেই তার ওপর বিপদ আসে",
+        "গ) সাধারণে ক্ষতি হলে বিশিষ্টেরও ক্ষতি হয়",
+        "ঘ) অতি চালাকের গলায় দড়ি"
+      ],
+      "correctAnswer": "গ) সাধারণে ক্ষতি হলে বিশিষ্টেরও ক্ষতি হয়",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "এটি একটি জনপ্রিয় বাংলা প্রবচন। এর মাধ্যমে ব্যাপক ক্ষয়ক্ষতির সাধারণ রূপ প্রকাশ পায়।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "পরীক্ষায় আসা প্রশ্ন",
+      "literaryWork": "",
+      "examNameYear": "৩০তম বিসিএস",
+      "printedPage": "৩৪",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'জলে যে লবণাক্ততা মায়া তায়'—েমৌলিক কবিতার কবি কে?",
+      "options": [
+        "ক) লোকনাথ ভট্টাচার্য",
+        "খ) আল মাহমুদ",
+        "গ) লিয়াকত হোসেন খোকন",
+        "ঘ) বিনয় মজুমদার"
+      ],
+      "correctAnswer": "ঘ) বিনয় মজুমদার",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "বিনয় মজুমদার আধুনিক বাংলা কবিতার জীবনমুখী ও গণিতমনস্ক কবি। তার বিখ্যাত কাব্যগ্রন্থ 'নক্ষত্রের আলোয়'।",
+      "writerName": "",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "জলে যে লবণাক্ততা মায়া তায়",
+      "examNameYear": "৪০তম বিসিএস",
+      "printedPage": "৩৪",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'দাঁড়াও!' কবিতার কবি কে?",
+      "options": [
+        "ক) শামসুর রাহমান",
+        "খ) আহসান হাবীব",
+        "গ) শক্তি চট্টোপাধ্যায়",
+        "ঘ) নির্মলেন্দু গুণ"
+      ],
+      "correctAnswer": "খ) আহসান হাবীব",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "আহসান হাবীব বাংলা কবিতার একজন খ্যাতনামা আধুনিক কবি। তার অন্যতম কাব্যগ্রন্থ 'রাত্রি শেষ'।",
+      "writerName": "",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "দাঁড়াও!",
+      "examNameYear": "৪০তম বিসিএস",
+      "printedPage": "৩৪",
+      "needsReview": false
+    }
+  ]
+}

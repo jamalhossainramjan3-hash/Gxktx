@@ -1,0 +1,451 @@
+{
+  "pdfPage": 60,
+  "printedPages": "১১৮-১১৯",
+  "sectionHeading": "বাংলা নাটক",
+  "status": "ok",
+  "reviewNote": "",
+  "questions": [
+    {
+      "questionType": "mcq",
+      "questionText": "সংলাপ কী?",
+      "options": [
+        "ক) কোনো ঘোষণা",
+        "খ) বর্ণনা উপস্থাপন",
+        "গ) পাত্র-পাত্রীর ভাব বিনিময়",
+        "ঘ) বক্তৃতা করা",
+        "ঙ) কথা বলা"
+      ],
+      "correctAnswer": "গ) পাত্র-পাত্রীর ভাব বিনিময়",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "নাটকের প্রধান বাহন হলো সংলাপ। সংলাপের মাধ্যমেই চরিত্রের মনস্তত্ত্ব ও নাটকের কাহিনী এগিয়ে যায়।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয় ‘ক’ ইউনিট ১৩-১৪",
+      "printedPage": "১১৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "সাহিত্যের কোন শাখাটি সংলাপ নির্ভর?",
+      "options": [
+        "ক) গল্প",
+        "খ) মহাকাব্য",
+        "গ) নাটক",
+        "ঘ) আত্মজীবনী"
+      ],
+      "correctAnswer": "গ) নাটক",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "নাটক মূলত দৃশ্যকাব্য এবং এটি সম্পূর্ণভাবে সংলাপ বা কথ্য রূপের ওপর নির্ভরশীল। মঞ্চে অভিনীত হওয়ার জন্য নাটকে সংলাপের গুরুত্ব সর্বাধিক।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয় ভর্তিযুক্ত ক’ খলেন ২১-২২",
+      "printedPage": "১১৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "নাটক কি?",
+      "options": [
+        "ক) দৃশ্যকাব্য",
+        "খ) কাব্যনাট্য",
+        "গ) গীতিনাট্য",
+        "ঘ) নৃত্যনাট্য"
+      ],
+      "correctAnswer": "ক) দৃশ্যকাব্য",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "দৃশ্যকাব্যের প্রধান রূপ হলো নাটক। যা মঞ্চে অভিনয়ের মাধ্যমে দর্শকের সামনে উপস্থাপন করা হয়।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "প্রতিরক্ষা মন্ত্রণালয়ের সহকারী পরিচালক -২৩",
+      "printedPage": "১১৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'দি ডিসপাইস' নাটকের বাংলা অনুবাদক কে?",
+      "options": [
+        "ক) হেরাসিম লেবেদেফ",
+        "খ) গোলক দাস",
+        "গ) উইলিয়াম কেরি",
+        "ঘ) জে সি মার্শম্যান"
+      ],
+      "correctAnswer": "ক) হেরাসিম লেবেদেফ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "হেরাসিম লেবেদেফ রুশ দেশের নাগরিক ছিলেন। তিনি ১৭৯৫ সালে কলকাতার বেঙ্গলি থিয়েটারে দুটি নাটক মঞ্চস্থ করেন এবং 'Disguise' নাটকটি বাংলায় অনুবাদ করেন।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "দি ডিসপাইস",
+      "examNameYear": "খাদ্য অধিদপ্তর",
+      "printedPage": "১১৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "বাংলা ভাষায় রচিত প্রথম নাটক কোনটি?",
+      "options": [
+        "ক) কীর্তিবিলাস",
+        "খ) অর্জুনা",
+        "গ) পদ্মাবতী",
+        "ঘ) সিরাজউদ্দৌলা"
+      ],
+      "correctAnswer": "ক) কীর্তিবিলাস",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "তারুচরণ শিকদার রচিত 'ভদ্রার্জুন' (১৮৫২) প্রথম মৌলিক নাটক হিসেবে স্বীকৃত হলেও প্রথম রচিত নাটক হিসেবে যোগেন্দ্রচন্দ্র গুপ্তের 'কীর্তিবিলাস' (১৮৫২) উল্লেখযোগ্য।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "কীর্তিবিলাস",
+      "examNameYear": "শিক্ষা ক্যাডার পরিদর্শক -০৯",
+      "printedPage": "১১৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "প্রথম বিয়োগান্তক নাটক—",
+      "options": [
+        "ক) ভদ্রার্জুন",
+        "খ) কীর্তিবিলাস",
+        "গ) পদ্মাবতী",
+        "ঘ) হরিচন্দ্র"
+      ],
+      "correctAnswer": "খ) কীর্তিবিলাস",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "যোগেন্দ্রচন্দ্র গুপ্ত রচিত 'কীর্তিবিলাস' (১৮৫২) বাংলা সাহিত্যের প্রথম সার্থক ট্রাজেডি বা বিয়োগান্তক নাটক।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "কীর্তিবিলাস",
+      "examNameYear": "প্রশাসন ক্যাডার পরিদর্শক -০৯",
+      "printedPage": "১১৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'প্রতাপ' নাটক লিখেছেন—",
+      "options": [
+        "ক) অমৃতলাল বসু",
+        "খ) গিরিজানাথ আশু ভক্ত",
+        "গ) মুনীর চৌধুরী",
+        "ঘ) বিভূতি ভট্টাচার্য"
+      ],
+      "correctAnswer": "ক) অমৃতলাল বসু",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "অমৃতলাল বসু বিংশ শতাব্দীর প্রথমার্ধের একজন বিখ্যাত নাট্যকার ও অভিনেতা ছিলেন। তিনি অনেক প্রহসন ও ঐতিহাসিক নাটক রচনা করেছেন।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "প্রতাপ",
+      "examNameYear": "প্রাক-প্রাথমিক শিক্ষক নিয়োগ -১৩",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'মুকুলমঞ্জুরী' নাটকের রচয়িতার নাম কী?",
+      "options": [
+        "ক) ভারতচন্দ্র",
+        "খ) মনোহর রায়",
+        "গ) পুরুষ",
+        "ঘ) ডি এল রায়"
+      ],
+      "correctAnswer": "খ) মনোহর রায়",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "'মুকুলমঞ্জুরী' ১৮৯২ সালে প্রকাশিত একটি রোমান্টিক নাটক।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "মুকুলমঞ্জুরী",
+      "examNameYear": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'স্রোতসিনী' কবে রঙ্গালয়ে প্রতিষ্ঠিত হয় এবং কত সালে?",
+      "options": [
+        "ক) ১৮৫৩ সালে",
+        "খ) ১৯০৪ সালে",
+        "গ) ১৯৫৫ সালে",
+        "ঘ) ১৭৯৩ সালে"
+      ],
+      "correctAnswer": "খ) ১৯০৪ সালে",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "রঙ্গালয়ের ইতিহাসে এই প্রশ্নটি বিভিন্ন সময়ে বিভিন্ন পরীক্ষাতে এসেছে।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "বস্ত্র অধিদপ্তর",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "বাংলা মৌলিক নাটকের যাত্রা শুরু হয় কোন নাটকের হাতে?",
+      "options": [
+        "ক) মধুসূদন দত্ত",
+        "খ) দীনবন্ধু মিত্র",
+        "গ) জ্যোতিরিন্দ্রনাথ ঠাকুর",
+        "ঘ) রমেন্দ্র সুন্দর ত্রিবেদী"
+      ],
+      "correctAnswer": "ক) মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "মাইকেল মধুসূদন দত্ত 'শর্মিষ্ঠা' (১৮৫৯) নাটক রচনার মাধ্যমে বাংলা মৌলিক নাটকের ধারা প্রবর্তন করেন।",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "শর্মিষ্ঠা",
+      "examNameYear": "৪৬তম বিসিএস",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "বাংলা মৌলিক নাটকের সূত্রপাত হয় কত সালে?",
+      "options": [
+        "ক) ১৮৪০ সালে",
+        "খ) ১৮৪৬ সালে",
+        "গ) ১৮৫২ সালে",
+        "ঘ) ১৮৫৯ সালে"
+      ],
+      "correctAnswer": "ঘ) ১৮৫৯ সালে",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "মাইকেল মধুসূদন দত্তের 'শর্মিষ্ঠা' নাটকটি ১৮৫৯ সালে প্রকাশিত হয়, যা বাংলা সাহিত্যের প্রথম সার্থক মৌলিক নাটক।",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "শর্মিষ্ঠা",
+      "examNameYear": "প্রাক-প্রাথমিক শিক্ষক নিয়োগ",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "যোগেন্দ্রচন্দ্র গুপ্ত রচিত নাটক কোনটি?",
+      "options": [
+        "ক) ভদ্রার্জুন",
+        "খ) নবনাটক",
+        "গ) কীর্তিবিলাস",
+        "ঘ) পদ্মাবতী"
+      ],
+      "correctAnswer": "গ) কীর্তিবিলাস",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "যোগেন্দ্রচন্দ্র গুপ্ত ১৮৫২ সালে 'কীর্তিবিলাস' নাটকটি রচনা করেন। এটি একটি বিয়োগান্তক বা ট্রাজেডি নাটক।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "কীর্তিবিলাস",
+      "examNameYear": "খাদ্য অধিদপ্তর",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'কুলীনকুলসর্বস্ব' নাটকটি কার লেখা?",
+      "options": [
+        "ক) দীনবন্ধু মিত্র",
+        "খ) মাইকেল মধুসূদন দত্ত",
+        "গ) রামনারায়ণ তর্করত্ন",
+        "ঘ) রবীন্দ্রনাথ ঠাকুর"
+      ],
+      "correctAnswer": "গ) রামনারায়ণ তর্করত্ন",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "'কুলীনকুলসর্বস্ব' (১৮৫৮) রামনারায়ণ তর্করত্ন রচিত একটি সামাজিক নাটক। এটিকে বাংলা সাহিত্যের প্রথম সার্থক সামাজিক নাটক বলা হয়।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "কুলীনকুলসর্বস্ব",
+      "examNameYear": "ডাক বিভাগ",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "বাংলা ভাষায় রচিত প্রথম সামাজিক নাটক—",
+      "options": [
+        "ক) সৎবেনী প্রকাশন",
+        "খ) নীল দর্পণ",
+        "গ) জমিদার দর্পণ",
+        "ঘ) কুলীনকুলসর্বস্ব"
+      ],
+      "correctAnswer": "ঘ) কুলীনকুলসর্বস্ব",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "রামনারায়ণ তর্করত্ন রচিত 'কুলীনকুলসর্বস্ব' নাটকে বহুবিবাহ ও কুলীন প্রথার কুফল ফুটিয়ে তোলা হয়েছে। এটি বাংলা ভাষার প্রথম মৌলিক সামাজিক নাটক।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "কুলীনকুলসর্বস্ব",
+      "examNameYear": "প্রাক-প্রাথমিক শিক্ষক নিয়োগ",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "গিরিশচন্দ্র ঘোষের প্রথম ও শ্রেষ্ঠ বিয়োগান্ত নাটক—",
+      "options": [
+        "ক) প্রফুল্ল",
+        "খ) সিরাজউদ্দৌলা",
+        "গ) বলিদান",
+        "ঘ) হারানিধি"
+      ],
+      "correctAnswer": "ক) প্রফুল্ল",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "গিরিশচন্দ্র ঘোষের 'প্রফুল্ল' (১৮৮৯) ও 'বলিদান' (১৯০৪) বাংলা নাট্যসাহিত্যে সামাজিক ট্রাজেডির শ্রেষ্ঠ নিদর্শন।",
+      "writerName": "গিরিশচন্দ্র ঘোষ",
+      "chapterName": "গিরিশচন্দ্র ঘোষ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "প্রফুল্ল",
+      "examNameYear": "ডাক বিভাগ",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "প্রথম বাংলা নাটক কোথায় মঞ্চস্থ হয়?",
+      "options": [
+        "ক) মহিলা সমিতিতে",
+        "খ) বেঙ্গলি থিয়েটারে",
+        "গ) শিল্পকলা একাডেমিতে",
+        "ঘ) টাউন হলে"
+      ],
+      "correctAnswer": "খ) বেঙ্গলি থিয়েটারে",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "১৭৯৫ সালে রুশ নাট্যকার ও পর্যটক হেরাসিম লেবেদেফ কলকাতার কলুটাকায় 'বেঙ্গলি থিয়েটার' প্রতিষ্ঠা করেন এবং বাংলায় প্রথম নাটক মঞ্চস্থ করেন।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "সমাজসেবা অধিদপ্তর",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "প্রহসন বলতে কি বুঝায়?",
+      "options": [
+        "ক) কমেডি নাটক",
+        "খ) হাস্যরসাত্মক উপদেশমূলক নাটক",
+        "গ) অন্তর্বাস্তব নাটক",
+        "ঘ) সমাজের ত্রুটি নির্দেশক ব্যঙ্গাত্মক নাটক"
+      ],
+      "correctAnswer": "ঘ) সমাজের ত্রুটি নির্দেশক ব্যঙ্গাত্মক নাটক",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "প্রহসন হলো নাটকের একটি লঘু রূপ, যেখানে সমাজের নানা অসঙ্গতি ও ত্রুটিবিচ্যুতি হাস্যরস ও ব্যঙ্গের মাধ্যমে ফুটিয়ে তোলা হয়।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "সমাজসেবা অধিদপ্তর",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "ট্রাজেডি, কমেডি এবং ফার্সের মূল পার্থক্য—",
+      "options": [
+        "ক) জীবনানুভূতির গভীরতায়",
+        "খ) কাহিনীর সংঘাত ও চরিত্র",
+        "গ) ইতিবৃত্তাণে ও সুরুচীতে",
+        "ঘ) ভাষার প্রকাশভঙ্গীতে"
+      ],
+      "correctAnswer": "ক) জীবনানুভূতির গভীরতায়",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "ট্রাজেডিতে জীবনের গভীর ট্র্যাজিক পরিণতি দেখানো হয়, কমেডিতে আনন্দের আমেজ থাকে এবং ফার্স বা প্রহসনে লঘু রস ও ব্যঙ্গ প্রধান থাকে।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "সমবায় অধিদপ্তর",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "বাংলা নাটক মঞ্চায়নে রচনায় ও অনুবাদে কোন বিদেশির নাম প্রথম আসে?",
+      "options": [
+        "ক) হেরাসিম লেবেদেফ",
+        "খ) ডিলেভিয়ে",
+        "গ) উইলিয়াম কেরি",
+        "ঘ) স্যাব মার্কলে"
+      ],
+      "correctAnswer": "ক) হেরাসিম লেবেদেফ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "হেরাসিম লেবেদেফ ১৭৯৫ সালে প্রথম ইউরোপীয় নাট্যকার হিসেবে বাংলায় নাটক অনুবাদ ও মঞ্চায়ন করেন।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "নাটক ও প্রহসনে পার্থক্য —",
+      "options": [
+        "ক) ঘটনায় দ্বন্দ্ব (প্রধান ও গৌণ দ্বন্দ্ব)",
+        "খ) বস্তু নিরূপণ",
+        "গ) সংলাপ",
+        "ঘ) চরিত্র"
+      ],
+      "correctAnswer": "ক) ঘটনায় দ্বন্দ্ব (প্রধান ও গৌণ দ্বন্দ্ব)",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "নাটক ও প্রহসনের মধ্যে মূল পার্থক্য হলো কাহিনীর গভীরতা এবং দ্বন্দ্বের ধরন। নাটকে গভীর জীবনদ্বন্দ্ব থাকে আর প্রহসনে লঘু রসের হাস্যরস থাকে।",
+      "writerName": "",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "printedPage": "১১৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "'সিরাজউদ্দৌলা' নাটকের নাট্যকার?",
+      "options": [
+        "ক) ত্রিভুজেন্দ্রনাথ রায়",
+        "খ) গিরিশচন্দ্র ঘোষ",
+        "গ) নুরুল মোমেন",
+        "ঘ) মুনীর চৌধুরী"
+      ],
+      "correctAnswer": "খ) গিরিশচন্দ্র ঘোষ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "'সিরাজউদ্দৌলা' (১৯০৬) গিরিশচন্দ্র ঘোষ রচিত একটি বিখ্যাত ঐতিহাসিক নাটক। পরবর্তীতে সিকান্দার আবু জাফর ও মুনীর চৌধুরীও এ বিষয়ে নাটক লিখেছেন।",
+      "writerName": "গিরিশচন্দ্র ঘোষ",
+      "chapterName": "গিরিশচন্দ্র ঘোষ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "সিরাজউদ্দৌলা",
+      "examNameYear": "বাংলাদেশ ব্যাংক এডি-২১",
+      "printedPage": "১১৯",
+      "needsReview": false
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "pdfPage": 65,
+  "printedPages": "২২০-২২১",
+  "sectionHeading": "আধুনিক যুগ",
+  "status": "ok",
+  "reviewNote": "",
+  "questions": [
+    {
+      "questionType": "mcq",
+      "questionText": "‘সঙ্বাদী প্রভাকর’ পত্রিকার প্রথম সম্পাদক কে?",
+      "options": [
+        "ক) ঈশ্বরচন্দ্র গুপ্ত",
+        "খ) ভবানীচরণ বন্দ্যোপাধ্যায়",
+        "গ) হরিশচন্দ্র বিদ্যারত্ন",
+        "ঘ) রামমোহন রায়"
+      ],
+      "correctAnswer": "ক) ঈশ্বরচন্দ্র গুপ্ত",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সংবাদ প্রভাকর ১৮৩১ সালে প্রকাশিত একটি গুরুত্বপূর্ণ পত্রিকা। ঈশ্বরচন্দ্র গুপ্ত এর প্রতিষ্ঠাতা ও প্রথম সম্পাদক ছিলেন।",
+      "writerName": "",
+      "chapterName": "পত্রপত্রিকা ও সাহিত্য সমিতি",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সংবাদ প্রভাকর",
+      "examNameYear": "৩৫তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘সোনার তরী’ কবিতার ছন্দের প্রধান বৈশিষ্ট্য কী?",
+      "options": [
+        "ক) মাত্রাবৃত্ত ছন্দ",
+        "খ) স্বরবৃত্ত ছন্দ",
+        "গ) অক্ষরবৃত্ত ছন্দ",
+        "ঘ) মিশ্র কলাবৃত্ত"
+      ],
+      "correctAnswer": "গ) অক্ষরবৃত্ত ছন্দ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সোনার তরী কবিতাটি রবীন্দ্রনাথ ঠাকুরের বিখ্যাত একটি কবিতা। এটি অক্ষরবৃত্ত ছন্দে রচিত।",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "সোনার তরী",
+      "examNameYear": "৩৩তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘আলালের ঘরের দুলাল’ উপন্যাসের রচয়িতা কে?",
+      "options": [
+        "ক) প্যারীচাঁদ মিত্র",
+        "খ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "গ) মীর মশাররফ হোসেন",
+        "ঘ) অক্ষয়কুমার দত্ত"
+      ],
+      "correctAnswer": "ক) প্যারীচাঁদ মিত্র",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "আলালের ঘরের দুলাল বাংলা সাহিত্যের প্রথম সার্থক উপন্যাস। এটি টেকচাঁদ ঠাকুর ছদ্মনামে প্যারীচাঁদ মিত্র রচনা করেন।",
+      "writerName": "",
+      "chapterName": "উপন্যাস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "আলালের ঘরের দুলাল",
+      "examNameYear": "২৬তম বিসিএস; ২৪তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘সবুজপত্র’ পত্রিকা কোন সালে প্রকাশিত হয়?",
+      "options": [
+        "ক) ১৯১৪ সালে",
+        "খ) ১৯২০ সালে",
+        "গ) ১৯২৫ সালে",
+        "ঘ) ১৯৩০ সালে"
+      ],
+      "correctAnswer": "ক) ১৯১৪ সালে",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সবুজপত্র বাংলা সাহিত্যে চলিত রীতির প্রবর্তনে অগ্রণী ভূমিকা পালন করে। এর সম্পাদক ছিলেন প্রমথ চৌধুরী।",
+      "writerName": "",
+      "chapterName": "পত্রপত্রিকা ও সাহিত্য সমিতি",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সবুজপত্র",
+      "examNameYear": "২৭তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘কবর’ নাটকটি কার রচনা?",
+      "options": [
+        "ক) মুনীর চৌধুরী",
+        "খ) শহীদ কাদরী",
+        "গ) সাঈদ আহমেদ",
+        "ঘ) আনোয়ার পাশা"
+      ],
+      "correctAnswer": "ক) মুনীর চৌধুরী",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "কবর নাটকটি ১৯৫২ সালের ভাষা আন্দোলনের প্রেক্ষাপটে রচিত। এটি মুনীর চৌধুরীর একটি বিখ্যাত নাটক।",
+      "writerName": "মুনীর চৌধুরী",
+      "chapterName": "ভাষা আন্দোলনভিত্তিক সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "কবর",
+      "examNameYear": "২১তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘অগ্নিবীণা’ কাব্যগ্রন্থের প্রথম কবিতা কোনটি?",
+      "options": [
+        "ক) প্রলয়োল্লাস",
+        "খ) বিদ্রোহী",
+        "গ) কামাল পাশা",
+        "ঘ) খেয়াপারের তরণী"
+      ],
+      "correctAnswer": "ক) প্রলয়োল্লাস",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "অগ্নিবীণা কাজী নজরুল ইসলামের প্রথম প্রকাশিত কাব্যগ্রন্থ। এর প্রথম কবিতা হলো প্রলয়োল্লাস।",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "অগ্নিবীণা",
+      "examNameYear": "৩২তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘সঞ্চয়িতা’ কোন কবির কবিতার সংকলন?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) জসীমউদ্দীন",
+        "ঘ) সত্যেন্দ্রনাথ দত্ত"
+      ],
+      "correctAnswer": "ক) রবীন্দ্রনাথ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সঞ্চয়িতা রবীন্দ্রনাথ ঠাকুরের নির্বাচিত কবিতার সংকলন। এটি ১৯৩১ সালে প্রকাশিত হয়।",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "সঞ্চয়িতা",
+      "examNameYear": "২৮তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘চাচা কাহিনী’ কার রচনা?",
+      "options": [
+        "ক) সৈয়দ মুজতবা আলী",
+        "খ) আবুল মনসুর আহমদ",
+        "গ) শওকত ওসমান",
+        "ঘ) ইব্রাহীম খাঁ"
+      ],
+      "correctAnswer": "ক) সৈয়দ মুজতবা আলী",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "চাচা কাহিনী সৈয়দ মুজতবা আলীর একটি বিখ্যাত রম্যরচনা। এতে লেখকের ভ্রমণ ও প্রবাস জীবনের রসাত্মক বর্ণনা রয়েছে।",
+      "writerName": "সৈয়দ মুজতবা আলী",
+      "chapterName": "সৈয়দ মুজতবা আলী",
+      "period": "আধুনিক যুগ",
+      "subtopic": "প্রবন্ধ",
+      "literaryWork": "চাচা কাহিনী",
+      "examNameYear": "২৯তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘দারিদ্র্য’ কবিতাটি কাজী নজরুল ইসলামের কোন কাব্যের অন্তর্গত?",
+      "options": [
+        "ক) সিন্ধু-হিন্দোল",
+        "খ) সাম্যবাদী",
+        "গ) চক্রবাক",
+        "ঘ) বিষের বাঁশী"
+      ],
+      "correctAnswer": "খ) সাম্যবাদী",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "দারিদ্র্য কবিতাটি কাজী নজরুল ইসলামের সাম্যবাদী কাব্যগ্রন্থের অন্তর্ভুক্ত। এতে সমাজের নিগৃহীত মানুষের কথা বলা হয়েছে।",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "দারিদ্র্য",
+      "examNameYear": "৩০তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘কোন বিদেশী উপন্যাসের বাংলা অনুবাদ ‘চতুরঙ্গ’?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুরের উপন্যাস",
+        "খ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের উপন্যাস",
+        "গ) শরৎচন্দ্র চট্টোপাধ্যায়ের উপন্যাস",
+        "ঘ) এটি মৌলিক উপন্যাস"
+      ],
+      "correctAnswer": "ঘ) এটি মৌলিক উপন্যাস",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "চতুরঙ্গ রবীন্দ্রনাথ ঠাকুরের একটি বিখ্যাত মনস্তাত্ত্বিক উপন্যাস। এটি কোনো অনূদিত গ্রন্থ নয়, বরং মৌলিক সৃষ্টি।",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চতুরঙ্গ",
+      "examNameYear": "৩১তম বিসিএস",
+      "printedPage": "২২০",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘সংশপ্তক’ উপন্যাসের রচয়িতা কে?",
+      "options": [
+        "ক) শহীদুল্লাহ কায়সার",
+        "খ) শওকত ওসমান",
+        "গ) সৈয়দ ওয়ালীউল্লাহ",
+        "ঘ) রাহাত খান"
+      ],
+      "correctAnswer": "ক) শহীদুল্লাহ কায়সার",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সংশপ্তক শহীদুল্লাহ কায়সারের একটি বিখ্যাত মুক্তিযুদ্ধ ও গ্রামীণ সমাজভিত্তিক উপন্যাস। এর কেন্দ্রীয় চরিত্র লেকু ও রাহেলা।",
+      "writerName": "",
+      "chapterName": "উপন্যাস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "সংশপ্তক",
+      "examNameYear": "৩৪তম বিসিএস",
+      "printedPage": "২২১",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘বিষাদ সিন্ধু’ কার রচনা?",
+      "options": [
+        "ক) মীর মশাররফ হোসেন",
+        "খ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "গ) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "ঘ) কাজী ইমদাদুল হক"
+      ],
+      "correctAnswer": "ক) মীর মশাররফ হোসেন",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "বিষাদ সিন্ধু মীর মশাররফ হোসেনের একটি ঐতিহাসিক উপন্যাসধর্মী রচনা। এটি কারবালার বিষাদময় ঘটনার ওপর ভিত্তি করে রচিত।",
+      "writerName": "",
+      "chapterName": "উপন্যাস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "বিষাদ সিন্ধু",
+      "examNameYear": "৩৬তম বিসিএস",
+      "printedPage": "২২১",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে?",
+      "options": [
+        "ক) মানিক বন্দ্যোপাধ্যায়",
+        "খ) বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+        "গ) তারাশঙ্কর বন্দ্যোপাধ্যায়",
+        "ঘ) শরৎচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "ক) মানিক বন্দ্যোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "পদ্মা নদীর মাঝি মানিক বন্দ্যোপাধ্যায়ের একটি শ্রেষ্ঠ প্রাগৈতিহাসিক ও বাস্তবধর্মী উপন্যাস। এর প্রধান চরিত্র কুবের ও কপিলা।",
+      "writerName": "মানিক বন্দ্যোপাধ্যায়",
+      "chapterName": "মানিক বন্দ্যোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "পদ্মা নদীর মাঝি",
+      "examNameYear": "৩৭তম বিসিএস",
+      "printedPage": "২২১",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘জীবনসংগীত’ কবিতার রচয়িতা কে?",
+      "options": [
+        "ক) হেমচন্দ্র বন্দ্যোপাধ্যায়",
+        "খ) নবীনচন্দ্র সেন",
+        "গ) কায়কোবাদ",
+        "ঘ) বিহারীলাল চক্রবর্তী"
+      ],
+      "correctAnswer": "ক) হেমচন্দ্র বন্দ্যোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "জীবনসংগীত কবিতাটি লংফেলো-র 'A Psalm of Life' কবিতার ভাবানুবাদে হেমচন্দ্র বন্দ্যোপাধ্যায় রচনা করেছেন।",
+      "writerName": "",
+      "chapterName": "কাব্য ও কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "জীবনসংগীত",
+      "examNameYear": "৩৮তম বিসিএস",
+      "printedPage": "২২১",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘লালসালু’ উপন্যাসের লেখক কে?",
+      "options": [
+        "ক) সৈয়দ ওয়ালীউল্লাহ",
+        "খ) শওকত ওসমান",
+        "গ) জহির রায়হান",
+        "ঘ) আবু ইসহাক"
+      ],
+      "correctAnswer": "ক) সৈয়দ ওয়ালীউল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "লালসালু সৈয়দ ওয়ালীউল্লাহর বিখ্যাত সামাজিক উপন্যাস। এটি গ্রামীণ সমাজের গোঁড়ামি ও ধর্মান্ধতার প্রতীকী রূপায়ণ।",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "৩৯তম বিসিএস",
+      "printedPage": "২২১",
+      "needsReview": false
+    }
+  ]
+}

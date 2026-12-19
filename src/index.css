@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Noto Serif Bengali", Georgia, serif;
+  --font-sans: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  --font-serif-bn: "Noto Serif Bengali", Georgia, serif;
+  --font-sans-bn: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  --font-mono-num: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-accent: #0F5C6E;
+  --color-accent-hover: #0B4A59;
+  --color-accent-dark: #2DD4BF;
+}
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: "Noto Serif Bengali", Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth print styles for chapter PDF export */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

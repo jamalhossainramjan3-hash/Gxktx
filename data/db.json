@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T09:16:22.431Z",
+  "activeBookId": "book_oracle_bcs_bengali",
+  "books": [
+    {
+      "id": "book_oracle_bcs_bengali",
+      "title": "ওরাকল বিসিএস — বাংলা সাহিত্য",
+      "fileName": "Document_72__1__c9f21626.pdf",
+      "totalPages": 80,
+      "url": "/assets/aistudio/Document_72__1__c9f21626.pdf",
+      "hasLocalBlob": false,
+      "isSpread": true,
+      "defaultRotation": 0,
+      "uploadedAt": "2026-12-19T09:16:22.431Z",
+      "lastProcessedPage": 0
+    }
+  ],
+  "pages": {},
+  "chapters": [
+    {
+      "id": "ch_general_literature",
+      "bookId": "global",
+      "name": "সাধারণ বাংলা সাহিত্য",
+      "isWriterChapter": false,
+      "aliases": [
+        "General literature",
+        "General Literature",
+        "সাধারণ সাহিত্য",
+        "বাংলা সাহিত্যের ইতিহাস"
+      ],
+      "period": "সকল যুগ",
+      "description": "যে প্রশ্নগুলো কোনো নির্দিষ্ট লেখকের নয়—প্রাচীন ও মধ্যযুগ, ভাষাতত্ত্ব, লিপি, যুগবিভাগ ও সাধারণ সাহিত্য সম্পর্কিত।",
+      "createdAt": "2026-12-19T09:16:22.431Z",
+      "autoCreated": true
+    },
+    {
+      "id": "ch_miscellaneous",
+      "bookId": "global",
+      "name": "বিবিধ ও অন্যান্য",
+      "isWriterChapter": false,
+      "aliases": [
+        "Miscellaneous",
+        "Misc",
+        "বিবিধ",
+        "অন্যান্য"
+      ],
+      "period": "সকল যুগ",
+      "description": "পত্রপত্রিকা, সাহিত্য সমিতি, প্রথম প্রকাশ, পরিভাষা ও বিবিধ প্রশ্ন।",
+      "createdAt": "2026-12-19T09:16:22.431Z",
+      "autoCreated": true
+    }
+  ],
+  "questions": [],
+  "duplicates": [],
+  "mockTests": [],
+  "settings": {
+    "theme": "light",
+    "autoAiExplanation": false,
+    "ocrSpreadMode": true,
+    "ocrScale": 1.8,
+    "defaultRotation": 0,
+    "practiceInstantReveal": false,
+    "mockNegativeMark": 0.5
+  }
+}

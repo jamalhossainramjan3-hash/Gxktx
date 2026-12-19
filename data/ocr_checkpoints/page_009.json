@@ -1,0 +1,219 @@
+{
+  "pdfPage": 9,
+  "printedPages": "১২-১৩",
+  "sectionHeading": "প্রাচীন যুগ ও চর্যাপদ — নৈর্ব্যক্তিক প্রশ্নোত্তর ও চর্যাপদের কবিগণ",
+  "status": "ok",
+  "reviewNote": "উত্তরপত্রের সংখ্যা ও প্রশ্নের ক্রমবিন্যাস স্ক্যান করা পৃষ্ঠায় আংশিকভাবে অস্পষ্ট হওয়ায় কিছু উত্তর যাচাই করার জন্য needsReview=true রাখা হয়েছে।",
+  "questions": [
+    {
+      "questionType": "mcq",
+      "questionText": "বাংলা সাহিত্যের আদি গ্রন্থ চর্যাপদের রচনাকাল—",
+      "options": [
+        "ক) খ্রিষ্টীয় সপ্তম থেকে দশম শতক",
+        "খ) খ্রিষ্টীয় অষ্টম থেকে দ্বাদশ শতক",
+        "গ) নবম থেকে চতুর্দশ শতক",
+        "ঘ) দশম থেকে চতুর্দশ শতক"
+      ],
+      "correctAnswer": "খ) খ্রিষ্টীয় অষ্টম থেকে দ্বাদশ শতক",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "ড. মুহম্মদ শহীদুল্লাহ্‌র মতে চর্যাপদের রচনাকাল ৬৫০-১২০০ খ্রিষ্টাব্দ এবং ড. সুনীতিকুমার চট্টোপাধ্যায়ের মতে ৯৫০-১২০০ খ্রিষ্টাব্দ। এটি বাংলা সাহিত্যের প্রাচীন যুগের একমাত্র লিখিত নিদর্শন।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "দুর্নীতি দমন কমিশন (সহকারী পরিচালক)-১৯",
+      "printedPage": "১২",
+      "needsReview": true
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "কোন মাধ্যমটি চর্যাপদ গ্রন্থের অংশ নয়?",
+      "options": [
+        "ক) রাগ",
+        "খ) তান",
+        "গ) সুর",
+        "ঘ) দোহাকোষ"
+      ],
+      "correctAnswer": "ঘ) দোহাকোষ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "চর্যাপদের পদগুলো বিভিন্ন রাগ, সুর ও তালে গাওয়া হতো। তবে দোহাকোষ হলো সরহপা ও কাহ্নপার রচিত পৃথক তান্ত্রিক বৌদ্ধ গ্রন্থ।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "",
+      "printedPage": "১২",
+      "needsReview": true
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘চর্যাপদ’ কত সালে প্রকাশিত হয়?",
+      "options": [
+        "ক) ১৯০৭",
+        "খ) ১৯০৯",
+        "গ) ১৯১৬",
+        "ঘ) ১৯১৭"
+      ],
+      "correctAnswer": "গ) ১৯১৬",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "হরপ্রসাদ শাস্ত্রী ১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থাগার থেকে চর্যাপদ আবিষ্কার করেন এবং ১৯১৬ সালে বঙ্গীয় সাহিত্য পরিষদ থেকে এটি প্রথম গ্রন্থাকারে প্রকাশ করেন।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "বাংলাদেশ ব্যাংক (অফিসার)-২০",
+      "printedPage": "১২",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘চর্যাপদ’ প্রথম কোথা থেকে প্রকাশিত হয়?",
+      "options": [
+        "ক) বঙ্গীয় সাহিত্য পরিষদ",
+        "খ) এশিয়াটিক সোসাইটি",
+        "গ) ঢাকা বিশ্ববিদ্যালয়",
+        "ঘ) ফ্রেন্ডস ইনস্টিটিউট কলেজ"
+      ],
+      "correctAnswer": "ক) বঙ্গীয় সাহিত্য পরিষদ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "১৯১৬ সালে কলকাতার বঙ্গীয় সাহিত্য পরিষদ থেকে ‘হাজার বছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধগান ও দোহা’ নামে চর্যাপদ প্রকাশিত হয়।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর-২০",
+      "printedPage": "১২",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "বঙ্গীয় সাহিত্য পরিষদ কর্তৃক প্রকাশিত ‘চর্যাপদ’ কে সম্পাদনা করেন?",
+      "options": [
+        "ক) ড. মুহম্মদ শহীদুল্লাহ্",
+        "খ) শ্রী হরপ্রসাদ শাস্ত্রী",
+        "গ) ড. সুনীতিকুমার চট্টোপাধ্যায়",
+        "ঘ) শ্রী রঙ্গলাল ঘোষ"
+      ],
+      "correctAnswer": "খ) শ্রী হরপ্রসাদ শাস্ত্রী",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "মহামহোপাধ্যায় হরপ্রসাদ শাস্ত্রী নেপাল থেকে চর্যাপদ আবিষ্কার ও সম্পাদনা করে বাংলা সাহিত্যের প্রাচীন ইতিহাসকে উন্মোচিত করেন।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "",
+      "printedPage": "১২",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘The Origin and Development of Bengali Language’ গ্রন্থটি রচনা করেছেন—",
+      "options": [
+        "ক) ড. মুহম্মদ শহীদুল্লাহ্",
+        "খ) ড. সুনীতিকুমার চট্টোপাধ্যায়",
+        "গ) হরপ্রসাদ শাস্ত্রী",
+        "ঘ) ম্যাক্স ফ্রিডরিখ"
+      ],
+      "correctAnswer": "খ) ড. সুনীতিকুমার চট্টোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "১৯২৬ সালে প্রকাশিত ড. সুনীতিকুমার চট্টোপাধ্যায়ের এই বিখ্যাত ভাষাতাত্ত্বিক গ্রন্থে (ODBL) চর্যাপদের ভাষা যে বাংলা, তা সর্বপ্রথম বৈজ্ঞানিক পদ্ধতিতে প্রমাণ করা হয়।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "The Origin and Development of Bengali Language",
+      "examNameYear": "",
+      "printedPage": "১২",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "চর্যাপদের ভাষাকে ‘সন্ধ্যা ভাষা’ বলেছেন কে?",
+      "options": [
+        "ক) মুহম্মদ শহীদুল্লাহ্",
+        "খ) সুনীতিকুমার চট্টোপাধ্যায়",
+        "গ) হরপ্রসাদ শাস্ত্রী",
+        "ঘ) বিজয়চন্দ্র মজুমদার"
+      ],
+      "correctAnswer": "গ) হরপ্রসাদ শাস্ত্রী",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "চর্যাপদের ভাষা কিছু বোঝা যায়, কিছু বোঝা যায় না—এমন দ্ব্যর্থবোধক হওয়ায় হরপ্রসাদ শাস্ত্রী একে ‘সন্ধ্যা ভাষা’ বা ‘আলো-আঁধারি ভাষা’ বলেছেন।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়-১৯; জনতা ব্যাংক (সিনিয়র অফিসার)-২০",
+      "printedPage": "১২",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘সান্ধ্যভাষা’ কোন সাহিত্যকর্মের সঙ্গে যুক্ত?",
+      "options": [
+        "ক) চর্যাপদ",
+        "খ) পদাবলি",
+        "গ) মঙ্গলকাব্য",
+        "ঘ) আখ্যান কাব্য"
+      ],
+      "correctAnswer": "ক) চর্যাপদ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "বিসিএস পরীক্ষায় এই প্রশ্নটি বহুবার এসেছে। বৌদ্ধ সহজিয়া সাধকদের গূঢ় তত্ত্বকথা সাধারণ মানুষের কাছে গোপন রাখার জন্য চর্যাপদে সান্ধ্যভাষা ব্যবহার করা হয়েছে।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "পরীক্ষায় আসা প্রশ্ন",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "৪৩তম বিসিএস; ৩৮তম বিসিএস",
+      "printedPage": "১২",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "ড. মুহম্মদ শহীদুল্লাহ্ সম্পাদিত চর্যাপদ বিষয়ক গ্রন্থের নাম কী?",
+      "options": [
+        "ক) Buddhist Mystic Songs",
+        "খ) চর্য্যাগীতিকোষ",
+        "গ) চর্যাপদ",
+        "ঘ) হাজার বছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধগান ও দোহা"
+      ],
+      "correctAnswer": "ক) Buddhist Mystic Songs",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "ড. মুহম্মদ শহীদুল্লাহ্ ১৯৬০ সালে ‘Buddhist Mystic Songs’ নামে চর্যাপদের ইংরেজি অনুবাদ ও সম্পাদনা গ্রন্থ প্রকাশ করেন।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "পরীক্ষায় আসা প্রশ্ন",
+      "literaryWork": "Buddhist Mystic Songs",
+      "examNameYear": "৪১তম বিসিএস",
+      "printedPage": "১২",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘কাহ্নপা’ রচিত চর্যাপদে কয়টি পদ পাওয়া গেছে?",
+      "options": [
+        "ক) ১২টি",
+        "খ) ১৩টি",
+        "গ) ১৪টি",
+        "ঘ) ১৫টি"
+      ],
+      "correctAnswer": "খ) ১৩টি",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "চর্যাপদে সর্বাধিক পদ রচনা করেন কাহ্নপা (১৩টি, এর মধ্যে ২৪নং পদটি খণ্ডিত অবস্থায় পাওয়া যায়নি বলে অনেক ক্ষেত্রে ১২টি উল্লেখ থাকে)।",
+      "writerName": "",
+      "chapterName": "প্রাচীন যুগ ও চর্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "বাংলাদেশ ব্যাংক-২০",
+      "printedPage": "১২",
+      "needsReview": false
+    }
+  ]
+}

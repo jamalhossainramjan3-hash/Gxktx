@@ -1,0 +1,178 @@
+{
+  "pdfPage": 30,
+  "printedPages": "৬৮-৬৯",
+  "sectionHeading": "সৈয়দ আলাওল",
+  "status": "ok",
+  "reviewNote": "",
+  "questions": [
+    {
+      "questionType": "mcq",
+      "questionText": "‘চন্দ্রমতী’ কী?",
+      "options": [
+        "ক) পেন্টেকাস্টাল জেনারেলের রূপসিমে মেঠাল ক্রমপারতীর (তুলনা অসম্ভব)-২০",
+        "খ) কাব্য",
+        "গ) নাটক",
+        "ঘ) পদাবলি",
+        "ঙ) পালানান"
+      ],
+      "correctAnswer": "খ) কাব্য",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "চন্দ্রমতী সৈয়দ আলাওলের একটি গুরুত্বপূর্ণ কাব্যগ্রন্থ। এটি ফারসি কাব্য অবলম্বনে রচিত।",
+      "writerName": "আলাওল",
+      "chapterName": "অনুবাদ সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চন্দ্রমতী",
+      "examNameYear": "পেন্টেকাস্টাল জেনারেলের রূপসিমে মেঠাল ক্রমপারতীর (তুলনা অসম্ভব)-২০",
+      "printedPage": "৬৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "‘সপ্তপয়মনা’ কাব্য কার রচনা?",
+      "options": [
+        "ক) দৌলত কাজী",
+        "গ) কোরেসী",
+        "খ) কবি মর্দন",
+        "ঘ) মাপন ঠাকুর"
+      ],
+      "correctAnswer": "ঘ) মাপন ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সপ্তপয়মনা মধ্যযুগের বাংলা সাহিত্যের একটি উল্লেখযোগ্য কাব্য। এটি বিভিন্ন মুসলিম কবিদের দ্বারা অনূদিত বা রচিত হয়েছে।",
+      "writerName": "",
+      "chapterName": "অনুবাদ সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সপ্তপয়মনা",
+      "examNameYear": "প্রাক্কলন অধিদপ্তর সহকারী পরিচালক-১১",
+      "printedPage": "৬৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "নিচের কোন জন মধ্যযুগের কবি নন?",
+      "options": [
+        "ক) কায়কোবাদ",
+        "গ) মাপন ঠাকুর",
+        "খ) আলাওল",
+        "ঘ) জ্ঞানদাস"
+      ],
+      "correctAnswer": "ক) কায়কোবাদ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "কায়কোবাদ আধুনিক যুগের একজন বিখ্যাত কবি, তাঁর বিখ্যাত মহাকাব্য 'মহাশ্মশান'। অন্যদিকে আলাওল, মাপন ঠাকুর ও জ্ঞানদাস মধ্যযুগের কবি।",
+      "writerName": "কায়কোবাদ",
+      "chapterName": "সাধারণ বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "মহাশ্মশান",
+      "examNameYear": "রূপালী ব্যাংক লি. অফিসার-১৫",
+      "printedPage": "৬৮",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "মহকবি আলাওল কোন যুগের কবি?",
+      "options": [
+        "ক) প্রাচীন যুগ",
+        "গ) মধ্য যুগ",
+        "খ) আদি মধ্য যুগ",
+        "ঘ) আধুনিক যুগ"
+      ],
+      "correctAnswer": "গ) মধ্য যুগ",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "আলাওল সপ্তদশ শতকের মধ্যযুগের শ্রেষ্ঠ মুসলিম কবি। তিনি রোমান্টিক প্রণয়োপাখ্যান ধারার অন্যতম প্রধান কবি।",
+      "writerName": "আলাওল",
+      "chapterName": "অনুবাদ সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "বাংলাদেশী পল্লী উন্নয়ন একাডেমী এর সহকারী পরিচালক-২০",
+      "printedPage": "৬৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "আলাওল কোন শতাব্দীর কবি?",
+      "options": [
+        "ক) ষোড়শ শতক",
+        "গ) পঞ্চদশ শতক",
+        "ঘ) সপ্তদশ শতক",
+        "ঙ) ষোড়শ"
+      ],
+      "correctAnswer": "ঘ) সপ্তদশ শতক",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "সৈয়দ আলাওল সপ্তদশ শতকের কবি। আরাকান রাজসভায় তিনি অত্যন্ত মর্যাদাপূর্ণ স্থান লাভ করেছিলেন।",
+      "writerName": "আলাওল",
+      "chapterName": "অনুবাদ সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "৪৬তম বিসিএস; বাংলাদেশ পর্যটন করপোরেশন-২০",
+      "printedPage": "৬৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "কবি আলাওলের সময়কাল-",
+      "options": [
+        "ক) ষোড়শ শতক",
+        "গ) পঞ্চদশ শতক",
+        "খ) সপ্তদশ শতক",
+        "ঘ) অষ্টাদশ শতক"
+      ],
+      "correctAnswer": "খ) সপ্তদশ শতক",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "আলাওলের জন্ম আনুমানিক ১৬০৭ সালে এবং মৃত্যু ১৬৮০ সালে, যা সপ্তদশ শতকের অন্তর্ভুক্ত।",
+      "writerName": "আলাওল",
+      "chapterName": "অনুবাদ সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "রাজশাহী বিশ্ববিদ্যালয় (লোকপ্রশাসন): ১৩-১৪",
+      "printedPage": "৬৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "মধ্যযুগের সবচেয়ে উল্লেখযোগ্য মুসলমান কবি কে?",
+      "options": [
+        "ক) নাসির মাহমুদ",
+        "গ) সৈয়দ সুলতান",
+        "খ) আলাওল",
+        "ঘ) শাহ মোহাম্মদ গরীবউল্লাহ"
+      ],
+      "correctAnswer": "খ) আলাওল",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "মধ্যযুগের মুসলমান কবিদের মধ্যে সৈয়দ আলাওল তাঁর পাণ্ডিত্য ও কাব্যপ্রতিভার জন্য সর্বশ্রেষ্ঠ হিসেবে স্বীকৃত। তাঁর 'পদ্মাবতী' অমর সৃষ্টি।",
+      "writerName": "আলাওল",
+      "chapterName": "অনুবাদ সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "পরিবেশ/ডাক্তারহেন্ট অফিসারের-২২",
+      "printedPage": "৬৯",
+      "needsReview": false
+    },
+    {
+      "questionType": "mcq",
+      "questionText": "কোন দুজন আরাকান রাজসভার কবি?",
+      "options": [
+        "ক) সৈয়দ সুলতান ও মুহাম্মদ কবি",
+        "খ) মহকবি আলাওল ও দৌলত কাজী",
+        "গ) কাণীরাম দাস ও মহকবি আলাওল",
+        "ঘ) মহকবি আলাওল ও সৈয়দ সুলতান"
+      ],
+      "correctAnswer": "খ) মহকবি আলাওল ও দৌলত কাজী",
+      "originalExplanation": "Explanation not available",
+      "aiExplanation": "আরাকান রাজসভা মধ্যযুগের বাংলা সাহিত্যের অন্যতম প্রধান কেন্দ্র ছিল। দৌলত কাজী ও আলাওল উভয়েই এই রাজসভার পৃষ্ঠপোষকতা লাভ করেছিলেন।",
+      "writerName": "আলাওল",
+      "chapterName": "অনুবাদ সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "সৈফুলমুলক-বদিউজ্জামান",
+      "examNameYear": "বোর্ড অব সার্টিফাইড-২০১",
+      "printedPage": "৬৯",
+      "needsReview": false
+    }
+  ]
+}
