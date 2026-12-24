@@ -1,0 +1,62 @@
+{
+  "part": 1,
+  "pdfPage": 41,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৭৭",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "বাংলা মুদ্রাকরের জনক বলা হয় কাকে?",
+      "options": [
+        "ক) জেমস হিকি",
+        "খ) চার্লস উইলকিনস",
+        "গ) উইলিয়াম কেরি",
+        "ঘ) পঞ্চানন কর্মকার"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "বাংলাদেশে প্রথম ছাপাখানা কোন সালে স্থাপিত হয়?",
+      "options": [
+        "ক) ১৮৪৭ সালে",
+        "খ) ১৮৫৩ সালে",
+        "গ) ১৮৫৯ সালে",
+        "ঘ) ১৮৬১ সালে"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    }
+  ],
+  "written": [
+    {
+      "num": "",
+      "questionText": "বাংলাদেশের প্রথম কোথায় ও কবে ছাপাখানা প্রতিষ্ঠিত হয়েছিল?",
+      "printedAnswer": "১৮৪৭ সালে রংপুরে 'বার্তাৰহ যন্ত্র' নামে বাংলাদেশের প্রথম ছাপাখানা প্রতিষ্ঠিত হয়। এরপর ১৮৬০ সালে ঢাকা থেকে 'বাংলা প্রেস' নামক ছাপাখানা প্রতিষ্ঠিত হয়, যা দীনেশ চন্দ্র সেনের নীলদর্পণ মুদ্রণের জন্য ব্যবহৃত হয়।",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    }
+  ],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

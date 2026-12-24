@@ -1,0 +1,410 @@
+{
+  "part": 1,
+  "pdfPage": 31,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৫৬",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ১. (গ) মধ্য যুগ ২. (গ) সপ্তদশ শতক ৩. (গ) সপ্তদশ শতক, ৪. (ঘ) আলাওল ৫. (খ) মহাকবি আলাওল ও দৌলত কাজী ৬. (ক) আলাওলে ৭. (ঘ) আরাকান রাজসভার, ৮. (গ) রোসাঙ্গ, ৯. (খ) চট্টগ্রামের জোবরা,",
+  "mcqs": [
+    {
+      "num": "৬.",
+      "questionText": "আরাকান রাজসভার কবিদের মধ্যে শ্রেষ্ঠ হলেন",
+      "options": [
+        "ক) আলাওল",
+        "খ) কোরেশী মাগন ঠাকুর",
+        "গ) শেখ মর্দন",
+        "ঘ) দৌলত কাজী"
+      ],
+      "correctAnswer": "ক) আলাওল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "বাংলাদেশ রেলওয়ে উপ-সহকারী প্রকৌশলী-'০৮"
+    },
+    {
+      "num": "৭.",
+      "questionText": "কবি আলাওল কোন রাজসভার কবি ছিলেন?",
+      "options": [
+        "ক) দিল্লীর",
+        "খ) হোসেন শাহীর",
+        "গ) ফরিদপুর রাজসভার",
+        "ঘ) আরাকান রাজসভার"
+      ],
+      "correctAnswer": "ঘ) আরাকান রাজসভার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "বিআরইবি লাইনম্যান-'২৫; কারিগরি শিক্ষা অধিদপ্তরের ক্যাশ সরকার, অফিস সহায়ক-'২৪"
+    },
+    {
+      "num": "৮.",
+      "questionText": "কবি আলাওল কোন রাজ দরবারের কবি ছিলেন?",
+      "options": [
+        "ক) ত্রিপুরা",
+        "খ) দিল্লী",
+        "গ) রোসাঙ্গ",
+        "ঘ) মুর্শিদাবাদ"
+      ],
+      "correctAnswer": "গ) রোসাঙ্গ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "সাধারণ বীমা কর্পোরেশনের উচ্চমান সহকারী-'২৩"
+    },
+    {
+      "num": "৯.",
+      "questionText": "কবি আলাওলের জন্মস্থান কোথায়?",
+      "options": [
+        "ক) ফরিদপুরের সুরেশ্বর",
+        "খ) চট্টগ্রামের জোবরা",
+        "গ) চট্টগ্রামের পটিয়া",
+        "ঘ) বার্মার আরাকান"
+      ],
+      "correctAnswer": "খ) চট্টগ্রামের জোবরা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "২৯তম বিসিএস"
+    },
+    {
+      "num": "১০.",
+      "questionText": "রোসাঙ্গ রাজসভার পৃষ্ঠপোষকতায় রচিত হয়েছে-",
+      "options": [
+        "ক) পদ্মাবতী",
+        "খ) চন্দ্রাবতী",
+        "গ) কাজল রেখা",
+        "ঘ) কঙ্ক ও লীলা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "পিএসসির ইন্সট্রাক্টর ও ওয়ার্ক সুপার-'২৩"
+    },
+    {
+      "num": "১১.",
+      "questionText": "মধ্যযুগের কাব্য কোনটি?",
+      "options": [
+        "ক) খোয়াবনামা",
+        "খ) পদ্মাবতী",
+        "গ) গুহদাহ",
+        "ঘ) মহাশ্মশান"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়ে ব্যক্তিগত কর্মকর্তা-'২৪"
+    },
+    {
+      "num": "১২.",
+      "questionText": "‘পদ্মাবতী’ কাব্যগ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) ভারতচন্দ্র",
+        "খ) আলাওল",
+        "গ) সৈয়দ হামজা",
+        "ঘ) আব্দুল হাকিম"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "সড়ক পরিবহন ও সেতু মন্ত্রণালয়ের উপসহকারী প্রকৌশলী (যান্ত্রিক)-'২২"
+    },
+    {
+      "num": "১৩.",
+      "questionText": "কবি আলাওল এর ‘পদ্মাবতী’ কোন গ্রন্থ থেকে অনূদিত?",
+      "options": [
+        "ক) পদুমাবৎ",
+        "খ) মৈনাসত",
+        "গ) মধুমালত",
+        "ঘ) হফতইবতী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়ে সুপারিনটেনডেন্ট-'২৪; দি সিকিউরিটি প্রিন্টিং কর্পোরেশন লি.; সহকারী ব্যবস্থাপক-'২৩"
+    },
+    {
+      "num": "১৪.",
+      "questionText": "মহাকবি আলাওল রচিত কাব্য-",
+      "options": [
+        "ক) চন্দ্রাবতী",
+        "খ) পদ্মাবতী",
+        "গ) মধুমালতী",
+        "ঘ) লাইলী মজনু"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "৪৫তম বিসিএস; উপজেলা/থানা শিক্ষা অফিসার-'১০"
+    },
+    {
+      "num": "১৫.",
+      "questionText": "পদ্মাবতী একটি -",
+      "options": [
+        "ক) অনুবাদ গ্রন্থ",
+        "খ) মৌলিক গ্রন্থ",
+        "গ) ভ্রমণ কাহিনী",
+        "ঘ) কোনোটিই নয়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "কর্মসংস্থান ব্যাংক সহকারী অফিসার (ক্যাশ)-'২১"
+    },
+    {
+      "num": "১৬.",
+      "questionText": "হিন্দি ‘পদুমাবৎ’ অবলম্বনে ‘পদ্মাবতী’ রচনা করেন",
+      "options": [
+        "ক) বাহরাম খান",
+        "খ) সৈয়দ সুলতান",
+        "গ) আলাওল",
+        "ঘ) মাগন ঠাকুর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "১৭তম বিসিএস; সহ. প্রকৌশলী (এলজিইডি)-'০৭"
+    },
+    {
+      "num": "১৭.",
+      "questionText": "কবি আলাওলের প্রথম রচনা-",
+      "options": [
+        "ক) সতী ময়না",
+        "খ) পদ্মাবতী",
+        "গ) সয়ফুলমুলক বদিউজ্জামান",
+        "ঘ) গুলে বকাওলী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "বাংলাদেশ রেলওয়ের উপ সহকারী প্রকৌশলী-'০৮"
+    },
+    {
+      "num": "১৮.",
+      "questionText": "কোন গ্রন্থখানি রোমান্টিক প্রণয়োপাখ্যান?",
+      "options": [
+        "ক) রামচরিত",
+        "খ) কীচকবধ",
+        "গ) পদ্মাবতী",
+        "ঘ) ভাগবতী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "ডাক অধিদপ্তরের এক্সিকিউটিভ-"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "‘পদ্মাবতী’ কাব্যখানা মহাকবি আলাওল কোন ভাষা থেকে বাংলা ভাষায় অনুবাদ করেন?",
+      "options": [
+        "ক) আরবি",
+        "খ) ফারসি",
+        "গ) উর্দু",
+        "ঘ) হিন্দি"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক-'১৮"
+    },
+    {
+      "num": "২০.",
+      "questionText": "কার কাব্য অবলম্বনে আলাওল পদ্মাবতী কাব্য রচনা করেন?",
+      "options": [
+        "ক) মনঝন",
+        "খ) সাধন",
+        "গ) সাবিরিদ খান",
+        "ঘ) মালিক মুহাম্মদ জায়সী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": ""
+    },
+    {
+      "num": "২১.",
+      "questionText": "আলাওলের ‘পদ্মাবতী’ পুঁথি সম্পাদনা করেছেন-",
+      "options": [
+        "ক) ড. আহমদ শরীফ",
+        "খ) আব্দুল করিম সাহিত্যবিশারদ",
+        "গ) ড. মুহম্মদ এনামুল হক",
+        "ঘ) ড. সুকুমার সেন"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "যুব উন্নয়ন অধিদপ্তরের সহকারী পরিচালক-'৯৯"
+    },
+    {
+      "num": "২২.",
+      "questionText": "‘তাম্বুল রাতুল হইল অধর পরশে’ - পঙক্তিটির রচয়িতা -",
+      "options": [
+        "ক) শাহ মুহম্মদ সগীর",
+        "খ) আলাওল",
+        "গ) কোরেশী মাগন ঠাকুর",
+        "ঘ) মুহম্মদ কবীর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "বিভিন্ন মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-'১৮"
+    },
+    {
+      "num": "২৩.",
+      "questionText": "‘তাম্বুল রাতুল হইল অধর পরশে।’ - অর্থ কী?",
+      "options": [
+        "ক) ঠোঁটের পরশে পান লাল হল",
+        "খ) পানের পরশে ঠোঁট লাল হল",
+        "গ) অস্তাচলগামী সূর্যের আভায় মুখ রক্তিম দেখা গেল",
+        "ঘ) অস্তাচলগামী সূর্য ও মুখ একই রকম লাল হয়ে গেল"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "৩৫তম বিসিএস"
+    },
+    {
+      "num": "২৪.",
+      "questionText": "তাম্বুল শব্দের অর্থ-",
+      "options": [
+        "ক) পান",
+        "খ) ঠোঁট",
+        "গ) কপাল",
+        "ঘ) গাল"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "সহকারী রাজস্ব কর্মকর্তা-'১৫"
+    },
+    {
+      "num": "২৫.",
+      "questionText": "‘পুষ্প শয্যা ভেদ তুলি বিচিত্র বসন’-এর পরের লাইন-",
+      "options": [
+        "ক) কাফুর কস্তুরী যাবক সৌরভ",
+        "খ) দম্পতির চিত্তে চেতন অনুভব",
+        "গ) অতি দীর্ঘ সুখ নিশি পলকে পোহায়",
+        "ঘ) উরে উরে এক হেলে শীত নিবারণ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "রাজশাহী বিশ্ববিদ্যালয় (চ ইউনিট): ১৬-১৭"
+    },
+    {
+      "num": "২৬.",
+      "questionText": "‘নবীন খঞ্জন দেখি বঢ়ই কৌতুক। উপজিত যামিনী দম্পতি মনে সুখ।’ কবিতাংশটি কোন কবিতার অংশ?",
+      "options": [
+        "ক) জীবন-বন্দনা",
+        "খ) তাহারেই পড়ে মনে",
+        "গ) ঋতুবর্ণন",
+        "ঘ) সুখ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "ইসলামী বিশ্ববিদ্যালয় (খ ইউনিট): ১৭-১৮"
+    },
+    {
+      "num": "২৭.",
+      "questionText": "কোন কাব্যে আলাওল ব্যক্তিগত জীবনের কথা লিখেছেন?",
+      "options": [
+        "ক) পদ্মাবতী",
+        "খ) হপ্তপয়কর",
+        "গ) সিকান্দরনামা",
+        "ঘ) তোফা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আলাওল",
+      "chapterName": "আলাওল",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পদ্মাবতী",
+      "examNameYear": "৪৭তম বিসিএস"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

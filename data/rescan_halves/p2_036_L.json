@@ -1,0 +1,230 @@
+{
+  "part": 2,
+  "pdfPage": 36,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২২৬",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ১১. ক) কাব্যনাটক ১২. খ) সৈয়দ শামসুল হক ১৩. গ) নূরলদীনের সারা জীবন ১৪. ঘ) সৈয়দ শামসুল হকের নূরলদীনের সারা জীবন নাটকের নূরলদীন, ১৫. ক) নূরলদীনের সারা জীবন, ১৬. খ) ১৯৮৩ এর কৃষক আন্দোলন উত্তরপত্র: ২১. ঘ) সৈয়দ শামসুল হক, ২২. খ) সৈয়দ শামসুল হক, ২৩. ঘ) সৈয়দ শামসুল হক, ২৪. ঘ) সৈয়দ শামসুল হক ২৫. গ) গণনায়ক, ২৬. খ) সৈয়দ শামসুল হক উত্তরপত্র: ১৭. ঘ) সৈয়দ শামসুল হক, ১৮. ক) আমার পরিচয়, ১৯. গ) সৈয়দ শামসুল হক, ২০. ঘ) সৈয়দ শামসুল হক",
+  "mcqs": [
+    {
+      "num": "১৫.",
+      "questionText": "কাব্যনাটক কোনটি?",
+      "options": [
+        "ক) ইবলিশ",
+        "খ) এখনও ক্রীতদাস",
+        "গ) জডিস ও বিবিধ বেলুন",
+        "ঘ) নূরলদীনের সারা জীবন"
+      ],
+      "correctAnswer": "ক) কাব্যনাটক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "নূরলদীনের সারা জীবন",
+      "examNameYear": "বাংলাদেশ রেলওয়ে সাব এসিস্ট্যান্ট ইঞ্জিনিয়ার-’২৪"
+    },
+    {
+      "num": "১৬.",
+      "questionText": "'নূরলদীনের সারা জীবন' কাব্যনাটকে সৈয়দ শামসুল হক কোন বিষয়বস্তু তুলে ধরেছেন?",
+      "options": [
+        "ক) ১৭৮৩ এর কৃষক আন্দোলন",
+        "খ) ১৮৫৭ এর সিপাহী বিদ্রোহ",
+        "গ) ১৯০৫ এর বঙ্গভঙ্গ",
+        "ঘ) ১৯৪৭ এর দেশ বিভাগ"
+      ],
+      "correctAnswer": "খ) ১৯৮৩ এর কৃষক আন্দোলন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "নূরলদীনের সারা জীবন",
+      "examNameYear": "পঞ্চম বাংলাদেশ জুডিশিয়াল সার্ভিস-’২২; ১৭তম বিসিএস-’২২"
+    },
+    {
+      "num": "২৪.",
+      "questionText": "মুক্তিযুদ্ধভিত্তিক উপন্যাস নিষিদ্ধ লোবান এর রচয়িতা কে?",
+      "options": [
+        "ক) আমজাদ হোসেন",
+        "খ) হুমায়ূন আহমেদ",
+        "গ) শওকত ওসমান",
+        "ঘ) সৈয়দ শামসুল হক"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "নিষিদ্ধ লোবান",
+      "examNameYear": "গ্রামীণ ব্যাংক: শিক্ষানবিশ অফিসার-’২৫; এলজিইডি কমিউনিটি অর্গানাইজার-’২৩"
+    },
+    {
+      "num": "২৫.",
+      "questionText": "সৈয়দ শামসুল হক রচিত নাটক কোনটি?",
+      "options": [
+        "ক) কালবেলা",
+        "খ) গণনায়ক",
+        "গ) এখনও ক্রীতদাস",
+        "ঘ) ঢাকা"
+      ],
+      "correctAnswer": "গ) গণনায়ক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "গণনায়ক",
+      "examNameYear": "অধিদপ্তর প্রশিক্ষণ কর্মকর্তা-’২২"
+    },
+    {
+      "num": "২৬.",
+      "questionText": "'আমি জন্মগ্রহণ করিনি' কবিতার কবি কে?",
+      "options": [
+        "ক) সৈয়দ শামসুল হক",
+        "খ) নির্মলেন্দু গুণ",
+        "গ) আবু জাফর ওবায়দুল্লাহ",
+        "ঘ) অসীম সাহা"
+      ],
+      "correctAnswer": "খ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "আমি জন্মগ্রহণ করিনি",
+      "examNameYear": "ডাক অধিদপ্তর উপজেলা পোস্টমাস্টার-’২৪"
+    },
+    {
+      "num": "১৭.",
+      "questionText": "'আমার পরিচয়' কার লেখা?",
+      "options": [
+        "ক) শামসুর রাহমান",
+        "খ) সৈয়দ শামসুল হক",
+        "গ) রফিক আজাদ",
+        "ঘ) হাসান হাফিজুর রহমান"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "আমার পরিচয়",
+      "examNameYear": "দুর্যোগ ব্যবস্থাপনা অধিদপ্তর সহকারী পরিচালক-২০২০"
+    },
+    {
+      "num": "১৮.",
+      "questionText": "'পরিচয়ে আমি বাঙালি, আমার আছে ইতিহাস গর্বের।' এটি কোন কবিতার চরণ?",
+      "options": [
+        "ক) পরিচয়",
+        "খ) আমার পরিচয়",
+        "গ) আমি বাঙালি",
+        "ঘ) বাংলা ভাষা"
+      ],
+      "correctAnswer": "ক) আমার পরিচয়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "আমার পরিচয়",
+      "examNameYear": "বিপিএসসি: সিনিয়র স্টাফ নার্স-’২৪"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "'যখন আমার জনকের নাম শেখ মুজিবুর রহমান', -পঙক্তিটি কোন কবির রচনা?",
+      "options": [
+        "ক) দ্বিজেন্দ্রলাল রায়",
+        "খ) অতুল প্রসাদ সেন",
+        "গ) সৈয়দ শামসুল হক",
+        "ঘ) নির্মলেন্দু গুণ"
+      ],
+      "correctAnswer": "গ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "সৈয়দ শামসুল হক",
+      "examNameYear": "সিনিয়র স্টাফ নার্স (ব্যক্তিগত)-’১৭"
+    },
+    {
+      "num": "২০.",
+      "questionText": "'আমি যে এসেছি জয় বাংলার বজ্রকণ্ঠ থেকে' - কবিতার চরণটি কার লেখা?",
+      "options": [
+        "ক) নির্মলেন্দু গুণ",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) শামসুর রাহমান",
+        "ঘ) সৈয়দ শামসুল হক"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "সৈয়দ শামসুল হক",
+      "examNameYear": "সমবায় অধিদপ্তর মাঠ সহকারী-’১৮"
+    },
+    {
+      "num": "২১.",
+      "questionText": "'আনন্দের মৃত্যু' গল্পগ্রন্থটির রচয়িতা হচ্ছেন-",
+      "options": [
+        "ক) সৈয়দ মুজতবা আলী",
+        "খ) সৈয়দ আলী আহসান",
+        "গ) সৈয়দ মঞ্জুরুল হক",
+        "ঘ) সৈয়দ শামসুল হক"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "আনন্দের মৃত্যু",
+      "examNameYear": "তথ্য ও যোগাযোগ প্রযুক্তি বিভাগের অধীনে সহকারী প্রোগ্রামার-’১৭"
+    },
+    {
+      "num": "২২.",
+      "questionText": "'সীমানা ছাড়িয়ে' উপন্যাসটির রচয়িতা -",
+      "options": [
+        "ক) জহির রায়হান",
+        "খ) সৈয়দ শামসুল হক",
+        "গ) আনিস চৌধুরী",
+        "ঘ) দাউদ হায়দার"
+      ],
+      "correctAnswer": "খ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "সীমানা ছাড়িয়ে",
+      "examNameYear": "প্রাথমিক প্রধান শিক্ষক-’১২"
+    },
+    {
+      "num": "২৩.",
+      "questionText": "'পরানের গহীন ভিতর' কাব্যর কবি কে?",
+      "options": [
+        "ক) অসীম সাহা",
+        "খ) অরুণ বসু",
+        "গ) আবু জাফর ওবায়দুল্লাহ",
+        "ঘ) সৈয়দ শামসুল হক"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ শামসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ শামসুল হক",
+      "chapterName": "সৈয়দ শামসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "পরানের গহীন ভিতর",
+      "examNameYear": "৪১তম বিসিএস; দুর্নীতি দমন কমিশনে পরিদর্শক-’১৩"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

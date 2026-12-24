@@ -1,0 +1,338 @@
+{
+  "part": 2,
+  "pdfPage": 80,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৫২৩",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১৮. (গ) সাময়িকপত্র, ১৯. (ঘ) প্রমথ চৌধুরী, ২০. (গ) ১৯১৪ সালে, ২১. (খ) প্রথম বিশ্বযুদ্ধ শুরুর বছর, ২২. (ঘ) সবুজপত্র, উত্তরপত্র: ২৩. (গ) ১৯২৩ সালে, ২৪. (ঘ) দীনেশ রঞ্জন দাশ, ২৫. -, ২৬. (ঘ) সাত বছর, ২৭. (ঘ) ১৯৩০ সালে, ২৮. (ঘ) এঁরা প্রত্যেকেই",
+  "mcqs": [
+    {
+      "num": "১৮.",
+      "questionText": "'বঙ্গদর্শন' পত্রিকা কোন সালে প্রথম প্রকাশিত হয়?",
+      "options": [
+        "ক) ১৮৬৫",
+        "খ) ১৮৭২",
+        "গ) ১৮৭৫",
+        "ঘ) ১৮৮১"
+      ],
+      "correctAnswer": "খ) ১৮৭২",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বঙ্গদর্শন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "বঙ্গদর্শন",
+      "examNameYear": "১৩তম বিসিএস; পিএসসি-এর সহকারী পরিচালক-'১৩"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "বঙ্গ দর্শন সাহিত্য পত্রিকার সম্পাদক কে ছিলেন?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) প্যারীচাঁদ মিত্র",
+        "গ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "ঘ) প্রমথ চৌধুরী"
+      ],
+      "correctAnswer": "গ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বঙ্গদর্শন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "বঙ্গদর্শন",
+      "examNameYear": "২৫তম বিসিএস; বাংলাদেশ রেলওয়ে সাব এ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার-'১৪; ডিজি'র ব্যক্তিগত সহকারী-'২০"
+    },
+    {
+      "num": "১৬.",
+      "questionText": "'ভারতী' পত্রিকা কে সম্পাদনা করতেন?",
+      "options": [
+        "ক) নিরুপমা দেবী",
+        "খ) কামিনী রায়",
+        "গ) স্বর্ণকুমারী দেবী",
+        "ঘ) মানকুমারী বসু"
+      ],
+      "correctAnswer": "গ) স্বর্ণকুমারী দেবী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ভারতী",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ভারতী",
+      "examNameYear": "উপজেলা/থানা সহকারী শিক্ষা অফিসার-'১২"
+    },
+    {
+      "num": "১৭.",
+      "questionText": "'ভারতী' পত্রিকার সম্পাদকের নাম কী?",
+      "options": [
+        "ক) ঈশ্বরগুপ্ত",
+        "খ) দেবেন্দ্রনাথ ঠাকুর",
+        "গ) দ্বিজেন্দ্রনাথ ঠাকুর",
+        "ঘ) বঙ্কিমচন্দ্র"
+      ],
+      "correctAnswer": "গ) দ্বিজেন্দ্রনাথ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ভারতী",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ভারতী",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৮.",
+      "questionText": "'সবুজপত্র' কী?",
+      "options": [
+        "ক) উপন্যাস",
+        "খ) নাটক",
+        "গ) গদ্য সংকলন",
+        "ঘ) সাময়িকপত্র"
+      ],
+      "correctAnswer": "ঘ) সাময়িকপত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সবুজপত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সবুজপত্র",
+      "examNameYear": "বাংলাদেশ বিমান কর্পোরেশনের গ্রাউন্ড সার্ভিস অ্যাসিস্ট্যান্ট-'২০"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "সবুজপত্র পত্রিকার সম্পাদক কে?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) শেখ ফজলুল করিম",
+        "গ) প্রমথ চৌধুরী",
+        "ঘ) মোহাম্মদ নাসির উদ্দিন"
+      ],
+      "correctAnswer": "গ) প্রমথ চৌধুরী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সবুজপত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সবুজপত্র",
+      "examNameYear": "৪২তম বিসিএস; প্রেসিডেন্ট এর কার্যালয় সহকারী প্রটোকল অফিসার (নন ক্যাডার)-'২৪; সিনিয়র স্টাফ নার্স-'২০"
+    },
+    {
+      "num": "২০.",
+      "questionText": "সবুজপত্র প্রকাশিত হয় কত সালে?",
+      "options": [
+        "ক) ১৯০৯ সালে",
+        "খ) ১৯১০ সালে",
+        "গ) ১৯১৪ সালে",
+        "ঘ) ১৯২১ সালে"
+      ],
+      "correctAnswer": "গ) ১৯১৪ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সবুজপত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সবুজপত্র",
+      "examNameYear": "৩৮তম বিসিএস; মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের অধীন মহিলা বিষয়ক কর্মকর্তা-'১৮"
+    },
+    {
+      "num": "২১.",
+      "questionText": "বিশ্বের আলোচিত কোন ঘটনার সময় 'সবুজপত্র' প্রকাশিত হয়?",
+      "options": [
+        "ক) রবীন্দ্রনাথের নোবেল প্রাপ্তির বছর",
+        "খ) প্রথম বিশ্বযুদ্ধ শুরুর বছর",
+        "গ) দ্বিতীয় বিশ্বযুদ্ধ শেষের বছর",
+        "ঘ) মধুসূদনের ধর্মান্তরিত হওয়ার বছর"
+      ],
+      "correctAnswer": "খ) প্রথম বিশ্বযুদ্ধ শুরুর বছর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সবুজপত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সবুজপত্র",
+      "examNameYear": ""
+    },
+    {
+      "num": "২২.",
+      "questionText": "বাংলা সাহিত্যে চলিত রীতি প্রচলনে অগ্রণী ভূমিকা পালন করে কোন পত্রিকা?",
+      "options": [
+        "ক) সংবাদ প্রভাকর",
+        "খ) বঙ্গদর্শন",
+        "গ) সবুজপত্র",
+        "ঘ) কালি ও কলম"
+      ],
+      "correctAnswer": "গ) সবুজপত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সবুজপত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সবুজপত্র",
+      "examNameYear": "সমাজসেবা অফিসার (সমাজকল্যাণ মন্ত্রণালয়) নিয়োগ-'১০"
+    },
+    {
+      "num": "২৩.",
+      "questionText": "বাংলা সাহিত্যের অন্যতম বিশিষ্ট পত্রিকা 'কল্লোল' কত সালে প্রথম প্রকাশিত হয়?",
+      "options": [
+        "ক) ১৯২৩ সালে",
+        "খ) ১৯২৪ সালে",
+        "গ) ১৯২৭ সালে",
+        "ঘ) ১৯২৯ সালে"
+      ],
+      "correctAnswer": "ক) ১৯২৩ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "কল্লোল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "কল্লোল",
+      "examNameYear": "৩৩তম বিসিএস; বিভিন্ন মন্ত্রণালয়ের প্রশাসনিক ও ব্যক্তিগত কর্মকর্তা-'১৮"
+    },
+    {
+      "num": "২৪.",
+      "questionText": "'কল্লোল' সাহিত্য পত্রিকার সম্পাদক-",
+      "options": [
+        "ক) সাব এ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার-'২৪; বাংলাদেশ রেলওয়ে-এর সহকারী স্টেশন মাস্টার-'২২",
+        "খ) বুদ্ধদেব বসু",
+        "গ) সজনীকান্ত দাস",
+        "ঘ) দীনেশ রঞ্জন দাশ"
+      ],
+      "correctAnswer": "ঘ) দীনেশ রঞ্জন দাশ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "কল্লোল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "কল্লোল",
+      "examNameYear": "৩৩তম বিসিএস; বাংলাদেশ রেলওয়ে-এর সহকারী স্টেশন মাস্টার-'২২"
+    },
+    {
+      "num": "২৫.",
+      "questionText": "কল্লোল যুগের কবি কে ছিলেন?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) জীবনানন্দ দাশ",
+        "গ) শ্যামুর রহমান",
+        "ঘ) সুকান্ত ভট্টাচার্য"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "ব্যাখ্যা: জীবনানন্দ দাশ ও কাজী নজরুল ইসলাম উভয়ই 'কল্লোল' যুগের কবি। 'কল্লোল' পত্রিকায় জীবনানন্দ দাশের ১২টি এবং কাজী নজরুল ইসলামের ২৯টি কবিতা প্রকাশিত হয়েছিল।",
+      "writerName": "",
+      "chapterName": "কল্লোল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "কল্লোল",
+      "examNameYear": "সদস্য অধিযাচন (জাতীয় রাজস্ব পরিষদ)-'১০"
+    },
+    {
+      "num": "২৬.",
+      "questionText": "'কল্লোল' পত্রিকাটি কত বছর চলমান ছিল?",
+      "options": [
+        "ক) সাত বছর",
+        "খ) আট বছর",
+        "গ) নয় বছর",
+        "ঘ) দশ বছর"
+      ],
+      "correctAnswer": "ক) সাত বছর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "কল্লোল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "কল্লোল",
+      "examNameYear": ""
+    },
+    {
+      "num": "২৭.",
+      "questionText": "'কল্লোল' পত্রিকা কত সালে বন্ধ হয়ে যায়?",
+      "options": [
+        "ক) ১৯২৯ সালে",
+        "খ) ১৯৩০ সালে",
+        "গ) ১৯২০ সালে",
+        "ঘ) ১৯২৭ সালে"
+      ],
+      "correctAnswer": "খ) ১৯৩০ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "কল্লোল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "কল্লোল",
+      "examNameYear": ""
+    },
+    {
+      "num": "২৮.",
+      "questionText": "'কল্লোল' পত্রিকার সাথে সংশ্লিষ্ট ছিলেন-",
+      "options": [
+        "ক) অচিন্ত্যকুমার সেনগুপ্ত",
+        "খ) মানিক বন্দ্যোপাধ্যায়",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) এঁরা প্রত্যেকেই"
+      ],
+      "correctAnswer": "ঘ) এঁরা প্রত্যেকেই",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "কল্লোল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "কল্লোল",
+      "examNameYear": ""
+    },
+    {
+      "num": "২৯.",
+      "questionText": "কাজী নজরুল ইসলাম সম্পাদিত পত্রিকা-",
+      "options": [
+        "ক) অগ্নিবীণা",
+        "খ) ধূমকেতু",
+        "গ) বঙ্গবাণী",
+        "ঘ) বঙ্গদর্শন"
+      ],
+      "correctAnswer": "খ) ধূমকেতু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "ধূমকেতু ও লাঙল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ধূমকেতু",
+      "examNameYear": "২৮তম বিসিএস; বিপিএসসির ইনস্ট্রাক্টর টেকনিক্যাল-'২৩"
+    },
+    {
+      "num": "৩০.",
+      "questionText": "'লাঙল' পত্রিকার সম্পাদক কে?",
+      "options": [
+        "ক) মোজাম্মেল হক",
+        "খ) মোহাম্মদ নাসির উদ্দিন",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) মোহাম্মদ আকরম খাঁ"
+      ],
+      "correctAnswer": "গ) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "ধূমকেতু ও লাঙল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "লাঙল",
+      "examNameYear": "উপসহকারী প্রকৌশলী (বিটিডি)-'১১"
+    },
+    {
+      "num": "৩১.",
+      "questionText": "'আয় চলে আয়, রে ধূমকেতু, আঁধারে বাঁধ অগ্নিসেতু'। 'ধূমকেতু' পত্রিকা সম্পর্কে এই উক্তিটি কোন লেখকের?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "গ) কাজী মোতাহার হোসেন",
+        "ঘ) রবীন্দ্রনাথ ঠাকুর"
+      ],
+      "correctAnswer": "ঘ) রবীন্দ্রনাথ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "ধূমকেতু ও লাঙল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "ধূমকেতু",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

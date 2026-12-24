@@ -1,0 +1,68 @@
+{
+  "part": 2,
+  "pdfPage": 71,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৮",
+  "heading": "বিজ্ঞানবিষয়ক রচনা",
+  "answerKeyRaw": "",
+  "mcqs": [
+    {
+      "num": "৪১.",
+      "questionText": "কোন বইটি বঙ্গবন্ধু শেখ মুজিবুর রহমানের লেখা নয়?",
+      "options": [
+        "ক) অসমাপ্ত আত্মজীবনী",
+        "খ) কারাগারের রোজনামচা",
+        "গ) আমার দেখা নয়াচীন",
+        "ঘ) কোনোটিই নয়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শেখ মুজিবুর রহমান",
+      "chapterName": "সাহিত্যকর্ম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "অসমাপ্ত আত্মজীবনী; কারাগারের রোজনামচা; আমার দেখা নয়াচীন",
+      "examNameYear": "বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প কর্পোরেশন (বিসিক) প্রমোশন অফিসার-'২০"
+    },
+    {
+      "num": "৪২.",
+      "questionText": "‘আমার দেখা নয়াচীন’ কার রচনা থেকে উদ্ধৃত হয়েছে?",
+      "options": [
+        "ক) আমার কিছু কথা",
+        "খ) আমার কিছু কথা, ৪২",
+        "গ) আমার দেখা নয়াচীন",
+        "ঘ) রাজবন্দীর জবানবন্দী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শেখ মুজিবুর রহমান",
+      "chapterName": "সাহিত্যকর্ম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "আমার দেখা নয়াচীন",
+      "examNameYear": "সমর দপ্ত ও ক্যান্টনমেন্ট অধিদপ্তর; জুনিয়র শিক্ষক-'২৪"
+    },
+    {
+      "num": "৪৩.",
+      "questionText": "নিচের কোন গ্রন্থটি বঙ্গবন্ধু কর্তৃক রচিত নয়? (সঠিক পরিবর্তন)",
+      "options": [
+        "ক) অসমাপ্ত আত্মজীবনী",
+        "খ) আমার দেখা নয়াচীন",
+        "গ) কারাগারের রোজনামচা",
+        "ঘ) আমার দেখা রাজনীতির পঞ্চাশ বছর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শেখ মুজিবুর রহমান",
+      "chapterName": "সাহিত্যকর্ম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "অসমাপ্ত আত্মজীবনী; আমার দেখা নয়াচীন; কারাগারের রোজনামচা; আমার দেখা রাজনীতির পঞ্চাশ বছর",
+      "examNameYear": "সেতু মন্ত্রণালয়ের উপসহকারী প্রকৌশলী (যান্ত্রিক)-'২২"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

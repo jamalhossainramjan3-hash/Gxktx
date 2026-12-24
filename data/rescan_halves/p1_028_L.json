@@ -1,0 +1,104 @@
+{
+  "part": 1,
+  "pdfPage": 28,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩০",
+  "heading": "ওরাকল বিসিএস — বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. খ) দৌলত উজির বাহরাম খান ২. ক) সৌদি আরব, ৩. খ) চট্টগ্রাম, ৪. ঘ) জমিদার নিজাম শাহ সুর ৫. ঘ) চট্টগ্রাম। উত্তরপত্র: ১. গ) সাবিরিদ খান। উত্তরপত্র: ১. ঘ) মুহম্মদ কবীর,",
+  "mcqs": [
+    {
+      "num": "৩.",
+      "questionText": "দৌলত উজির বাহরাম খানের জন্মস্থান -",
+      "options": [
+        "ক) নোয়াখালী",
+        "খ) চট্টগ্রাম",
+        "গ) আরাকান",
+        "ঘ) ফরিদপুর"
+      ],
+      "correctAnswer": "খ) চট্টগ্রাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দৌলত উজির বাহরাম খান",
+      "chapterName": "দৌলত উজির বাহরাম খান",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "সহকারী রাজস্ব কর্মকর্তা-১২"
+    },
+    {
+      "num": "৪.",
+      "questionText": "দৌলত উজির বাহরাম খান সাহিত্য সৃষ্টিতে কার পৃষ্ঠপোষকতা লাভ করেন?",
+      "options": [
+        "ক) সুলতান গিয়াসউদ্দিন আজম শাহ",
+        "খ) কোরেশী মাগন ঠাকুর",
+        "গ) সুলতান বরবক শাহ",
+        "ঘ) জমিদার নিজাম শাহ সুর"
+      ],
+      "correctAnswer": "ঘ) জমিদার নিজাম শাহ সুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দৌলত উজির বাহরাম খান",
+      "chapterName": "দৌলত উজির বাহরাম খান",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "৪৩তম বিসিএস লিখিত"
+    },
+    {
+      "num": "৫.",
+      "questionText": "দৌলত উজির বাহরাম খান কোন অঞ্চলের অধিবাসী ছিলেন?",
+      "options": [
+        "ক) ফরিদপুর",
+        "খ) সিলেট",
+        "গ) কৃষ্ণনগর",
+        "ঘ) চট্টগ্রাম"
+      ],
+      "correctAnswer": "ঘ) চট্টগ্রাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দৌলত উজির বাহরাম খান",
+      "chapterName": "দৌলত উজির বাহরাম খান",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "৩৮তম বিসিএস"
+    },
+    {
+      "num": "১.",
+      "questionText": "'রসুল বিজয়'-এর রচয়িতা কে?",
+      "options": [
+        "ক) শাহ মুহম্মদ সগীর",
+        "খ) মোজাম্মেল হক",
+        "গ) সাবিরিদ খান",
+        "ঘ) ফকীর গরীবুল্লাহ"
+      ],
+      "correctAnswer": "গ) সাবিরিদ খান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সাবিরিদ খান",
+      "chapterName": "শাহ বারিদ খান / সাবিরিদ খান",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "রসুল বিজয়",
+      "examNameYear": ""
+    },
+    {
+      "num": "১.",
+      "questionText": "মধু মালতী কাব্যগ্রন্থের কবি হলেন -",
+      "options": [
+        "ক) শাহ গরীবুল্লাহ",
+        "খ) সৈয়দ সুলতান",
+        "গ) জেনুদ্দিন",
+        "ঘ) মুহম্মদ কবীর"
+      ],
+      "correctAnswer": "ঘ) মুহম্মদ কবীর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মুহম্মদ কবীর",
+      "chapterName": "মুহম্মদ কবীর",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মধু মালতী",
+      "examNameYear": "সরকারি মাধ্যমিক সহকারী শিক্ষক-১৯"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,373 @@
+{
+  "part": 2,
+  "pdfPage": 29,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২০২",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ১. ঙ সৈয়দ ওয়ালীউল্লাহ ২. খ লালসালু ৩. গ লালসালু ৪. ঙ ১৯৮৫ ৫. গ তানভীর মোকাম্মেল ৬. ঙ গ্রাম বাংলার সমাজের অশিক্ষা-কুশিক্ষা ৭. ঙ সৈয়দ ওয়ালীউল্লাহ ৮. খ লালসালু ৯. গ লালসালু ১০. খ আক্কাসের ১১. খ মাজেদা ১২. ঙ লালসালু ১৩. গ নোয়াখালী, উত্তরপত্র: ১৪. খ সৈয়দ ওয়ালীউল্লাহ ১৫. ক উপন্যাস ১৬. খ সৈয়দ ওয়ালীউল্লাহ ১৭. গ কাঁদো নদী কাঁদো ১৮. ঙ কাঁদো নদী কাঁদো",
+  "mcqs": [
+    {
+      "num": "৬",
+      "questionText": "'লালসালু' উপন্যাসের উপজীব্য হলো-",
+      "options": [
+        "ক) গ্রাম বাংলার সমাজের অশিক্ষা-কুশিক্ষা",
+        "খ) চাষী জীবনের করুণ চিত্র",
+        "গ) হাওড় অঞ্চলের মানুষের দুঃখের জীবন",
+        "ঘ) কৃষক সমাজের সংগ্রামশীল জীবন"
+      ],
+      "correctAnswer": "ক) গ্রাম বাংলার সমাজের অশিক্ষা-কুশিক্ষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "উপজেলা মহিলা ও শিশু বিষয়ক কর্মকর্তা-০৭"
+    },
+    {
+      "num": "৭",
+      "questionText": "বাংলা উপন্যাস সাহিত্যে 'মজিদ' চরিত্রটি কোন ঔপন্যাসিকের সৃষ্টি?",
+      "options": [
+        "ক) মানিক বন্দ্যোপাধ্যায়",
+        "খ) আবু ইসহাক",
+        "গ) হুমায়ূন আহমেদ",
+        "ঘ) সৈয়দ ওয়ালীউল্লাহ"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ ওয়ালীউল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "বাংলাদেশ টেলিভিশন-এর উপসহকারী প্রকৌশলী (১০ম গ্রেড)-'২০"
+    },
+    {
+      "num": "৮",
+      "questionText": "'মজিদ' কোন উপন্যাসের চরিত্র?",
+      "options": [
+        "ক) নদী বক্ষে",
+        "খ) লালসালু",
+        "গ) চাঁদের অমাবস্যা",
+        "ঘ) দুই সৈনিক"
+      ],
+      "correctAnswer": "খ) লালসালু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "স্বাস্থ্য মন্ত্রণালয় মিডওয়াইফ-'১৭"
+    },
+    {
+      "num": "৯",
+      "questionText": "বিদ্রোহী বালিকা বধূ জমিলা কোন উপন্যাসের চরিত্র?",
+      "options": [
+        "ক) অপু সংসার",
+        "খ) গাভী বৃত্তান্ত",
+        "গ) লালসালু",
+        "ঘ) চাঁদের অমাবস্যা"
+      ],
+      "correctAnswer": "গ) লালসালু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক (ভেদা)-'১৪; সহ পরিচালক (শ্রম ও কর্মসংস্থান দপ্তর)-'০৭"
+    },
+    {
+      "num": "১০",
+      "questionText": "'ঠগ-পীরের পানি পড়ায় কি কোন কাম হয়?\" - লালসালু উপন্যাসে এ উক্তি কার?",
+      "options": [
+        "ক) ধলা মিয়ার",
+        "খ) আক্কাসের",
+        "গ) তাহেরের",
+        "ঘ) খালেক ব্যাপারীর"
+      ],
+      "correctAnswer": "খ) আক্কাসের",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা অধিদপ্তর প্রদর্শক-০৪"
+    },
+    {
+      "num": "১১",
+      "questionText": "'লালসালু' উপন্যাসের চরিত্র নয় কোনটি?",
+      "options": [
+        "ক) জমিলা",
+        "খ) মাজেদা",
+        "গ) মজিদ",
+        "ঘ) আমেনা"
+      ],
+      "correctAnswer": "খ) মাজেদা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "দুর্নীতি দমন কমিশন (দুদক)-এর কোট পরিদর্শক-'২২"
+    },
+    {
+      "num": "১২",
+      "questionText": "'মোদাসের পীর' চরিত্রটি কোন গ্রন্থে পাওয়া যায়?",
+      "options": [
+        "ক) বহিপীর",
+        "খ) তরঙ্গভঙ্গ",
+        "গ) নীল দর্পণ",
+        "ঘ) লালসালু"
+      ],
+      "correctAnswer": "ঘ) লালসালু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "বিপিএসসি (পুলিশ হাসপাতাল) সিনিয়র স্টাফ নার্স-'২৪"
+    },
+    {
+      "num": "১৩",
+      "questionText": "'লালসালু' উপন্যাসে কোন অঞ্চলের জীবনচিত্র প্রতিফলিত হয়েছে?",
+      "options": [
+        "ক) চট্টগ্রাম",
+        "খ) সিলেট",
+        "গ) নোয়াখালী",
+        "ঘ) ময়মনসিংহ"
+      ],
+      "correctAnswer": "গ) নোয়াখালী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "লালসালু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "লালসালু",
+      "examNameYear": "নির্বাচন কমিশন স্টোর কিপার-'২৩"
+    },
+    {
+      "num": "১৪",
+      "questionText": "বাংলাদেশের চেতনার প্রবাহরীতির উপন্যাস কে লিখেছেন?",
+      "options": [
+        "ক) জহির রায়হান",
+        "খ) সৈয়দ ওয়ালীউল্লাহ",
+        "গ) শওকত ওসমান",
+        "ঘ) কায়েস আহমদ"
+      ],
+      "correctAnswer": "খ) সৈয়দ ওয়ালীউল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কাঁদো নদী কাঁদো",
+      "examNameYear": "কারা তত্ত্বাবধায়ক (স্বরাষ্ট্র মন্ত্রণালয়)-'১৩"
+    },
+    {
+      "num": "১৫",
+      "questionText": "'কাঁদো নদী কাঁদো' নিম্নর কোনটি?",
+      "options": [
+        "ক) উপন্যাস",
+        "খ) গল্পগ্রন্থ",
+        "গ) নাটক"
+      ],
+      "correctAnswer": "ক) উপন্যাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কাঁদো নদী কাঁদো",
+      "examNameYear": "স্বাস্থ্য সহকারী-'১০"
+    },
+    {
+      "num": "১৬",
+      "questionText": "'কাঁদো নদী কাঁদো' উপন্যাসটি কে লিখেছেন?",
+      "options": [
+        "ক) হুমায়ূন আহমেদ",
+        "খ) সৈয়দ ওয়ালীউল্লাহ",
+        "গ) রশিদ করিম",
+        "ঘ) আবুল ফজল"
+      ],
+      "correctAnswer": "খ) সৈয়দ ওয়ালীউল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কাঁদো নদী কাঁদো",
+      "examNameYear": "রেলওয়ে সাব অ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার-'২৪; প্রাথমিক সহকারী শিক্ষক-'২৪"
+    },
+    {
+      "num": "১৭",
+      "questionText": "সৈয়দ ওয়ালীউল্লাহ রচিত উপন্যাস কোনটি?",
+      "options": [
+        "ক) নয়নচারা",
+        "খ) উজানে মৃত্যু",
+        "গ) কাঁদো নদী কাঁদো",
+        "ঘ) সুড়ঙ্গ"
+      ],
+      "correctAnswer": "গ) কাঁদো নদী কাঁদো",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কাঁদো নদী কাঁদো",
+      "examNameYear": "ফিল্ড অফিসার-'২০; ডাক অধিদপ্তরের বিভিন্ন ওভারশিয়ার-'১৮"
+    },
+    {
+      "num": "১৮",
+      "questionText": "'অস্তিত্ববাদী' উপন্যাস কোনটি?",
+      "options": [
+        "ক) ঈশ্বরের প্রতিদ্বন্দ্বী",
+        "খ) সংকট সংকীৰ্ত্তন",
+        "গ) সূর্য দীঘল বাড়ি",
+        "ঘ) কাঁদো নদী কাঁদো"
+      ],
+      "correctAnswer": "ঘ) কাঁদো নদী কাঁদো",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কাঁদো নদী কাঁদো",
+      "examNameYear": "স্থানীয় সরকার মন্ত্রণালয়ের সহকারী প্রকৌশলী-'১৬"
+    },
+    {
+      "num": "১৯",
+      "questionText": "'চাঁদের অমাবস্যা' কী জাতীয় গ্রন্থ?",
+      "options": [
+        "ক) বিজ্ঞান বিষয়ক",
+        "খ) কাব্য",
+        "গ) উপন্যাস",
+        "ঘ) নাটক"
+      ],
+      "correctAnswer": "গ) উপন্যাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "চাঁদের অমাবস্যা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চাঁদের অমাবস্যা",
+      "examNameYear": "সাঁটলিপি এডজুট্যান্ট (স্বরাষ্ট্র মন্ত্রণালয়)-'১৩"
+    },
+    {
+      "num": "২০",
+      "questionText": "সৈয়দ ওয়ালীউল্লাহ 'চাঁদের অমাবস্যা' উপন্যাসে কোন জীবনদর্শনের রূপায়ন ঘটেছে?",
+      "options": [
+        "ক) মার্কসবাদ",
+        "খ) বাস্তববাদ",
+        "গ) অস্তিত্ববাদ",
+        "ঘ) পরাবাস্তববাদ"
+      ],
+      "correctAnswer": "গ) অস্তিত্ববাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "চাঁদের অমাবস্যা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চাঁদের অমাবস্যা",
+      "examNameYear": "৪৭তম বিসিএস"
+    },
+    {
+      "num": "২১",
+      "questionText": "সৈয়দ ওয়ালীউল্লাহ রচিত উপন্যাস কোনটি?",
+      "options": [
+        "ক) চাঁদের অমাবস্যা",
+        "খ) খোয়াবনামা",
+        "গ) কাশফনের কন্যা",
+        "ঘ) জননী"
+      ],
+      "correctAnswer": "ক) চাঁদের অমাবস্যা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "চাঁদের অমাবস্যা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চাঁদের অমাবস্যা",
+      "examNameYear": "বাংলাদেশ রেলওয়ে পয়েটম্যান-'২৪; প্রেসিডেন্ট এর কার্যালয়: সহকারী প্রটোকল অফিসার-'২৪"
+    },
+    {
+      "num": "২২",
+      "questionText": "'চাঁদের অমাবস্যা' কোন শ্রেণির উপন্যাস?",
+      "options": [
+        "ক) মনঃসমীক্ষামূলক",
+        "খ) রূপক",
+        "গ) সামাজিক",
+        "ঘ) আত্মজীবনীমূলক"
+      ],
+      "correctAnswer": "ক) মনঃসমীক্ষামূলক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "চাঁদের অমাবস্যা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চাঁদের অমাবস্যা",
+      "examNameYear": "সহকারী রাজস্ব কর্মকর্তা-'১৫; সহকারী পরিচালক (পাসপোর্ট এন্ড ইমিগ্রেশন)-'০৭"
+    },
+    {
+      "num": "২৩",
+      "questionText": "'চাঁদের অমাবস্যা' উপন্যাসটির রচয়িতা কে?",
+      "options": [
+        "ক) সৈয়দ মুজতবা আলী",
+        "খ) সৈয়দ ওয়ালীউল্লাহ",
+        "গ) শওকত ওসমান",
+        "ঘ) সেলিনা হোসেন"
+      ],
+      "correctAnswer": "খ) সৈয়দ ওয়ালীউল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "চাঁদের অমাবস্যা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চাঁদের অমাবস্যা",
+      "examNameYear": "বিআরটিএ’র মোটরযান পরিদর্শক-'২০; বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন-এর হিসাব সহকারী-'১৭"
+    },
+    {
+      "num": "২৪",
+      "questionText": "'চাঁদের অমাবস্যা' উপন্যাসের যুবক-শিক্ষকের নাম-",
+      "options": [
+        "ক) আবদুল কাদের",
+        "খ) খতিব মিয়া",
+        "গ) আক্কাস আলী",
+        "ঘ) আরেফ আলী"
+      ],
+      "correctAnswer": "ঘ) আরেফ আলী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "চাঁদের অমাবস্যা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চাঁদের অমাবস্যা",
+      "examNameYear": "৪৪তম বিসিএস"
+    },
+    {
+      "num": "২৫",
+      "questionText": "সৈয়দ ওয়ালীউল্লাহ 'চাঁদের অমাবস্যা' উপন্যাসের নায়ক-",
+      "options": [
+        "ক) মুহাম্মদ মুস্তাফা",
+        "খ) আরেফ আলী",
+        "গ) মজিদ",
+        "ঘ) কাদের"
+      ],
+      "correctAnswer": "খ) আরেফ আলী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "চাঁদের অমাবস্যা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চাঁদের অমাবস্যা",
+      "examNameYear": "কারিগরি শিক্ষা অধিদপ্তর: জুনিয়র ইন্সট্রাক্টর-'২৩"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

@@ -1,0 +1,158 @@
+{
+  "part": 2,
+  "pdfPage": 60,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৯৪",
+  "heading": "কিছু গুরুত্বপূর্ণ নৈর্ব্যক্তিক প্রশ্নোত্তর",
+  "answerKeyRaw": "১. গ ২. ক ৩. ক ৪. গ ৫. ঘ ৬. ক ৭. খ ৮. গ",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "‘জন্মেছি বাংলায় আমি’ ও ‘নাগরিক কবি’র কবিতা’র রচয়িতা কে?",
+      "options": [
+        "ক) মহাদেব সাহা",
+        "খ) হুমায়ুন আজাদ",
+        "গ) নাঈম রহমান",
+        "ঘ) নাঈম রহমান"
+      ],
+      "correctAnswer": "গ) নাঈম রহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "নাঈম রহমান",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "জন্মেছি বাংলায় আমি; নাগরিক কবির কবিতা",
+      "examNameYear": "সহকারী কম্পোজার (কৃষিবিভাগ-০১)"
+    },
+    {
+      "num": "২",
+      "questionText": "‘শূন্য ঝুঁকে আর না ঝুঁকে থাক বসত’— এ পঙক্তিটি কার?",
+      "options": [
+        "ক) নির্মলেন্দু গুণ",
+        "খ) সুবোধ সরকার",
+        "গ) অকাল কুষ্মাণ্ড",
+        "ঘ) আবুল কাসেম"
+      ],
+      "correctAnswer": "ক) নির্মলেন্দু গুণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "নির্মলেন্দু গুণ",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "",
+      "examNameYear": "উপ-পরিচালক মৎস্য অধিদপ্তর (মৎস্য-১৮); জনসংযোগ কর্মকর্তা (কৃষি-১৬)"
+    },
+    {
+      "num": "৩",
+      "questionText": "‘আমি ভালোবাসি, তুমি?‘-বাক্যটি কার রচনা?",
+      "options": [
+        "ক) নাঈম রহমান",
+        "খ) নাঈম রহমান",
+        "গ) নাঈম রহমান",
+        "ঘ) নাঈম রহমান"
+      ],
+      "correctAnswer": "ক) নাঈম রহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "নাঈম রহমান",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "আমি ভালোবাসি, তুমি?",
+      "examNameYear": "মৎস্য অধিদপ্তর-০৭"
+    },
+    {
+      "num": "৪",
+      "questionText": " ‘জাতীয় পতাকা’ নামক নাটকটি কার?",
+      "options": [
+        "ক) আবু জাফর",
+        "খ) আবুল হাসান",
+        "গ) রুদ্র মুহাম্মদ শহিদুল্লাহ",
+        "ঘ) জয়দেব সাহা"
+      ],
+      "correctAnswer": "গ) রুদ্র মুহাম্মদ শহিদুল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রুদ্র মুহাম্মদ শহিদুল্লাহ",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "জাতীয় পতাকা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫",
+      "questionText": "গল্পের মাধ্যমে একজন কবির নাম -",
+      "options": [
+        "ক) রুদ্র মুহাম্মদ শহিদুল্লাহ",
+        "খ) জয়দেব সাহা",
+        "গ) রফিক রফিক",
+        "ঘ) মানিক বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "ক) রুদ্র মুহাম্মদ শহিদুল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রুদ্র মুহাম্মদ শহিদুল্লাহ",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "উপজেলা সমাজসেবা অফিসার-০৮"
+    },
+    {
+      "num": "৬",
+      "questionText": "‘সূর্য থেকে রক্তাভ’ কাব্যগ্রন্থের কবি কে?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) বাশঁরী জাহাঙ্গীর",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) মানিক বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "ক) রবীন্দ্রনাথ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "সূর্য থেকে রক্তাভ",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭",
+      "questionText": "বারো ললিতে ‘অন্ধকার’ নাটক বলা হয়?",
+      "options": [
+        "ক) গোলাম কিবরিয়া",
+        "খ) আবুল কাশেম",
+        "গ) মানিক বন্দ্যোপাধ্যায়",
+        "ঘ) মানিক বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "খ) আবুল কাশেম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল কাশেম",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "অন্ধকার",
+      "examNameYear": "তথ্য কর্মকর্তা-১০"
+    },
+    {
+      "num": "৮",
+      "questionText": "ভিন্নভাবে পরিচিত সাহিত্যিক কে?",
+      "options": [
+        "ক) জন শৌকত",
+        "খ) জন সাহাকে",
+        "গ) জন সাংবাদিককে",
+        "ঘ) জন নাট্যকারকে"
+      ],
+      "correctAnswer": "গ) জন সাংবাদিককে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সমাজসেবা অডিট অফিসার-০৮"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

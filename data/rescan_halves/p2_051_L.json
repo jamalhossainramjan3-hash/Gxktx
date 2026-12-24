@@ -1,0 +1,356 @@
+{
+  "part": 2,
+  "pdfPage": 51,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৬৫",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ৯. ক) কবর, ১০. খ) জসীমউদ্দীন ১১. ক) ১১৮টি ১২. খ) মাত্রাবৃত্ত ১৩. গ) কল্লোল ১৪. ক) কবর ১৫. ক) রাখালী ১৬. ঘ) তরমুজ ১৭. ক) জসীমউদ্দীন ১৮. খ) শাপলার হাটে ১৯. ঘ) জসীমউদ্দীন ২০. ঘ) জসীমউদ্দীন ২১. ক) স্কুলে পড়েন ২২. খ) প্রিয়জন হারানোর মর্মান্তিক স্মৃতিচারণ ২৩. ঘ) কবি জসীমউদ্দীন, ২৪. গ) কবর ২৫. ঘ) জসীমউদ্দীন ।",
+  "mcqs": [
+    {
+      "num": "৯",
+      "questionText": "নিচের কোন কবিতাটি কবি জসীম উদ্দিন এর লেখা?",
+      "options": [
+        "ক) কবর",
+        "খ) আমাদের গ্রাম",
+        "গ) ধুকি ও কাঠবিড়ালী",
+        "ঘ) স্বাধীনতা তুমি"
+      ],
+      "correctAnswer": "ক) কবর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "বাংলাদেশ নৌবাহিনী; অকুশ শ্রমিক '১৫"
+    },
+    {
+      "num": "১০",
+      "questionText": "‘কবর’ কবিতা কার রচনা?",
+      "options": [
+        "ক) জসীমউদ্দীন",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) শামসুর রাহমান",
+        "ঘ) আবিদ আজাদ"
+      ],
+      "correctAnswer": "খ) জসীমউদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "কম্পিউটার মুদ্রাক্ষরিক '১৫; পদস্থ অডিটর; অফিস সহায়ক '১৬"
+    },
+    {
+      "num": "১১",
+      "questionText": "কবর কবিতায় কয়টি পংক্তি রয়েছে?",
+      "options": [
+        "ক) ১১৮টি",
+        "খ) ১৫২টি",
+        "গ) ১০২টি",
+        "ঘ) ৯৮টি"
+      ],
+      "correctAnswer": "ক) ১১৮টি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "তথ্য অঃ '১৪; জাতীয় রাজস্ব বোর্ড পরিদর্শক '১০"
+    },
+    {
+      "num": "১২",
+      "questionText": "জসীমউদ্দীনের ‘কবর’ কবিতা কোন ছন্দে রচিত?",
+      "options": [
+        "ক) মাত্রাবৃত্ত",
+        "খ) হরবড়",
+        "গ) অক্ষরবৃত্ত",
+        "ঘ) মুক্তক"
+      ],
+      "correctAnswer": "খ) মাত্রাবৃত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "প্রাথমিক শিক্ষক '০৫"
+    },
+    {
+      "num": "১৩",
+      "questionText": "জসীমউদ্দীনের ‘কবর’ কবিতা কোন পত্রিকায় প্রথম প্রকাশিত হয়?",
+      "options": [
+        "ক) বিচিত্রা",
+        "খ) ধূমকেতু",
+        "গ) কল্লোল",
+        "ঘ) কালি ও কলম"
+      ],
+      "correctAnswer": "গ) কল্লোল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "কর্মকর্তা '২০; রাজউক; প্রবিন সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক '২০"
+    },
+    {
+      "num": "১৪",
+      "questionText": "‘ত্রিশ বছর ভিজায়ে রেখেছি দুই নয়নের জলে’- পংক্তিটি কোন কবিতার অন্তর্গত?",
+      "options": [
+        "ক) কবর",
+        "খ) পল্লীস্মৃতি",
+        "গ) আসমানী",
+        "ঘ) দাওয়াত"
+      ],
+      "correctAnswer": "ক) কবর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক '১৩"
+    },
+    {
+      "num": "১৫",
+      "questionText": "জসীমউদ্দীনের ‘কবর’ কবিতাটি কোন কাব্যগ্রন্থের অন্তর্ভুক্ত?",
+      "options": [
+        "ক) রাখালী",
+        "খ) সোজন বাদিয়ার ঘাট",
+        "গ) বালুচর",
+        "ঘ) ধানক্ষেত"
+      ],
+      "correctAnswer": "ক) রাখালী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশনের সহকারী প্রশাসনিক কর্মকর্তা '১৭"
+    },
+    {
+      "num": "১৬",
+      "questionText": "জসীমউদ্দীনের ‘কবর’ কবিতার দাদু শাপলার হাটে কী বিক্রি করতেন?",
+      "options": [
+        "ক) আম",
+        "খ) পাট",
+        "গ) তরমুজ",
+        "ঘ) মাছ"
+      ],
+      "correctAnswer": "ঘ) তরমুজ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "সোনালী ব্যাংক লি. প্রোগ্রামার '১৪; পরিদর্শক (জাতীয় রাজস্ব বোর্ড) '১০"
+    },
+    {
+      "num": "১৭",
+      "questionText": "“বাপের বাড়িতে যাইবার কালে কহিত ধরিয়া পা আমারে দেখিতে যাইও কিন্তু উজান তলীর গাঁ।” পংক্তিটির রচয়িতা কে?",
+      "options": [
+        "ক) জসীমউদ্দীন",
+        "খ) আবদুল কাদির",
+        "গ) সত্যেন্দ্রনাথ দত্ত",
+        "ঘ) নবীনচন্দ্র সেন"
+      ],
+      "correctAnswer": "ক) জসীমউদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশনের ক্লাস্টার আইটি অ্যাসিস্ট্যান্ট '১২; রেজিস্টার্ড প্রাথমিক শিক্ষক (শাপলা) - '১১"
+    },
+    {
+      "num": "১৮",
+      "questionText": "কবর কবিতার দাদু কোন হাটে তরমুজ বিক্রি করতেন?",
+      "options": [
+        "ক) গজিনীর হাটে",
+        "খ) শাপলার হাটে",
+        "গ) উজানতলীর হাটে",
+        "ঘ) মেঘনার হাটে"
+      ],
+      "correctAnswer": "খ) শাপলার হাটে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "সাব-রেজিস্ট্রার '১২"
+    },
+    {
+      "num": "১৯",
+      "questionText": "‘এই মোর হাতে কোদাল ধরিয়া কঠিন মাটির তলে, গাড়িয়া দিয়াছি কত সোনা মুখ নাওয়ায়ে চোখের জলে।’ পংক্তিটি কোন কবির রচনা?",
+      "options": [
+        "ক) জসীমউদ্দীন",
+        "খ) সুফিয়া কামাল",
+        "গ) সত্যেন্দ্রনাথ দত্ত",
+        "ঘ) আবদুল কাদির"
+      ],
+      "correctAnswer": "ঘ) জসীমউদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "প্রাক-প্রাথমিক শিক্ষক (শীতলক্ষা) - '১৩"
+    },
+    {
+      "num": "২০",
+      "questionText": "‘আমারে ছাড়িয়া এত ব্যথা যার কেমন হয়ায়, কবর দেশেতে ঘুমায়ে রয়েছে নিঝুম নিরালায়!’ পংক্তিটি কোন কবির রচনা?",
+      "options": [
+        "ক) মোজাম্মেল হক",
+        "খ) গোলাম মোস্তফা",
+        "গ) সুফিয়া কামাল",
+        "ঘ) জসীমউদ্দীন"
+      ],
+      "correctAnswer": "ঘ) জসীমউদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "উপসহকারী পরিচালক '২০; প্রাথমিক প্রধান শিক্ষক (সুরমা) - '১৩"
+    },
+    {
+      "num": "২১",
+      "questionText": "জসীমউদ্দীন ‘কবর’ কবিতা রচনা করার সময়ে-",
+      "options": [
+        "ক) স্কুলে পড়েন",
+        "খ) কলেজে পড়েন",
+        "গ) বিশ্ববিদ্যালয়ে পড়েন",
+        "ঘ) আইন বিভাগে পড়েন"
+      ],
+      "correctAnswer": "ক) স্কুলে পড়েন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা '০৮"
+    },
+    {
+      "num": "২২",
+      "questionText": "জসীমউদ্দীনের ‘কবর’ কবিতার বিষয়বস্তু হলো-",
+      "options": [
+        "ক) স্ত্রী বিয়োগের বেদনা বিলাপ",
+        "খ) প্রিয়জন হারানোর মর্মান্তিক স্মৃতিচারণ",
+        "গ) সন্তান হারানোর শোকগাথা",
+        "ঘ) বন্ধু বিচ্ছেদের করুণ কাহিনী"
+      ],
+      "correctAnswer": "খ) প্রিয়জন হারানোর মর্মান্তিক স্মৃতিচারণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "সেম্পল রাইটার ও অফিস সহায়ক '২২; তথ্য অফিসার '০৬"
+    },
+    {
+      "num": "২৩",
+      "questionText": "‘এতটুকু তারে ঘরে এনেছিনু সোনার মতন মুখ, পুতুলের বিয়ে ভেঙে গেল বলে কেঁদে ভাসাইত বুক।’ - পংক্তিটি কোন কবির রচনা?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) কবি জসীমউদ্দীন",
+        "গ) আবদুল কাদির",
+        "ঘ) সুফিয়া কামাল"
+      ],
+      "correctAnswer": "ঘ) কবি জসীমউদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক '১০"
+    },
+    {
+      "num": "২৪",
+      "questionText": "‘ওই দূর বনে সন্ধ্যা নামিছে ঘন আবিরের রাগে, অমনি করিয়া লুটাইয়া পড়িতে বড় সাধ আজ জাগে’- কোন কবিতার অংশ?",
+      "options": [
+        "ক) নিমন্ত্রণ",
+        "খ) পল্লীবর্ষা",
+        "গ) কবর",
+        "ঘ) রাখালী"
+      ],
+      "correctAnswer": "গ) কবর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "স্বাস্থ্য অধিদপ্তর: মেডিকেল টেকনোলজিস্ট '২০"
+    },
+    {
+      "num": "২৫",
+      "questionText": "“ঐ দূর বনে সন্ধ্যা নামিছে ঘন আবিরের রাগে অমনি করিয়া লুটাইয়া পড়িতে বড় সাধ আজ জাগে।”- বিখ্যাত এই পংক্তিদ্বয়ের রচয়িতা কে?",
+      "options": [
+        "ক) বন্দে আলী মিয়া",
+        "খ) জসীমউদ্দীন",
+        "গ) গোলাম মোস্তফা",
+        "ঘ) কে জি মোস্তফা"
+      ],
+      "correctAnswer": "ঘ) জসীমউদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবর",
+      "examNameYear": "বিভিন্ন মন্ত্রণালয়/ বিভাগের প্রশাসনিক কর্মকর্তা '২২"
+    },
+    {
+      "num": "২৬",
+      "questionText": "‘নকশী কাঁথার মাঠ’ কাব্যগ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) বেগম রোকেয়া",
+        "গ) জসীমউদ্দীন",
+        "ঘ) সুফিয়া কামাল"
+      ],
+      "correctAnswer": "গ) জসীমউদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "নকশী কাঁথার মাঠ",
+      "examNameYear": "SESIP গবেষণা কর্মকর্তা '১৫; সহকারী উপখাদ্য পরিদর্শক-১২; অফিস সহকারী (অর্থ মন্ত্রণালয়) - '১১"
+    },
+    {
+      "num": "২৭",
+      "questionText": "‘নকশী কাঁথার মাঠ’ কাব্যের নায়িকার নাম-",
+      "options": [
+        "ক) মধুমালা",
+        "খ) রুপাই",
+        "গ) সাজু",
+        "ঘ) দুলী"
+      ],
+      "correctAnswer": "গ) সাজু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীমউদ্দীন",
+      "chapterName": "জসীমউদ্দীন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "নকশী কাঁথার মাঠ",
+      "examNameYear": "বাংলাদেশ রেলওয়ে খালাসী '২২"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

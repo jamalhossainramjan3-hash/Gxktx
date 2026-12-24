@@ -1,0 +1,392 @@
+{
+  "part": 1,
+  "pdfPage": 11,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৭",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. (ঘ) ২৪ জন, ২. (গ) ২৩, ৩. (গ) লুইপা, ভুসুকুপা, শবরপা, ৪. (ঘ) রমণীপাদ, ৫. (খ) শবরপা ৬. (খ) ধর্মচর্চা, ৭. (গ) সহজযানী বৌদ্ধ, ৮. (গ) সহজযানী, ৯. (ঘ) বৌদ্ধধর্ম, ১০. (গ) লুইপা, ১১. (গ) লুইপা, ১২. (গ) লুইপা, ১৩. (গ) লুইপা, ১৪. (গ) লুইপা, ১৫. (ক) প্রাচীন যুগ, ১৬. (গ) লুইপা, ১৭. (গ) বলে, ১৮. (গ) লুইপা, ১৯. (গ) কাহপা, ২০. (খ) চর্চাপদ ২১. (ক) কাহপা, ২২. (ক) কাহপা, ২৩. (গ) ভুসুকুপা,",
+  "mcqs": [
+    {
+      "num": "৩.",
+      "questionText": "চর্য্যাপদের কবি কারা?",
+      "options": [
+        "ক) চণ্ডীদাস, বিদ্যাপতি, জ্ঞানদাস",
+        "খ) লুইপা, ভুসুকুপা, শবরপা",
+        "গ) কৃত্তিবাস, কাশীরাম, আলাওল",
+        "ঘ) বিজয়গুপ্ত, মালাধর বসু, দ্বিজমাধব"
+      ],
+      "correctAnswer": "খ) লুইপা, ভুসুকুপা, শবরপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তর; অফিস সহায়ক-২৩"
+    },
+    {
+      "num": "৪.",
+      "questionText": "উল্লিখিতদের মধ্যে কে প্রাচীন যুগের কবি নন?",
+      "options": [
+        "ক) কাহপা",
+        "খ) লুইপাদ",
+        "গ) শান্তি পাদ",
+        "ঘ) রমণীপাদ"
+      ],
+      "correctAnswer": "ঘ) রমণীপাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "৪০তম বিসিএস"
+    },
+    {
+      "num": "৫.",
+      "questionText": "কোন জন চর্য্যাপদের পদকর্তা?",
+      "options": [
+        "ক) ভারতচন্দ্র",
+        "খ) শবরপা",
+        "গ) বিদ্যাপতি",
+        "ঘ) চণ্ডীদাস"
+      ],
+      "correctAnswer": "খ) শবরপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর; অফিস সহায়ক-২১"
+    },
+    {
+      "num": "৬.",
+      "questionText": "“চর্য্যাপদ” রচনার উদ্দেশ্য কী ছিল?",
+      "options": [
+        "ক) নীতিচর্চা",
+        "খ) ধর্মচর্চা",
+        "গ) সাহিত্য চর্চা",
+        "ঘ) অনুবাদ চর্চা"
+      ],
+      "correctAnswer": "খ) ধর্মচর্চা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "বিপিএসসি; উপ-সহকারী কৃষি কর্মকর্তা-২০; ঢাকা ইলেকট্রিক কোম্পানি লি. ডেসকো এর সাব-স্টেশন এটেনডেন্ট-২২"
+    },
+    {
+      "num": "৭.",
+      "questionText": "চর্য্যাপদের কবিরা ছিলেন-",
+      "options": [
+        "ক) মহাযানী বৌদ্ধ",
+        "খ) বজ্রযানী বৌদ্ধ",
+        "গ) বাউল",
+        "ঘ) সহজযানী বৌদ্ধ"
+      ],
+      "correctAnswer": "গ) সহজযানী বৌদ্ধ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "৪৬তম বিসিএস"
+    },
+    {
+      "num": "৮.",
+      "questionText": "বৌদ্ধদের কোন সম্প্রদায়ের সাধকগণ চর্য্যাপদ রচনা করেন?",
+      "options": [
+        "ক) মহাযানী",
+        "খ) সহজযানী",
+        "গ) হীনযানী",
+        "ঘ) বজ্রযানী"
+      ],
+      "correctAnswer": "গ) সহজযানী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "সাধারণ বীমা কর্পোরেশন; সহকারী ব্যবস্থাপক-২৪"
+    },
+    {
+      "num": "৯.",
+      "questionText": "চর্য্যাপদে কোন ধর্মমতের কথা আছে?",
+      "options": [
+        "ক) খ্রিষ্টধর্ম",
+        "খ) প্যাগানিজম",
+        "গ) জৈনধর্ম",
+        "ঘ) বৌদ্ধধর্ম"
+      ],
+      "correctAnswer": "ঘ) বৌদ্ধধর্ম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "৪০তম বিসিএস"
+    },
+    {
+      "num": "১০.",
+      "questionText": "বাংলা সাহিত্যের আদি কবি কে?",
+      "options": [
+        "ক) কাহপা",
+        "খ) ঢেণ্ঢনপা",
+        "গ) লুইপা",
+        "ঘ) ভুসুকুপা"
+      ],
+      "correctAnswer": "গ) লুইপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের সহকারী পরিবার পরিকল্পনা কর্মকর্তা-২২"
+    },
+    {
+      "num": "১১.",
+      "questionText": "হরপ্রসাদ শাস্ত্রী কাকে ‘চর্যার’ আদি কবি মনে করেন?",
+      "options": [
+        "ক) লুইপা",
+        "খ) কাহপা",
+        "গ) ভুসুকুপা",
+        "ঘ) ঢেণ্টনপা"
+      ],
+      "correctAnswer": "গ) লুইপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "সাঁকল এডজুটেন্ট (স্বরাষ্ট্র মন্ত্রণালয়)-১০"
+    },
+    {
+      "num": "১২.",
+      "questionText": "বাংলা সাহিত্যের প্রাচীনতম কবি —",
+      "options": [
+        "ক) কাহপা",
+        "খ) লুইপা",
+        "গ) সরহপা",
+        "ঘ) শবরপা"
+      ],
+      "correctAnswer": "গ) লুইপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "BEZA: উচ্চমান সহকারী-২৪"
+    },
+    {
+      "num": "১৩.",
+      "questionText": "চর্য্যাপদের প্রথম পদের রচয়িতা কে?",
+      "options": [
+        "ক) কাহপা",
+        "খ) ভুসুকুপা",
+        "গ) লুইপা",
+        "ঘ) শবরপা"
+      ],
+      "correctAnswer": "গ) লুইপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "জাতীয় রাজস্ব বোর্ড; অফিস সহায়ক-২৫; পররাষ্ট্র মন্ত্রণালয়ের সুপারিনটেনডেন্ট-২৪"
+    },
+    {
+      "num": "১৪.",
+      "questionText": "‘চর্য্যাপদ’ এর আদি পদ রচয়িতা—",
+      "options": [
+        "ক) শবরপা",
+        "খ) ভুসুকুপা",
+        "গ) লুইপা",
+        "ঘ) কাহপা"
+      ],
+      "correctAnswer": "গ) লুইপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "দুর্নীতি দমন কমিশন (দুদক)-এর কোট পরিদর্শক-২২"
+    },
+    {
+      "num": "১৫.",
+      "questionText": "লুইপা কোন যুগের কবি?",
+      "options": [
+        "ক) প্রাচীন যুগ",
+        "খ) আদি-মধ্যযুগ",
+        "গ) মধ্যযুগ",
+        "ঘ) আধুনিক যুগ"
+      ],
+      "correctAnswer": "ক) প্রাচীন যুগ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-২২"
+    },
+    {
+      "num": "১৬.",
+      "questionText": "‘কাআ তরুবর পঞ্চ বি ডাল\nচঞ্চল চীঅ পইঠা কাল’ পদের রচয়িতা কে?",
+      "options": [
+        "ক) বিরু পা",
+        "খ) শ্রীজ্ঞান অতীশ দীপঙ্কর",
+        "গ) লুইপা",
+        "ঘ) কুক্কুরীপা"
+      ],
+      "correctAnswer": "গ) লুইপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "৪০তম বিসিএস; রাবি ভর্তি (গণযোগাযোগ ও সাংবাদিকতা)-০৯-১০"
+    },
+    {
+      "num": "১৭.",
+      "questionText": "‘লুই চণই গুরু পুচ্ছিঅ জান।’ — এখানে ‘চণই’ শব্দের অর্থ কী?",
+      "options": [
+        "ক) বলে",
+        "খ) ভাবে",
+        "গ) চায়",
+        "ঘ) দেখে"
+      ],
+      "correctAnswer": "গ) বলে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "৪৭তম বিসিএস"
+    },
+    {
+      "num": "১৮.",
+      "questionText": "‘অভিসময়বিভঙ্গ’ কার রচনা?",
+      "options": [
+        "ক) কাহপা",
+        "খ) হাড়িপা",
+        "গ) লুইপা",
+        "ঘ) লুইপা"
+      ],
+      "correctAnswer": "গ) লুইপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "রাজশাহী বিশ্ববিদ্যালয় ভর্তি (গণযোগাযোগ ও সাংবাদিকতা)-০৯-১০"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "চর্য্যাপদের কবিদের মধ্যে সবচেয়ে বেশি পদ কে রচনা করেন?",
+      "options": [
+        "ক) লুইপা",
+        "খ) শবরপা",
+        "গ) ভুসুকুপা",
+        "ঘ) কাহপা"
+      ],
+      "correctAnswer": "গ) কাহপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "৩৯তম বিসিএস; বিসিএসি: সহকারী প্রশাসনিক কর্মকর্তা-২৫; বাংলাদেশ রেলওয়ে; উপ-সহকারী প্রকৌশলী-২৫"
+    },
+    {
+      "num": "২০.",
+      "questionText": "‘কাহপা’ কী ধরনের সাহিত্য রচনা করেছেন?",
+      "options": [
+        "ক) বৈষ্ণবপদ",
+        "খ) চর্য্যাপদ",
+        "গ) বাউল পদ",
+        "ঘ) শাক্ত পদ"
+      ],
+      "correctAnswer": "খ) চর্য্যাপদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "তথ্য ও যোগাযোগ প্রযুক্তি বিভাগের অধীনে সহকারী প্রোগ্রামার-১৭"
+    },
+    {
+      "num": "২১.",
+      "questionText": "চর্য্যাপদের যে পদকর্তা ‘কৃষ্ণাচার্য’ নামে পরিচিত ছিলেন-",
+      "options": [
+        "ক) চাটিল",
+        "খ) ভুসুকুপা",
+        "গ) কাহপা",
+        "ঘ) মহিঞ্জ"
+      ],
+      "correctAnswer": "ক) কাহপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "NSI: সহকারী পরিচালক-২৫"
+    },
+    {
+      "num": "২২.",
+      "questionText": "নিচের পঙক্তিটি কার রচনা?\n‘আলি এ কালি এ বাট রুদ্ধলা। তা দেখি কাহু বিমনা ভইলা।’-",
+      "options": [
+        "ক) কাহপা",
+        "খ) চাটিলপা",
+        "গ) শান্তিপা",
+        "ঘ) ভুসুকুপা"
+      ],
+      "correctAnswer": "ক) কাহপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক-১২"
+    },
+    {
+      "num": "২৩.",
+      "questionText": "‘চর্য্যা গীতি’ রচনার সংখ্যাধিক্যের দ্বিতীয় স্থানের অধিকারী কে?",
+      "options": [
+        "ক) জয়দেব",
+        "খ) ভুসুকুপা",
+        "গ) হরপ্রসাদ শাস্ত্রী",
+        "ঘ) কাহপা"
+      ],
+      "correctAnswer": "গ) ভুসুকুপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চর্য্যাপদ",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্য্যাপদ",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক (চট্টগ্রাম বিভাগ)-০৩"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

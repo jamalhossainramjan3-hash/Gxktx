@@ -1,0 +1,25 @@
+{
+  "part": 2,
+  "pdfPage": 79,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩২৯",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "",
+  "mcqs": [],
+  "written": [
+    {
+      "num": "১",
+      "questionText": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন - সম্পর্কে সংক্ষিপ্ত আলোচনা করুন।",
+      "printedAnswer": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন নিয়ে বিস্তারিত আলোচনা বইয়ের সংশ্লিষ্ট অধ্যায়ে করা হয়েছে।",
+      "writerName": "বিভিন্ন",
+      "chapterName": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "",
+      "examNameYear": "৩৫তম লিখিত"
+    }
+  ],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

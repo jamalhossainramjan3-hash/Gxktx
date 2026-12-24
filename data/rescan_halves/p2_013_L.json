@@ -1,0 +1,354 @@
+{
+  "part": 2,
+  "pdfPage": 13,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৮০",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ১৬. ক কাজী নজরুল ইসলাম ১৭. গ কাজী নজরুল ইসলাম। উত্তরপত্র: ১. ঙ কাজী নজরুল ইসলাম ২. ঙ ১১ জ্যৈষ্ঠ, ৩. গ ২৪ মে ১৮৯৯, ৪. গ বর্ধমান ৫. ঙ চুরুলিয়া ৬. ঘ দরিরামপুর ৭. ঙ দরিরামপুর ৮. ক কাজী নজরুল ইসলাম ৯. ক ১৮৯৯-১৯৭৬ ১০. ক ৪৯ নং বাঙালি পল্টন ১১. গ কাজী নজরুল ইসলাম ১২. গ ১৯২৬ সালে ১৩. ঘ ৪৩ ১৪. ঘ ১৯৪২ সালে ১৫. গ ১৯৭২ সালের ২৪ মে। উত্তরপত্র: ১৮. খ পত্রিকা ১৯. গ কাজী নজরুল ইসলাম ২০. ক ধুমকেতু ২১. ক ধুমকেতু ২২. ক কাজী নজরুল ইসলাম, ২৩. ঘ সবগুলোর",
+  "mcqs": [
+    {
+      "num": "৫",
+      "questionText": "কবি কাজী নজরুল ইসলাম কোন গ্রামে জন্মগ্রহণ করেছিলেন?",
+      "options": [
+        "ক) রাধানগর",
+        "খ) মাধবপুর",
+        "গ) আদারিয়া",
+        "ঘ) চুরুলিয়া"
+      ],
+      "correctAnswer": "ঘ) চুরুলিয়া",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "আইসিবি অফিসার-১৮"
+    },
+    {
+      "num": "৬",
+      "questionText": "বাংলাদেশের কোন স্থানটি কাজী নজরুল ইসলামের স্মৃতির সাথে জড়িত?",
+      "options": [
+        "ক) চুরুলিয়া",
+        "খ) দরিরামপুর",
+        "গ) শাহজাদপুর",
+        "ঘ) শান্তিভাঙ্গা"
+      ],
+      "correctAnswer": "ঘ) দরিরামপুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "স্বাস্থ্য অধিদপ্তরে কম্পিউটার অপারেটর-২২"
+    },
+    {
+      "num": "৭",
+      "questionText": "কাজী নজরুল ইসলামের বাল্য স্মৃতি বিজড়িত ময়মনসিংহের স্থানটির নাম কী?",
+      "options": [
+        "ক) দরিরামপুর",
+        "খ) জগদীশপুর",
+        "গ) কামারপুর",
+        "ঘ) গোপালপুর"
+      ],
+      "correctAnswer": "ঙ) দরিরামপুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক-১৮"
+    },
+    {
+      "num": "৮",
+      "questionText": "কোন কবির স্মৃতিবিজড়িত ত্রিশাল থানা?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) কায়কোবাদ"
+      ],
+      "correctAnswer": "ক) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের অধীন মহিলা বিষয়ক কর্মকর্তা-১৫"
+    },
+    {
+      "num": "৯",
+      "questionText": "কাজী নজরুলের জীবনকাল কোনটি?",
+      "options": [
+        "ক) ১৮২৪-১৮৭৩",
+        "খ) ১৮৫৬-১৯৩৭",
+        "গ) ১৮৬১-১৯৪১",
+        "ঘ) ১৮৯৯-১৯৭৬"
+      ],
+      "correctAnswer": "ক) ১৮৯৯-১৯৭৬",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "সহকারী পরিচালক মাদক দ্রব্য নিয়ন্ত্রণ অধিদপ্তর-১৩; সরকারি মাধ্যমিক সহকারী শিক্ষক-১১"
+    },
+    {
+      "num": "১০",
+      "questionText": "কাজী নজরুল ইসলাম ১৯১৭ সালে সেনাবাহিনীর কোন পল্টনে যোগদান করেন?",
+      "options": [
+        "ক) ৪৮ নং বাঙালি পল্টন",
+        "খ) ৪৯ নং বাঙালি পল্টন",
+        "গ) ৪৮ নং পূর্বাঞ্চল পল্টন",
+        "ঘ) ৪৯ নং উর্দু পল্টন"
+      ],
+      "correctAnswer": "ক) ৪৯ নং বাঙালি পল্টন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "১১",
+      "questionText": "সৈনিক কবি কে?",
+      "options": [
+        "ক) সৈয়দ আলী আহসান",
+        "খ) আল মাহমুদ",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) মাইকেল মধুসূদন দত্ত"
+      ],
+      "correctAnswer": "গ) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "সড়ক ও জনপথ অধিদপ্তর উপসহকারী প্রকৌশলী-০৩"
+    },
+    {
+      "num": "১২",
+      "questionText": "কাজী নজরুল ইসলাম কত সালে প্রথম ঢাকায় আসেন?",
+      "options": [
+        "ক) ১৯২৭ সালে",
+        "খ) ১৯২৫ সালে",
+        "গ) ১৯২৬ সালে",
+        "ঘ) ১৯২৪ সালে"
+      ],
+      "correctAnswer": "গ) ১৯২৬ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "১৮তম বিসিএস-০১"
+    },
+    {
+      "num": "১৩",
+      "questionText": "কাজী নজরুল ইসলাম কত বছর বয়সে দুরারোগ্য ব্যাধিতে আক্রান্ত হন?",
+      "options": [
+        "ক) ৪৭",
+        "খ) ৪৫",
+        "গ) ৪০",
+        "ঘ) ৪৩"
+      ],
+      "correctAnswer": "ঘ) ৪৩",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "চট্টগ্রাম বিশ্ববিদ্যালয় ভর্তি (ঘ ইউনিট)-২০-২১"
+    },
+    {
+      "num": "১৪",
+      "questionText": "কোন সালে কাজী নজরুল ইসলাম ব্যাধিতে আক্রান্ত হয়ে বাকশক্তি হারান?",
+      "options": [
+        "ক) ১৯২৯",
+        "খ) ১৯৩৯",
+        "গ) ১৯৪১",
+        "ঘ) ১৯৪২"
+      ],
+      "correctAnswer": "ঘ) ১৯৪২ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "সরকারি মাধ্যমিক সহকারী শিক্ষক-১৪; রেলওয়ে উপসহকারী প্রকৌশলী-১৮"
+    },
+    {
+      "num": "১৫",
+      "questionText": "কাজী নজরুল ইসলামকে কোন সালে ভারত থেকে স্থায়ীভাবে বাংলাদেশে আনা হয়?",
+      "options": [
+        "ক) ১৯৭২ সালের ১৪ মে",
+        "খ) ১৯৭২ সালের ২৪ মে",
+        "গ) ১৯৭৪ সালের ১২ মে",
+        "ঘ) ১৯৭৩ সালের ২২ মে"
+      ],
+      "correctAnswer": "গ) ১৯৭২ সালের ২৪ মে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "সরকারি পরিচালক (প্রধানমন্ত্রীর কার্যালয়)-১৫"
+    },
+    {
+      "num": "১৬",
+      "questionText": "কোন সাহিত্যিক ‘ব্যাঙাচি’ ছদ্মনামে লিখতেন?",
+      "options": [
+        "ক) বুদ্ধদেব বসু",
+        "খ) জীবনানন্দ দাশ",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) অচিন্ত্যকুমার সেনগুপ্ত"
+      ],
+      "correctAnswer": "ক) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "ছদ্মনাম ও উপাধি",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছদ্মনাম ও উপাধি",
+      "literaryWork": "",
+      "examNameYear": "সাধারণ বীমা কর্পোরেশন; জুনিয়র অফিসার-১৪; জনসংযোগ মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-১৮"
+    },
+    {
+      "num": "১৭",
+      "questionText": "ধূমকেতু কোন কবির ছদ্মনাম?",
+      "options": [
+        "ক) জসীম উদ্দীন",
+        "খ) জীবনানন্দ দাশ",
+        "গ) কাজী নজরুল ইসলাম"
+      ],
+      "correctAnswer": "গ) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "ছদ্মনাম ও উপাধি",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছদ্মনাম ও উপাধি",
+      "literaryWork": "",
+      "examNameYear": "হিসাব রক্ষক/কোয়াধ্যক্ষ (পরিবার পরিকল্পনা অধিদপ্তর)-১১"
+    },
+    {
+      "num": "১৮",
+      "questionText": "কাজী নজরুল ইসলামের নামের সাথে জড়িত ‘ধূমকেতু’ কোন ধরনের প্রকাশনা?",
+      "options": [
+        "ক) কবিতা",
+        "খ) পত্রিকা",
+        "গ) উপন্যাস",
+        "ঘ) ছোটগল্প"
+      ],
+      "correctAnswer": "খ) পত্রিকা",
+      "originalExplanation": "বি.দ্র.: 'ধূমকেতু' নজরুল সম্পাদিত পত্রিকা এবং এ নামে অগ্নি-বীণা কাব্যগ্রন্থে একটি কবিতা আছে।",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "পত্রপত্রিকা ও সংগঠন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ধূমকেতু",
+      "examNameYear": "২৪তম বিসিএস"
+    },
+    {
+      "num": "১৯",
+      "questionText": "‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?",
+      "options": [
+        "ক) বুদ্ধদেব বসু",
+        "খ) শামসুর রাহমান",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) শওকত ওসমান"
+      ],
+      "correctAnswer": "গ) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "পত্রপত্রিকা ও সংগঠন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ধূমকেতু",
+      "examNameYear": "১৪তম বেসরকারি প্রভাষক নিবন্ধন-১৭; নার্সিং ও মিডওয়াইফ অধিদপ্তর-১৭"
+    },
+    {
+      "num": "২০",
+      "questionText": "কাজী নজরুল ইসলাম সম্পাদিত পত্রিকা কোনটি?",
+      "options": [
+        "ক) ধূমকেতু",
+        "খ) সবুজপত্র",
+        "গ) ভারতী",
+        "ঘ) সওগাত"
+      ],
+      "correctAnswer": "ক) ধূমকেতু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "পত্রপত্রিকা ও সংগঠন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ধূমকেতু",
+      "examNameYear": "২৮তম বিসিএস; খাদ্য মন্ত্রণালয়ের আঞ্চলিক রক্ষণাবেক্ষণ কর্মকর্তা ও উপসহকারী প্রকৌশলী-২২"
+    },
+    {
+      "num": "২১",
+      "questionText": "কাজী নজরুল ইসলাম কোন পত্রিকার সম্পাদক ছিলেন?",
+      "options": [
+        "ক) ধূমকেতু",
+        "খ) সওগাত",
+        "গ) মোসলেম ভারত",
+        "ঘ) সবুজপত্র"
+      ],
+      "correctAnswer": "ক) ধূমকেতু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "পত্রপত্রিকা ও সংগঠন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ধূমকেতু",
+      "examNameYear": "বাংলাদেশ নির্বাচন কমিশন: ডাটা এন্ট্রি অপারেটর-২০; পোস্টমাস্টার জেনারেল, উত্তরাঞ্চল, রাজশাহী-এর উচ্চমান সহকারী-২২"
+    },
+    {
+      "num": "২২",
+      "questionText": "‘দৈনিক নবযুগ’ পত্রিকার সম্পাদক —",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) মোজাম্মেল হক",
+        "ঘ) মাওলানা আকরাম খাঁ"
+      ],
+      "correctAnswer": "ক) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "পত্রপত্রিকা ও সংগঠন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "দৈনিক নবযুগ",
+      "examNameYear": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের সহকারী পরিবার পরিকল্পনা কর্মকর্তা-২২; সড়ক পরিবহন ও সেতু মন্ত্রণালয়ের উপসহকারী প্রকৌশলী (যান্ত্রিক)-২২"
+    },
+    {
+      "num": "২৩",
+      "questionText": "নিচের কোনটি কাজী নজরুল ইসলাম সম্পাদিত পত্রিকা?",
+      "options": [
+        "ক) ধূমকেতু",
+        "খ) নবযুগ",
+        "গ) লাঙল",
+        "ঘ) সবগুলোর"
+      ],
+      "correctAnswer": "ঘ) সবগুলোর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "পত্রপত্রিকা ও সংগঠন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সবগুলো",
+      "examNameYear": "চট্টগ্রাম বন্দর উন্নয়ন কর্তৃপক্ষ-১৭"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

@@ -1,0 +1,302 @@
+{
+  "part": 2,
+  "pdfPage": 22,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ৪৩. খ) ঝিঙেফুল, ৪৪. ক) রিক্তের বেদন, ৪৫. ক) জীবনক্ষুধা, ৪৬. গ) মহাকাব্য, ৪৭. গ) কাজী নজরুল ইসলাম, ৪৮. খ) বুলবুল, ৫০. ঘ) রাঙ্গা জবা, ৫১. ক) কাজী নজরুল ইসলাম। উত্তরপত্র: ৫২. ক) আরেক ফাল্গুন ৫৩. গ) গীতাঞ্জলি, ৫৪. খ) জীবনক্ষুধা ৫৫. গ) নদীবক্ষে ৫৬. খ) আলেয়া, ৫৭. গ) বিদ্যাপতি ৫৮. গ) পথের পাঁচালী ৫৯. খ) সোনার তরী; ৬০. খ) বালুচর; ৬১. ঘ) কাব্যে আমপারা।",
+  "mcqs": [
+    {
+      "num": "৪৩",
+      "questionText": "কোন গ্রন্থটি কাজী নজরুল ইসলামের লেখা নয়?",
+      "options": [
+        "ক) আরেক ফাল্গুন",
+        "খ) ঝিঙেফুল",
+        "গ) রিক্তের বেদন",
+        "ঘ) মৃত্যুক্ষুধা"
+      ],
+      "correctAnswer": "খ) ঝিঙেফুল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "জনসংখ্যা ও প্রশিক্ষণ ব্যুরো-২ অধীন দপ্তরেরর ইন্সপেক্টর-'০৯"
+    },
+    {
+      "num": "৪৪",
+      "questionText": "কোনটি নজরুলের লেখা নয়?",
+      "options": [
+        "ক) রিক্তের বেদন",
+        "খ) মৃত্যুক্ষুধা",
+        "গ) গীতাতপন",
+        "ঘ) মৃত্যুক্ষুধা"
+      ],
+      "correctAnswer": "ক) রিক্তের বেদন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "তিতাস গ্যাস, নর্থবেঙ্গল ফার্টিলাইজার-'০৯"
+    },
+    {
+      "num": "৪৫",
+      "questionText": "কাজী নজরুল ইসলাম রচিত উপন্যাস নয় কোনটি?",
+      "options": [
+        "ক) জীবনক্ষুধা",
+        "খ) কুহেলিকা",
+        "গ) মৃত্যুক্ষুধা",
+        "ঘ) বাঁধনহারা"
+      ],
+      "correctAnswer": "ক) জীবনক্ষুধা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "",
+      "examNameYear": "মৎস্যালয়ের ব্যক্তিগত কর্মকর্তা-'১১"
+    },
+    {
+      "num": "৪৬",
+      "questionText": "কোনটি কাজী নজরুল ইসলামের উপন্যাস নয়?",
+      "options": [
+        "ক) বাঁধন হারা",
+        "খ) কুহেলিকা",
+        "গ) নদীবক্ষে",
+        "ঘ) মৃত্যুক্ষুধা"
+      ],
+      "correctAnswer": "গ) মহাকাব্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "",
+      "examNameYear": "সহকারী রাজস্ব কর্মকর্তা-'০৯"
+    },
+    {
+      "num": "৪৭",
+      "questionText": "কোনটি কাজী নজরুল ইসলামের উপন্যাস নয়?",
+      "options": [
+        "ক) বাঁধনহারা",
+        "খ) মৃত্যুক্ষুধা",
+        "গ) কুহেলিকা",
+        "ঘ) আলেয়া"
+      ],
+      "correctAnswer": "গ) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "",
+      "examNameYear": "শিল্প ও বানিজ্য সমিতির মিটার রিডার কাম মেসেঞ্জার-'০৯"
+    },
+    {
+      "num": "৪৮",
+      "questionText": "কাজী নজরুল ইসলামের রচনার কোন চলচ্চিত্র নির্মিত হয়?",
+      "options": [
+        "ক) পাতালপুরী",
+        "খ) প্রহর ফের",
+        "গ) বিদ্যাপতি",
+        "ঘ) চৌধুরী"
+      ],
+      "correctAnswer": "খ) বুলবুল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "বিমান বাংলাদেশ এয়ারলাইনস-এর ম্যাটেরিয়াল ম্যানেজমেন্ট অ্যাসিস্ট্যান্ট-'০৯"
+    },
+    {
+      "num": "৪৯",
+      "questionText": "কোন গ্রন্থটি কাজী নজরুল ইসলামের লেখা নয়?",
+      "options": [
+        "ক) অগ্নিবীণা",
+        "খ) কুহেলিকা",
+        "গ) ঝিঙেফুল",
+        "ঘ) দোলন চাঁপা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "গণশিক্ষা মন্ত্রণালয়ের PTI Instructor-'০৯"
+    },
+    {
+      "num": "৫০",
+      "questionText": "কোনটি জাতীয় কবি কাজী নজরুল ইসলাম রচিত গ্রন্থ নয়?",
+      "options": [
+        "ক) ব্যথার দান",
+        "খ) দোলনচাঁপা",
+        "গ) ঝিঙেফুল",
+        "ঘ) সোনার তরী"
+      ],
+      "correctAnswer": "গ) রাঙ্গা জবা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "মাইক্রোক্রেডিট রেগুলেটরি অথরিটি সহকারী পরিচালক-'২০"
+    },
+    {
+      "num": "৫১",
+      "questionText": "কোনটি কাজী নজরুল ইসলামের রচনা নয়?",
+      "options": [
+        "ক) কুহেলিকা",
+        "খ) বালুচর",
+        "গ) ছায়ানট",
+        "ঘ) রুদ্রমঙ্গল"
+      ],
+      "correctAnswer": "ক) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "বাংলাদেশ শিশু একাডেমি; জেলা শিশু বিষয়ক কর্মকর্তা-'২৮"
+    },
+    {
+      "num": "৫২",
+      "questionText": "নিচের কোনটি কাজী নজরুল ইসলামের রচনা?",
+      "options": [
+        "ক) মকমালা",
+        "খ) মক কুসুম",
+        "গ) মকতীর্থ",
+        "ঘ) আসমানী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "INSI; সহকারী পরিচালক-'২৮"
+    },
+    {
+      "num": "৪৬",
+      "questionText": "কোনটি হযরত মুহাম্মদ (স.)-এর জীবনীগ্রন্থ?",
+      "options": [
+        "ক) মরুমালা",
+        "খ) মরু ভাস্কর",
+        "গ) মরু তীর্থ",
+        "ঘ) মরু কুসুম"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মোহাম্মদ আকরাম খাঁ",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "মরু ভাস্কর",
+      "examNameYear": "ভাতা বিষয়ক"
+    },
+    {
+      "num": "৪৭",
+      "questionText": "'মরু ভাস্কর' কার রচনা?",
+      "options": [
+        "ক) মোজাম্মেল হক",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) কায়কোবাদ",
+        "ঘ) ইসমাইল হোসেন সিরাজী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মোহাম্মদ আকরাম খাঁ",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মরু ভাস্কর",
+      "examNameYear": "বিসিএস"
+    },
+    {
+      "num": "৪৮",
+      "questionText": "'ও ভাই খাঁটি সোনার চেয়ে খাঁটি' গানটির গীতিকার কে?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) গাজী মাজহারুল আনোয়ার",
+        "গ) ইমন সাহা",
+        "ঘ) রবীন্দ্রনাথ ঠাকুর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "প্রশাসনিক বিভাগ চালক পদক, এভিয়েশন সরকারি/সহকারী প্রকৌশলী (সিভিল)-'১৩"
+    },
+    {
+      "num": "৪৯",
+      "questionText": "জাতীয় কবি কাজী নজরুল ইসলামের গানের বই কোনটি?",
+      "options": [
+        "ক) অগ্নি-বীণা",
+        "খ) মৃত্যুক্ষুধা",
+        "গ) ঝিঙেফুল",
+        "ঘ) বুলবুল"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "সরকারি মাধ্যমিক সহকারী শিক্ষক-'০৩"
+    },
+    {
+      "num": "৫০",
+      "questionText": "কাজী নজরুল ইসলাম রচিত গ্রন্থ কোনটি?",
+      "options": [
+        "ক) অগ্নিঝড়",
+        "খ) মরুসূর্য",
+        "গ) মরশিখা",
+        "ঘ) রাঙ্গা জবা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "বাংলাদেশ পল্লী উন্নয়ন একাডেমি (বার্ড)-এর সহকারী পরিচালক-'০৯"
+    },
+    {
+      "num": "৫১",
+      "questionText": "'রমযানের ঐ রোজার শেষে এলো খুশীর ঈদ' গানটির রচয়িতা -",
+      "options": [
+        "ক) গোলাম মোস্তফা",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) জসীমউদ্দীন",
+        "ঘ) আব্বাস উদ্দীন"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "৮ম বিসিএস, সরকারি পরিচালক (পিএসপি)-'০৪"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

@@ -1,0 +1,176 @@
+{
+  "part": 1,
+  "pdfPage": 42,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৭৮",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. (খ) প্রথম বাংলা মুদ্রণ ২. (ক) ১৮০০ সালে, ৩. (গ) দিকদর্শন। উত্তরপত্র: ৩. (খ) রাজশাহীতে ৪. (ঘ) ১৭৭৮ ৫. (ক) কলিকাতা ছাপাখানা ৬. (গ) মুনীর চৌধুরী ৭. (গ) চার্লস উইলকিস ৮. (ঘ) ব্রাসি হালহেড",
+  "mcqs": [
+    {
+      "num": "৩.",
+      "questionText": "বাংলাদেশে প্রথম ছাপাখানা প্রতিষ্ঠিত হয়?",
+      "options": [
+        "ক) রাজশাহীতে",
+        "খ) ঢাকায়",
+        "গ) খুলনায়",
+        "ঘ) রংপুরে"
+      ],
+      "correctAnswer": "খ) রাজশাহীতে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": "উপসহকারী প্রকৌশলী, সিভিল-’৩১"
+    },
+    {
+      "num": "৪.",
+      "questionText": "বাংলা মুদ্রণ যন্ত্র আবিষ্কার হয় কত সালে?",
+      "options": [
+        "ক) ১৮০০",
+        "খ) ১৭৭৮",
+        "গ) ১৯০০",
+        "ঘ) ১৭৫৪"
+      ],
+      "correctAnswer": "ঘ) ১৭৭৮",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "উপসহকারী প্রকৌশলী, সিভিল-’১২"
+    },
+    {
+      "num": "৫.",
+      "questionText": "বাংলার প্রথম ছাপাখানা কোনটি?",
+      "options": [
+        "ক) কলিকাতা ছাপাখানা",
+        "খ) রাঢ় ছাপাখানা",
+        "গ) বঙ্গ ছাপাখানা",
+        "ঘ) শ্রীরামপুর মিশন"
+      ],
+      "correctAnswer": "ক) কলিকাতা ছাপাখানা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "খাদ্য মন্ত্রণালয়ের আঞ্চলিক খাদ্যনিয়ন্ত্রণ কর্মকর্তা-’২২"
+    },
+    {
+      "num": "৬.",
+      "questionText": "বাংলা টাইপ রাইটার প্রথম নির্মাণ করেন-",
+      "options": [
+        "ক) হুমায়ূন আজাদ",
+        "খ) আব্দুল হাই",
+        "গ) মুনীর চৌধুরী",
+        "ঘ) মোস্তফা জব্বার"
+      ],
+      "correctAnswer": "গ) মুনীর চৌধুরী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মুনীর চৌধুরী",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বিমান বাংলাদেশ এয়ারলাইন্স লি.-এর বিভিন্ন পদ (৫ম গ্রেড)-’২০"
+    },
+    {
+      "num": "৭.",
+      "questionText": "বাংলা অক্ষরের প্রথম নকশা তৈরি করেন-",
+      "options": [
+        "ক) চার্লস উইলকিস",
+        "খ) লর্ড ওয়েলেসলি",
+        "গ) রামমোহন রায়",
+        "ঘ) উইলিয়াম কেরি"
+      ],
+      "correctAnswer": "গ) চার্লস উইলকিস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "ইসলামী বিশ্ববিদ্যালয় ভর্তি (ঘ ইউনিট): ০৫-০৬"
+    },
+    {
+      "num": "৮.",
+      "questionText": "কে সর্বপ্রথম টাইপ সহযোগে বাংলা মুদ্রণ করেন?",
+      "options": [
+        "ক) স্যার উইলিয়াম জোনস",
+        "খ) স্যার উইলিয়াম কেরি",
+        "গ) রাজীবলোচন মুখোপাধ্যায়",
+        "ঘ) ব্রাসি হালহেড"
+      ],
+      "correctAnswer": "ঘ) ব্রাসি হালহেড",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "২৮তম বিসিএস"
+    },
+    {
+      "num": "১.",
+      "questionText": "শ্রীরামপুরের মিশনারীরা স্মরণীয় যে জন্য-",
+      "options": [
+        "ক) প্রথম বাংলা মুদ্রণ",
+        "খ) প্রথম বাংলা ধর্মপ্রচার",
+        "গ) প্রথম বাংলায় সংস্কার কাজ",
+        "ঘ) প্রথম বাংলা স্কুল"
+      ],
+      "correctAnswer": "ক) প্রথম বাংলা মুদ্রণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বিসিএস-’০৮"
+    },
+    {
+      "num": "২.",
+      "questionText": "শ্রীরামপুর মিশন প্রতিষ্ঠিত হয় কত সালে?",
+      "options": [
+        "ক) ১৮০০ সালে",
+        "খ) ১৮০১ সালে",
+        "গ) ১৮০২ সালে",
+        "ঘ) ১৮০৩ সালে"
+      ],
+      "correctAnswer": "ক) ১৮০০ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩.",
+      "questionText": "শ্রীরামপুর মিশনারি কর্তৃক মুদ্রিত প্রথম বাংলা সাময়িকী কোনটি?",
+      "options": [
+        "ক) সমাচার দর্পণ",
+        "খ) দিকদর্শন",
+        "গ) সংবাদ কৌমুদী",
+        "ঘ) বাঙ্গাল গেজেট"
+      ],
+      "correctAnswer": "খ) দিকদর্শন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "দিকদর্শন",
+      "examNameYear": "বিসিআইসি: Assistant Manager-’১৪"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

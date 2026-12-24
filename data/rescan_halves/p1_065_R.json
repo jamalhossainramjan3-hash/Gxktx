@@ -1,0 +1,320 @@
+{
+  "part": 1,
+  "pdfPage": 65,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১২৬",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ৩১. ক ৩২. ঘ ৩৩. খ ৩৪. খ ৩৫. খ ৩৬. ক ৩৭. ক; উত্তরপত্র: ৩৮. খ ৩৯. ক ৪০. ক ৪১. খ; উত্তরপত্র: ৪২. খ ৪৩. ক ৪৪. ঘ ৪৫. ঘ ৪৬. গ ৪৭. ঘ",
+  "mcqs": [
+    {
+      "num": "৩১",
+      "questionText": "বঙ্গভাষা কবিতার রচয়িতা কে?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) শামসুর রাহমান",
+        "গ) মাইকেল মধুসূদন দত্ত",
+        "ঘ) অমিয় চক্রবর্তী"
+      ],
+      "correctAnswer": "ক) রবীন্দ্রনাথ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বঙ্গভাষা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষা",
+      "examNameYear": "সহকারী পরিবার পরিকল্পনা কর্মকর্তা-১৬"
+    },
+    {
+      "num": "৩২",
+      "questionText": "মাইকেল মধুসূদন দত্তের 'বঙ্গভাষা' কবিতাটি কোন ছন্দে রচিত?",
+      "options": [
+        "ক) স্বরবৃত্ত",
+        "খ) অক্ষরবৃত্ত",
+        "গ) মাত্রাবৃত্ত",
+        "ঘ) অমিত্রাক্ষর ছন্দ"
+      ],
+      "correctAnswer": "ঘ) অমিত্রাক্ষর ছন্দ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বঙ্গভাষা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষা",
+      "examNameYear": "পরিবার পরিকল্পনা সহকারী লেকচারার-১৭"
+    },
+    {
+      "num": "৩৩",
+      "questionText": "বঙ্গভাষা সনেট প্রথম কী নামে লেখা হয়?",
+      "options": [
+        "ক) কবি-মাতৃভাষা",
+        "খ) মাতৃভাষা",
+        "গ) আত্মবিলাপ",
+        "ঘ) মহাজাগতিক অহংকার"
+      ],
+      "correctAnswer": "খ) মাতৃভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বঙ্গভাষা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩৪",
+      "questionText": "বঙ্গভাষা সনেটে ষটকের মিলবিন্যাস-",
+      "options": [
+        "ক) কখকখগগ",
+        "খ) কখগকখগ",
+        "গ) ককখখগগ",
+        "ঘ) গঘচগঘচ"
+      ],
+      "correctAnswer": "খ) কখগকখগ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বঙ্গভাষা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩৫",
+      "questionText": "“কেলিনু শৈবালে ভুলি কমল-কানন”- এখানে ‘কমল-কানন’ শব্দের ব্যাঙ্গার্থ-",
+      "options": [
+        "ক) পদ্মবন",
+        "খ) বাংলা ভাষা",
+        "গ) বিদেশী ভাষা",
+        "ঘ) ফুলের বাগান"
+      ],
+      "correctAnswer": "খ) বাংলা ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বঙ্গভাষা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষা",
+      "examNameYear": "জেলা শিক্ষা কর্মকর্তা-১০"
+    },
+    {
+      "num": "৩৬",
+      "questionText": "“ওরে বাছা মাতৃকোষে রতনের রাজি, এ ভিখারী দশা তবে কেন তোর আজি”- এ পঙক্তিদ্বয় কোন কবিতার অন্তর্গত?",
+      "options": [
+        "ক) বলাকা",
+        "খ) দারিদ্র্য",
+        "গ) বঙ্গভাষা",
+        "ঘ) চিত্রা"
+      ],
+      "correctAnswer": "ক) বলাকা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বঙ্গভাষা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষা",
+      "examNameYear": "স্বাস্থ্য মন্ত্রণালয় মেডিকেল টেকনিশিয়ান-২০"
+    },
+    {
+      "num": "৩৭",
+      "questionText": "হে বঙ্গ, ভাণ্ডারে তব বিবিধ রতন; তা সবে, (অবোধ আমি!) অবহেলা করি, পর-ধন-লোভে মত্ত, করিনু ভ্রমণ পরদেশে, ভিক্ষাবৃত্তি কুক্ষণে আচরি। এই পঙক্তিটি কোন কবির রচনা?",
+      "options": [
+        "ক) মাইকেল মধুসূদন দত্ত",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) নবীনচন্দ্র সেন",
+        "ঘ) কাজী নজরুল ইসলাম"
+      ],
+      "correctAnswer": "ক) মাইকেল মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বঙ্গভাষা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষা",
+      "examNameYear": "জনশক্তি কর্মসংস্থান উন্নয়ন ব্যুরো-১০"
+    },
+    {
+      "num": "৩৮",
+      "questionText": "মাইকেল মধুসূদন দত্তের ‘বীরাঙ্গনা’ কাব্য কোন ধরনের কাব্য?",
+      "options": [
+        "ক) মহাকাব্য",
+        "খ) পত্রকাব্য",
+        "গ) গীতিকাব্য",
+        "ঘ) আখ্যানকাব্য"
+      ],
+      "correctAnswer": "খ) পত্রকাব্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বীরাঙ্গনা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বীরাঙ্গনা",
+      "examNameYear": "প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়-১০; সমবায় অধিদপ্তর-১৪"
+    },
+    {
+      "num": "৩৯",
+      "questionText": "‘বীরাঙ্গনা’ কাব্যে পত্র সংখ্যা কত?",
+      "options": [
+        "ক) ১১",
+        "খ) ২১",
+        "গ) ৩১",
+        "ঘ) ৪১"
+      ],
+      "correctAnswer": "ক) ১১",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বীরাঙ্গনা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বীরাঙ্গনা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪০",
+      "questionText": "‘বীরাঙ্গনা’ কোন ছন্দে রচিত?",
+      "options": [
+        "ক) অমিত্রাক্ষর",
+        "খ) মাত্রাবৃত্ত",
+        "গ) অক্ষর বৃত্ত",
+        "ঘ) গদ্য কবিতা"
+      ],
+      "correctAnswer": "ক) অমিত্রাক্ষর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বীরাঙ্গনা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বীরাঙ্গনা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪১",
+      "questionText": "‘দশরথের প্রতি কৈকেয়ী’ কোন কাব্যের অন্তর্গত?",
+      "options": [
+        "ক) ডাক সংহিতা",
+        "খ) বীরাঙ্গনা",
+        "গ) ব্রজাঙ্গনা",
+        "ঘ) পদ্মাবতী"
+      ],
+      "correctAnswer": "খ) বীরাঙ্গনা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বীরাঙ্গনা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বীরাঙ্গনা",
+      "examNameYear": "উপজেলা প্রকল্প কর্মকর্তা-১৪"
+    },
+    {
+      "num": "৪২",
+      "questionText": "রাধা কৃষ্ণের বিষয়বস্তু বিষয়ক রচনা কোনটি?",
+      "options": [
+        "ক) শারদাগল",
+        "খ) ব্রজাঙ্গনা",
+        "গ) বঙ্গসুন্দরী",
+        "ঘ) কৃষ্ণকুমারী"
+      ],
+      "correctAnswer": "খ) ব্রজাঙ্গনা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ব্রজাঙ্গনা",
+      "examNameYear": "উপসহকারী প্রকৌশলী-১২"
+    },
+    {
+      "num": "৪৩",
+      "questionText": "মাইকেল মধুসূদন রচিত ‘ওড’ (ode) জাতীয় কাব্য কোনটি?",
+      "options": [
+        "ক) মেঘনাদবধ",
+        "খ) তিলোত্তমাসম্ভব",
+        "গ) বীরাঙ্গনা",
+        "ঘ) ব্রজাঙ্গনা"
+      ],
+      "correctAnswer": "ক) মেঘনাদবধ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪৪",
+      "questionText": "কোনটি মাইকেল মধুসূদন দত্তের রচনা নয়?",
+      "options": [
+        "ক) কৃষ্ণকুমারী",
+        "খ) পদ্মাবতী",
+        "গ) শর্মিষ্ঠা",
+        "ঘ) অকালকুষ্মাণ্ড"
+      ],
+      "correctAnswer": "ঘ) অকালকুষ্মাণ্ড",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বিভিন্ন সাহিত্যকর্ম",
+      "examNameYear": "পল্লী উন্নয়ন কর্মকর্তা-১১"
+    },
+    {
+      "num": "৪৫",
+      "questionText": "হায় রে কোথায় সে বিদ্যা, যে বিদ্যা বলে দুরে রাখে পারর্থী তোমার চরণে - উদ্ধৃত চরণ দুটির কবি কে?",
+      "options": [
+        "ক) রসূল বন্দ্যোপাধ্যায়",
+        "খ) বঙ্কিমচন্দ্র",
+        "গ) কৃষ্ণচন্দ্র রায়",
+        "ঘ) মাইকেল মধুসূদন দত্ত"
+      ],
+      "correctAnswer": "ঘ) মাইকেল মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "অন্যান্য",
+      "examNameYear": "পল্লী উন্নয়ন কর্মকর্তা-১০"
+    },
+    {
+      "num": "৪৬",
+      "questionText": "মাইকেল মধুসূদন দত্তের রচনা নয় কোনটি?",
+      "options": [
+        "ক) তিলোত্তমা সম্ভব কাব্য",
+        "খ) মেঘনাদবধ কাব্য",
+        "গ) রত্নাবলী/বীরাঙ্গনা কাব্য",
+        "ঘ) বঙ্গদর্শণ কাব্য"
+      ],
+      "correctAnswer": "গ) রত্নাবলী/বীরাঙ্গনা কাব্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বিভিন্ন সাহিত্যকর্ম",
+      "examNameYear": "বিসিএস পরীক্ষা"
+    },
+    {
+      "num": "৪৭",
+      "questionText": "জানিনে মরিতে হবে অমর কে কথা কবে চিরস্থির করে নীর, হায় রে জীবন-নদে কোন কবির উক্তি?",
+      "options": [
+        "ক) নবীনচন্দ্র সেন",
+        "খ) মাইকেল মধুসূদন দত্ত",
+        "গ) কায়কোবাদ",
+        "ঘ) বিহারীলাল চক্রবর্তী"
+      ],
+      "correctAnswer": "ঘ) বিহারীলাল চক্রবর্তী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বিহারীলাল চক্রবর্তী",
+      "chapterName": "অন্যান্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "অন্যান্য",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

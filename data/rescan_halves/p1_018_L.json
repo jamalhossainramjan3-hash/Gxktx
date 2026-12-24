@@ -1,0 +1,104 @@
+{
+  "part": 1,
+  "pdfPage": 18,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩৩",
+  "heading": "চণ্ডীদাস",
+  "answerKeyRaw": "উত্তরপত্র: ১. ক) চণ্ডীদাস ২. খ) চণ্ডীদাস ৩. গ) চণ্ডীদাস",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "শ্রীকৃষ্ণকীর্তন কাব্য রচনার পটভূমি কী?",
+      "options": [
+        "ক) রাধা-কৃষ্ণের প্রেম",
+        "খ) রাধা-কৃষ্ণের মান-অভিমান",
+        "গ) রাধা-কৃষ্ণের বিরহ",
+        "ঘ) রাধা-কৃষ্ণের মিলন"
+      ],
+      "correctAnswer": "ক) চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "শ্রীকৃষ্ণকীর্তন কাব্যটি কয়টি খণ্ডে বিভক্ত?",
+      "options": [
+        "ক) ১০টি",
+        "খ) ১৩টি",
+        "গ) ১৫টি",
+        "ঘ) ১৮টি"
+      ],
+      "correctAnswer": "খ) চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩",
+      "questionText": "কবি চণ্ডীদাস নাম কয়টি পাওয়া যায়?",
+      "options": [
+        "ক) একটি",
+        "খ) দুইটি",
+        "গ) তিনটি",
+        "ঘ) চারটি"
+      ],
+      "correctAnswer": "গ) চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "চৌদ্দতম বিসিএস"
+    },
+    {
+      "num": "৪",
+      "questionText": "শ্রীকৃষ্ণকীর্তন কাব্যটি কোথায় পাওয়া যায়?",
+      "options": [
+        "ক) চণ্ডীদাস",
+        "খ) বিদ্যাপতি",
+        "গ) চণ্ডীদাস",
+        "ঘ) চণ্ডীদাস"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "অষ্টম বিসিএস প্রিলিমিনারি"
+    },
+    {
+      "num": "৫",
+      "questionText": "নিচের কোন কাব্য রচনা করি?",
+      "options": [
+        "ক) চণ্ডীদাস",
+        "খ) চণ্ডীদাস",
+        "গ) চণ্ডীদাস",
+        "ঘ) চণ্ডীদাস"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "চৌদ্দতম বিসিএস প্রিলিমিনারি"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

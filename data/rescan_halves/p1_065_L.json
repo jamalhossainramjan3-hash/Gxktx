@@ -1,0 +1,374 @@
+{
+  "part": 1,
+  "pdfPage": 65,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১২৪",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১১. ক তিলোত্তমাসম্ভব ১২. গ তিলোত্তমাসম্ভব কাব্য ১৩. খ কাহিনীকাব্য। উত্তরপত্র: ১৪. ক ইটালিয়ান ১৫. খ ইতালির পেত্রার্ক ১৬. ঘ মধুসূদন দত্ত ১৭. গ মধুসূদন দত্ত ১৮. গ ১৪টি ১৯. খ দু'টি ২০. খ ৮, ২১. ক ষটক ২২. ক সনেট ২৩. খ চতুর্দশপদী ২৪. গ মাইকেল মধুসূদন দত্ত ২৫. গ প্রতিটি কবিতায় ১৪টি লাইন থাকবে ২৬. গ ১০২টি। উত্তরপত্র: ২৭. ক সনেট, ২৮. খ মধুসূদন দত্ত ২৯. গ চতুর্দশপদী ৩০. ঘ কপোতাক্ষ নদ",
+  "mcqs": [
+    {
+      "num": "১১",
+      "questionText": "মাইকেল মধুসূদনের প্রথম বাংলা কাব্য কোনটি?",
+      "options": [
+        "ক) মেঘনাদবধ",
+        "খ) তিলোত্তমাসম্ভব",
+        "গ) ব্রজাঙ্গনা",
+        "ঘ) বীরাঙ্গনা"
+      ],
+      "correctAnswer": "খ) তিলোত্তমাসম্ভব",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "তিলোত্তমাসম্ভব",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "তিলোত্তমাসম্ভব",
+      "examNameYear": ""
+    },
+    {
+      "num": "১২",
+      "questionText": "অমিত্রাক্ষর ছন্দে রচিত মাইকেল মধুসূদন দত্তের প্রথম কাব্য কোনটি?",
+      "options": [
+        "ক) ব্রজাঙ্গনা কাব্য",
+        "খ) বীরাঙ্গনা কাব্য",
+        "গ) তিলোত্তমাসম্ভব কাব্য",
+        "ঘ) মেঘনাদবধ কাব্য"
+      ],
+      "correctAnswer": "গ) তিলোত্তমাসম্ভব কাব্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "তিলোত্তমাসম্ভব",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "তিলোত্তমাসম্ভব",
+      "examNameYear": "জেলা প্রাথমিক শিক্ষা অফিসার-'০৫"
+    },
+    {
+      "num": "১৩",
+      "questionText": "মাইকেল মধুসূদন দত্তের তিলোত্তমাসম্ভব কাব্য' একটি -",
+      "options": [
+        "ক) পত্রকাব্য",
+        "খ) কাহিনীকাব্য",
+        "গ) মহাকাব্য",
+        "ঘ) খণ্ড কবিতার সংকলন"
+      ],
+      "correctAnswer": "খ) কাহিনীকাব্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "তিলোত্তমাসম্ভব",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "তিলোত্তমাসম্ভব",
+      "examNameYear": "বেসিক: নিরাপত্তা অপারেটর-'২৪; সহকারী রাজস্ব কর্মকর্তা-'১২"
+    },
+    {
+      "num": "১৪",
+      "questionText": "'সনেট' শব্দটি কোন ভাষা থেকে এসেছে?",
+      "options": [
+        "ক) জার্মানি",
+        "খ) ইংরেজি",
+        "গ) ইটালিয়ান",
+        "ঘ) গ্রিক"
+      ],
+      "correctAnswer": "ক) ইটালিয়ান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের হিসাব সহকারী-'২৩"
+    },
+    {
+      "num": "১৫",
+      "questionText": "সনেটের জনক -",
+      "options": [
+        "ক) বাংলার মধুসূদন",
+        "খ) ইতালির পেত্রার্ক",
+        "গ) ইংল্যান্ডের মিল্টন",
+        "ঘ) ইতালির দান্তে"
+      ],
+      "correctAnswer": "খ) ইতালির পেত্রার্ক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৬",
+      "questionText": "বাংলা সনেটের প্রবর্তক কে?",
+      "options": [
+        "ক) সত্যেন্দ্রনাথ দত্ত",
+        "খ) অমিয় চক্রবর্তী",
+        "গ) রবীন্দ্রনাথ ঠাকুর",
+        "ঘ) মধুসূদন দত্ত"
+      ],
+      "correctAnswer": "ঘ) মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "২৮তম বিসিএস; বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়: বিএড ভর্তি-'২৪; ঔষধ প্রশাসন অধিদপ্তর: অফিস সহকারী-'২৪"
+    },
+    {
+      "num": "১৭",
+      "questionText": "বাংলা ভাষায় প্রথম আধুনিক সনেট রচনা করেছেন কে?",
+      "options": [
+        "ক) সত্যেন্দ্রনাথ দত্ত",
+        "খ) গোবিন্দচন্দ্র দাস",
+        "গ) মধুসূদন দত্ত",
+        "ঘ) নবীনচন্দ্র সেন"
+      ],
+      "correctAnswer": "গ) মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "ডাক অধিদপ্তরের এসিমেটার-'১৮"
+    },
+    {
+      "num": "১৮",
+      "questionText": "সনেটে কয়টি চরণ থাকে?",
+      "options": [
+        "ক) ১২টি",
+        "খ) ১৬টি",
+        "গ) ১৪টি",
+        "ঘ) ১৫টি"
+      ],
+      "correctAnswer": "গ) ১৪টি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "গণপূর্ত অধিদপ্তর: অফিস সহায়ক-'২৩"
+    },
+    {
+      "num": "১৯",
+      "questionText": "সনেটের কয়টি অংশ?",
+      "options": [
+        "ক) একটি",
+        "খ) দু'টি",
+        "গ) তিনটি",
+        "ঘ) চারটি"
+      ],
+      "correctAnswer": "খ) দু'টি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "২৪তম বিসিএস (বাতিল); বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্পোরেশন: ক্লার্ক-'২৪; পায়রা বন্দর কর্তৃপক্ষের সহকারী সাব-ইন্সপেক্টর-'১৮"
+    },
+    {
+      "num": "২০",
+      "questionText": "Sonnet এর প্রথম ভাগে কত লাইন হয়?",
+      "options": [
+        "ক) ৮",
+        "খ) ১০",
+        "গ) ১২",
+        "ঘ) ১৪"
+      ],
+      "correctAnswer": "খ) ৮",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "জনপ্রশাসন মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-'১৮"
+    },
+    {
+      "num": "২১",
+      "questionText": "সনেটের শেষ অংশকে কী বলে?",
+      "options": [
+        "ক) ষটক",
+        "খ) অষ্টক",
+        "গ) শেষ সপ্তম",
+        "ঘ) ষষ্ঠী"
+      ],
+      "correctAnswer": "ক) ষটক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "সহকারী থানা শিক্ষা অফিসার (ATEO)-'১৫"
+    },
+    {
+      "num": "২২",
+      "questionText": "মাইকেল মধুসূদন দত্তের দেশপ্রেমের প্রবল প্রকাশ ঘটেছে -",
+      "options": [
+        "ক) মহাকাব্যে",
+        "খ) নাটকে",
+        "গ) সনেটে",
+        "ঘ) গদ্য সাহিত্যে"
+      ],
+      "correctAnswer": "ক) সনেটে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": "১৩তম বিসিএস; সহ. পরিচালক (পাসপোর্ট এন্ড ইমিগ্রেশন)-'০৩"
+    },
+    {
+      "num": "২৩",
+      "questionText": "সনেটকে বাংলায় কী বলা হয়?",
+      "options": [
+        "ক) সনেট",
+        "খ) অষ্টক পদ্য",
+        "গ) ষটক পদ্য",
+        "ঘ) চতুর্দশপদী কবিতা"
+      ],
+      "correctAnswer": "খ) চতুর্দশপদী কবিতা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সনেট",
+      "examNameYear": ""
+    },
+    {
+      "num": "২৪",
+      "questionText": "'চতুর্দশপদী কবিতাবলী' কার রচনা?",
+      "options": [
+        "ক) হেমচন্দ্র বন্দ্যোপাধ্যায়",
+        "খ) নবীনচন্দ্র সেন",
+        "গ) মাইকেল মধুসূদন দত্ত",
+        "ঘ) রঙ্গলাল বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "গ) মাইকেল মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চতুর্দশপদী কবিতাবলী",
+      "examNameYear": "২১তম বিসিএস"
+    },
+    {
+      "num": "২৫",
+      "questionText": "চতুর্দশপদী কবিতার অর্থ-",
+      "options": [
+        "ক) প্রতি লাইনে ১৪টি ধ্বনি থাকবে",
+        "খ) প্রতিটি কবিতায় ১৪টি লাইন থাকবে",
+        "গ) প্রতিটি লাইনে ১৪টি পদ থাকবে",
+        "ঘ) প্রতিটি বাক্যে ১৪টি মাত্রা থাকবে"
+      ],
+      "correctAnswer": "গ) প্রতিটি কবিতায় ১৪টি লাইন থাকবে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চতুর্দশপদী কবিতা",
+      "examNameYear": ""
+    },
+    {
+      "num": "২৬",
+      "questionText": "মধুসূদনের চতুর্দশপদী কবিতাবলী গ্রন্থে কতগুলো সনেট রয়েছে?",
+      "options": [
+        "ক) ৮২টি",
+        "খ) ৯২টি",
+        "গ) ১০২টি",
+        "ঘ) ১১৪টি"
+      ],
+      "correctAnswer": "গ) ১০২টি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "সনেট/চতুর্দশপদী কবিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চতুর্দশপদী কবিতাবলী",
+      "examNameYear": ""
+    },
+    {
+      "num": "২৭",
+      "questionText": "'কপোতাক্ষ নদ' কোন জাতীয় কবিতা?",
+      "options": [
+        "ক) গদ্য কবিতা",
+        "খ) গীতি কবিতা",
+        "গ) সনেট",
+        "ঘ) পয়ার"
+      ],
+      "correctAnswer": "ক) সনেট",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "কপোতাক্ষ নদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কপোতাক্ষ নদ",
+      "examNameYear": "পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়: সহকারী প্রকৌশলী (সিভিল)-'১৭"
+    },
+    {
+      "num": "২৮",
+      "questionText": "'কপোতাক্ষ নদ' কবিতাটি কার লেখা?",
+      "options": [
+        "ক) জীবনানন্দ দাশ",
+        "খ) জসীমউদ্‌দীন",
+        "গ) মধুসূদন দত্ত",
+        "ঘ) রবীন্দ্রনাথ ঠাকুর"
+      ],
+      "correctAnswer": "খ) মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "কপোতাক্ষ নদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কপোতাক্ষ নদ",
+      "examNameYear": "দিনাজপুর পল্লী বিদ্যুৎ সমিতি: মিটার রিডার কাম মেসেঞ্জার-'২৪; বিআরইবি কম্পিউটার মুদ্রাক্ষরিক-'২৩"
+    },
+    {
+      "num": "২৯",
+      "questionText": "'কপোতাক্ষ নদ' কবিতাটি কোন ধরনের?",
+      "options": [
+        "ক) গীতিধর্মী",
+        "খ) আখ্যানমূলক",
+        "গ) চতুর্দশপদী",
+        "ঘ) অমিত্রাক্ষর"
+      ],
+      "correctAnswer": "গ) চতুর্দশপদী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "কপোতাক্ষ নদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কপোতাক্ষ নদ",
+      "examNameYear": "স্থানীয় সরকার মন্ত্রণালয়: সহকারী প্রকৌশলী (সিভিল)-'১৭"
+    },
+    {
+      "num": "৩০",
+      "questionText": "মিছা মণি মুক্তা হেম, স্বদেশের প্রিয় প্রেম, তার চেয়ে রত্ন নাই আর'। -এই কবিতাংশের ভাব নিচের কোন কবিতায় প্রকট হয়ে ধরা দিয়েছে?",
+      "options": [
+        "ক) জীবন-সঙ্গীত",
+        "খ) আমার পরিচয়",
+        "গ) তাহারেই পড়ে মনে",
+        "ঘ) কপোতাক্ষ নদ"
+      ],
+      "correctAnswer": "ঘ) কপোতাক্ষ নদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "কপোতাক্ষ নদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কপোতাক্ষ নদ",
+      "examNameYear": "বাংলাদেশ ব্যাংক: এডি সহকারী পরিচালক-'২১"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

@@ -1,6 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0F5C6E"/>
-  <rect x="64" y="64" width="384" height="384" rx="76" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6"/>
-  <text x="256" y="305" text-anchor="middle" font-family="Noto Serif Bengali, Georgia, serif" font-size="230" font-weight="700" fill="#FFFFFF">ব</text>
-  <circle cx="384" cy="138" r="24" fill="#F59E0B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="IBA">
+  <defs>
+    <linearGradient id="ibaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="ibaGlow" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ibaAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#ibaBg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#ibaGlow)"/>
+  <rect x="12" y="12" width="488" height="488" rx="100" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2.5"/>
+
+  <!-- Geometric academic crest -->
+  <path d="M 256 118 L 265 130 L 256 142 L 247 130 Z" fill="url(#ibaAccent)"/>
+  <path d="M 251 153 L 208 138 L 208 148 L 251 163 Z" fill="url(#ibaAccent)"/>
+  <path d="M 261 153 L 304 138 L 304 148 L 261 163 Z" fill="url(#ibaAccent)"/>
+
+  <!-- Path-only IBA monogram -->
+  <rect x="101" y="192" width="28" height="148" rx="3" fill="#ffffff"/>
+  <path fill-rule="evenodd" d="M 157 192 H 217 C 245 192 259 207 259 230 C 259 246 250 257 238 262 C 254 267 265 280 265 299 C 265 325 248 340 218 340 H 157 Z M 185 216 V 252 H 214 C 226 252 232 245 232 234 C 232 223 226 216 214 216 Z M 185 274 V 316 H 217 C 230 316 237 308 237 295 C 237 282 230 274 217 274 Z" fill="#ffffff"/>
+  <path fill-rule="evenodd" d="M 331 192 H 363 L 411 340 H 382 L 372 309 H 322 L 312 340 H 283 Z M 347 228 L 328 287 H 366 Z" fill="#ffffff"/>
+
+  <!-- Precision baseline rule -->
+  <rect x="196" y="368" width="120" height="5" rx="2.5" fill="url(#ibaAccent)" opacity="0.92"/>
 </svg>

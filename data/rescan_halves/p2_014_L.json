@@ -1,0 +1,104 @@
+{
+  "part": 2,
+  "pdfPage": 14,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৮২",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "৪১. ®, যুগবাণী ৪২. ®, কাজী নজরুল ইসলাম ৪৩. ® সঞ্চিতা ৪৪. ®, কানাডা, ৪৫. ® ধ্রুব ৪৬. ® ১২ জুন ২০০৫, ঢাকা",
+  "mcqs": [
+    {
+      "num": "৪১",
+      "questionText": "বাংলাদেশের রণসঙ্গীতের রচয়িতা কে?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) আবুল হোসেন",
+        "ঘ) আল মাহমুদ"
+      ],
+      "correctAnswer": "ক) কাজী নজরুল ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "রণসঙ্গীত",
+      "examNameYear": "বাংলাদেশ গ্যাস ফিল্ড কোম্পানি - '১১"
+    },
+    {
+      "num": "৪২",
+      "questionText": "কাজী নজরুল ইসলাম রবীন্দ্রনাথকে উৎসর্গ করেছেন -",
+      "options": [
+        "ক) ব্যথার দান",
+        "খ) সঞ্চিতা",
+        "গ) বিষের বাঁশি",
+        "ঘ) রাজবন্দীর জবানবন্দী"
+      ],
+      "correctAnswer": "খ) সঞ্চিতা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সঞ্চিতা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪৩",
+      "questionText": "কোথায় কাজী নজরুল ইসলামকে নিয়ে চলচ্চিত্র নির্মিত হয়?",
+      "options": [
+        "ক) কানাডা",
+        "খ) যুক্তরাজ্য",
+        "গ) ভারত",
+        "ঘ) যুক্তরাষ্ট্র"
+      ],
+      "correctAnswer": "গ) ভারত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "পিজিআইসি কার্যালয় অডিট - '২১"
+    },
+    {
+      "num": "৪৪",
+      "questionText": "কাজী নজরুল ইসলাম অভিনীত চলচ্চিত্রের নাম কী?",
+      "options": [
+        "ক) ঢাকা",
+        "খ) গোরা",
+        "গ) পাতালপুরী",
+        "ঘ) গ্রহের ফের"
+      ],
+      "correctAnswer": "ঘ) গ্রহের ফের",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "গ্রহের ফের",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয়: ই ইউনিট ভর্তি - '২০; মানকসম্পদ অধিদপ্তর উপপরিচালক - '১৮"
+    },
+    {
+      "num": "৪৫",
+      "questionText": "কবে কোথায় প্রথম আন্তর্জাতিক নজরুল সম্মেলন অনুষ্ঠিত হয়?",
+      "options": [
+        "ক) ১১ জুন ২০০৫, কলকাতা",
+        "খ) ৮ জুন ২০০৫, ঢাকা",
+        "গ) ১৫ জুন ২০০৫, কলকাতা",
+        "ঘ) ১২ জুন ২০০৫, ঢাকা"
+      ],
+      "correctAnswer": "ঘ) ১২ জুন ২০০৫, ঢাকা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কাজী নজরুল ইসলাম",
+      "chapterName": "কাজী নজরুল ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বেসিক ব্যাংক উত্তমান সহকারী - '২১"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

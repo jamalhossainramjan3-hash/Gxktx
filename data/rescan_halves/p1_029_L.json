@@ -1,0 +1,86 @@
+{
+  "part": 1,
+  "pdfPage": 29,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৫২",
+  "heading": "ওরাকল বিসিএস বাংলা সাহিত্য",
+  "answerKeyRaw": "১. ক) মুহম্মদ মুকিম। ১. ক) ফেরদৌসী, ২. খ) ফারসি ৩. ঘ) পারস্য",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "‘গুল-ই বকাওলী’ গ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) মুহম্মদ মুকিম",
+        "খ) শাহ্‌ বারিদ খান",
+        "গ) ফকির গরীবুল্লাহ",
+        "ঘ) দৌলত উজির বাহরাম খান"
+      ],
+      "correctAnswer": "ক) মুহম্মদ মুকিম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মুহম্মদ মুকিম",
+      "chapterName": "গুল-ই বকাওলী",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "গুল-ই বকাওলী",
+      "examNameYear": "থানা সহকারী শিক্ষক-’০৪"
+    },
+    {
+      "num": "১",
+      "questionText": "‘শাহ্‌নামা’ মৌলিক গ্রন্থটি কার?",
+      "options": [
+        "ক) মালিক জায়সী",
+        "খ) ফেরদৌসী",
+        "গ) আলাওল",
+        "ঘ) দোনা গাজী"
+      ],
+      "correctAnswer": "খ) ফেরদৌসী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ফেরদৌসী",
+      "chapterName": "শাহ্‌নামা",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শাহ্‌নামা",
+      "examNameYear": "২৮তম বিসিএস; বাংলাদেশ পরিসংখ্যান ব্যুরো পরিসংখ্যান সহকারী-২০২০"
+    },
+    {
+      "num": "২",
+      "questionText": "‘শাহ্‌নামা’ কোন ভাষায় রচিত?",
+      "options": [
+        "ক) আরবি",
+        "খ) ফারসি",
+        "গ) উর্দু",
+        "ঘ) ফরাসি"
+      ],
+      "correctAnswer": "খ) ফারসি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ফেরদৌসী",
+      "chapterName": "শাহ্‌নামা",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শাহ্‌নামা",
+      "examNameYear": "ডাক-বিভাগীয় সহকারী শিক্ষক (ডেল্টা)-’১৮"
+    },
+    {
+      "num": "৩",
+      "questionText": "‘শাহ্‌নামা’ কোথাকার মহাকাব্য?",
+      "options": [
+        "ক) গ্রিস",
+        "খ) পারস্য",
+        "গ) রোম",
+        "ঘ) রাজস্থান"
+      ],
+      "correctAnswer": "ঘ) পারস্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ফেরদৌসী",
+      "chapterName": "শাহ্‌নামা",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শাহ্‌নামা",
+      "examNameYear": "রাজস্ব সহকারী কর্মকর্তা-’১৪"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

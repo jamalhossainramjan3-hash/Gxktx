@@ -1,0 +1,104 @@
+{
+  "part": 1,
+  "pdfPage": 6,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৫",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. খ) ব্রাহ্মী লিপি; ২. খ) খরোষ্ঠী লিপি; ৩. গ) অশোক; ৪. খ) ব্রাহ্মী লিপি; ৫. ঘ) গুপ্ত আমল, ৬. ক) সেন আমলে; ৭. গ) পাঠান আমলে; ৮. গ) বাংলা; ৯. ঘ) চর্যাপদ।",
+  "mcqs": [
+    {
+      "num": "৪.",
+      "questionText": "কোন আমলে ব্রাহ্মী লিপিতে কিছু কিছু পরিবর্তন দেখা যায়?",
+      "options": [
+        "ক) পাল আমল",
+        "খ) গুপ্ত আমল",
+        "গ) সেন আমল",
+        "ঘ) মুঘল আমল"
+      ],
+      "correctAnswer": "খ) গুপ্ত আমল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "উপানুষ্ঠানিক শিক্ষা ব্যুরো; অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক-'২০"
+    },
+    {
+      "num": "৫.",
+      "questionText": "কোন যুগে বাংলা লিপি ও অক্ষর গঠনের কাজ শুরু হয়?",
+      "options": [
+        "ক) পাল আমলে",
+        "খ) সেন আমলে",
+        "গ) পাঠান আমলে",
+        "ঘ) মুঘল আমলে"
+      ],
+      "correctAnswer": "ক) সেন আমলে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "জনশক্তি কর্মসংস্থান প্রশিক্ষণ ব্যুরো (অফিস সহকারী); ০৪-০৪"
+    },
+    {
+      "num": "৬.",
+      "questionText": "কোন শাসননামলে বাংলা লিপির স্থায়ী রূপ তৈরি করে অক্ষর গঠনের কাজ শুরু হয়?",
+      "options": [
+        "ক) সেন আমলে",
+        "খ) গুপ্ত আমলে",
+        "গ) পাঠান আমলে",
+        "ঘ) পাল আমলে"
+      ],
+      "correctAnswer": "গ) পাঠান আমলে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "থানা পরিদর্শক/উপ-থানা পরিদর্শক -'১১"
+    },
+    {
+      "num": "৭.",
+      "questionText": "বাংলা ভাষার নিজস্ব লিপি কোনটি?",
+      "options": [
+        "ক) ব্রাহ্মী",
+        "খ) মনিপুরি",
+        "গ) বাংলা",
+        "ঘ) কুটিল"
+      ],
+      "correctAnswer": "গ) বাংলা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "বিআরডিবি সহকারী পল্লী উন্নয়ন কর্মকর্তা -'২০"
+    },
+    {
+      "num": "৮.",
+      "questionText": "বাংলা লিপির প্রথম নিদর্শন পাওয়া যায়-",
+      "options": [
+        "ক) শ্রীকৃষ্ণকীর্তন",
+        "খ) চর্যাপদ",
+        "গ) বৈষ্ণব পদাবলী",
+        "ঘ) মঙ্গলকাব্য"
+      ],
+      "correctAnswer": "ঘ) চর্যাপদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "বিআরডিবি'র সহকারী পল্লী উন্নয়ন কর্মকর্তা -'২৩; ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তর স্টেশন অফিসার -'২১"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

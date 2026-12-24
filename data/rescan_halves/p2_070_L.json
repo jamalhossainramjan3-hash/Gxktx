@@ -1,0 +1,392 @@
+{
+  "part": 2,
+  "pdfPage": 70,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩৩৩",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ৪৩. খ মেজরের জেনারেল সুখবন্ত সিং, ৪৪. ক পান্না কায়সার, ৪৫. গ বাসন, ৪৬. ঘ রাইফেল রোটি আওরাত, ৪৭. ঘ হাওর নদী গ্রেনেড, ৪৮. ক মূলধারা ’৭১, ৪৯. গ এম. আর. আখতার মুকুল, ৫০. ক ফেরারী ডাইরী, ৫১. ক বন্দী শিবির থেকে ৫২. গ মোহাম্মাদ নূরুল কাদের, ৫৩. ঘ হাসান হাফিজুর রহমান ৫৪. খ আব্দুল গাফফার চৌধুরী, ৫৫. ঘ শাহরিয়ার কবির, ৫৬. ঘ কি চাহ হে শঙ্খচিল, ৫৭. ক জীবন ও রাজনৈতিক বাস্তবতা, ৫৮. গ আগুনের পরশমণি, ৫৯. ক কাবিলের বোন, ৬০. ঘ একটি কালো মেয়ের কথা, ৬১. খ মুক্তিযুদ্ধ, ৬২. ক আনিসুল হক, ৬৩. ক মুক্তিযুদ্ধ, ৬৪. ক তাহমিনা আনাম, ৬৫. গ সাদা গোলাপের আগুন, ৬৬. ক মূলধারা, ৬৭. ঘ মনজুরুল হক, ৬৮. ক বিদ্রোহী বাঙ্গালী, ৬৯. ক কী চাহ হে শঙ্খচিল, ৭০. ঘ নীল ময়ূরের যৌবন",
+  "mcqs": [
+    {
+      "num": "৫০",
+      "questionText": "নিচের কোন গ্রন্থটি মুক্তিযুদ্ধের পটভূমিতে রচিত?",
+      "options": [
+        "ক) ফেরারী ডাইরী",
+        "খ) স্মৃতিশৌধ",
+        "গ) আরেক ফাল্গুন",
+        "ঘ) স্মৃতির শহর"
+      ],
+      "correctAnswer": "ক) ফেরারী ডাইরী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "কপোরেসনের অফিস সহকারী- '২১; উপজেলা পরিসংখ্যান কর্মকর্তা- '১০"
+    },
+    {
+      "num": "৫১",
+      "questionText": "মুক্তিযুদ্ধ ভিত্তিক কাব্যগ্রন্থ কোনটি?",
+      "options": [
+        "ক) বন্দী শিবির থেকে",
+        "খ) পাতালে হাসপাতালে",
+        "গ) একদা এক রাজ্যে",
+        "ঘ) যখন উদ্যত সঙ্গীত"
+      ],
+      "correctAnswer": "ক) বন্দী শিবির থেকে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "",
+      "examNameYear": "ডাক অধিদপ্তরের এক্টমিটার- '১৮"
+    },
+    {
+      "num": "৫২",
+      "questionText": "'দুখ ছয়টি দিনে স্বাধীনতা' - মুক্তিযুদ্ধ বিষয়ক এ গ্রন্থটির রচয়িতা কে?",
+      "options": [
+        "ক) মোহাম্মদ নূরুল কাদের",
+        "খ) মঈনুল হাসান",
+        "গ) এম আর আখতার মুকুল",
+        "ঘ) আতাউর রহমান খান"
+      ],
+      "correctAnswer": "গ) মোহাম্মাদ নূরুল কাদের",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মোহাম্মদ নূরুল কাদের",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "দুখ ছয়টি দিনে স্বাধীনতা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫৩",
+      "questionText": "'বাংলাদেশের মুক্তিযুদ্ধের ইতিহাস ও দলিলপত্র' নামক গ্রন্থটির সম্পাদক -",
+      "options": [
+        "ক) বদরুদ্দীন উমর",
+        "খ) আল মাহমুদ",
+        "গ) তাজউদ্দীন আহমেদ",
+        "ঘ) হাসান হাফিজুর রহমান"
+      ],
+      "correctAnswer": "ঘ) হাসান হাফিজুর রহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হাসান হাফিজুর রহমান",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "বাংলাদেশের মুক্তিযুদ্ধের ইতিহাস ও দলিলপত্র",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫৪",
+      "questionText": "'বাংলাদেশ কথা কয়' - গ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) সিরাজুল ইসলাম চৌধুরী",
+        "খ) আব্দুল গাফফার চৌধুরী",
+        "গ) কর্নেল (অব) শওকত আলী",
+        "ঘ) জেনারেলে জগজিৎ সিং অরোরা"
+      ],
+      "correctAnswer": "খ) আব্দুল গাফফার চৌধুরী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আব্দুল গাফফার চৌধুরী",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বাংলাদেশ কথা কয়",
+      "examNameYear": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়; নিরাপদ সড়ক (পুরুষ)- '২৪"
+    },
+    {
+      "num": "৫৫",
+      "questionText": "'একাত্তরের গীত' গ্রন্থটির রচয়িতা কে?",
+      "options": [
+        "ক) সৈয়দ শামসুল হক",
+        "খ) মামুনুর রশীদ",
+        "গ) সেলিম আল দীন",
+        "ঘ) শাহরিয়ার কবির"
+      ],
+      "correctAnswer": "ঘ) শাহরিয়ার কবির",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শাহরিয়ার কবির",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "একাত্তরের গীত",
+      "examNameYear": "সিভিল এভিয়েশন অথরিটি"
+    },
+    {
+      "num": "৫৬",
+      "questionText": "মুক্তিযুদ্ধের একটি নাটক -",
+      "options": [
+        "ক) আমি বিজয় দেখেছি",
+        "খ) একাত্তরের দিনগুলি",
+        "গ) তরঙ্গভঙ্গ",
+        "ঘ) কী চাহ হে শঙ্খচিল"
+      ],
+      "correctAnswer": "ঘ) কি চাহ হে শঙ্খচিল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "৪র্থ বিসিএস; বাংলাদেশ রেলওয়ে-এর সহকারী স্টেশন মাস্টার- '২২"
+    },
+    {
+      "num": "৫৭",
+      "questionText": "মুক্তিযুদ্ধভিত্তিক নাটক কোনটি?",
+      "options": [
+        "ক) ক্রীতদাসের হাসি",
+        "খ) জীবন ও রাজনৈতিক বাস্তবতা",
+        "গ) কান্নাপর্ব",
+        "ঘ) প্রদোষে প্রাকৃতজন"
+      ],
+      "correctAnswer": "ক) জীবন ও রাজনৈতিক বাস্তবতা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "",
+      "examNameYear": "৪৫তম বিসিএস"
+    },
+    {
+      "num": "৫৮",
+      "questionText": "মুক্তিযুদ্ধ বিষয়ক উপন্যাস কোনটি?",
+      "options": [
+        "ক) চোখের বালি",
+        "খ) আনোয়ারা",
+        "গ) আগুনের পরশমণি",
+        "ঘ) পথের পাঁচালী"
+      ],
+      "correctAnswer": "গ) আগুনের পরশমণি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ূন আহমেদ",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "আগুনের পরশমণি",
+      "examNameYear": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়; কম্পিউটার অপারেটর/সাঁটলিপিকার/উচ্চমান সহকারী- '২০"
+    },
+    {
+      "num": "৫৯",
+      "questionText": "মুক্তিযুদ্ধ ভিত্তিক উপন্যাস কোনটি?",
+      "options": [
+        "ক) কাবিলের বোন",
+        "খ) প্রতিদিন একদিন",
+        "গ) আর্তনাদে বির্বণ",
+        "ঘ) কোনোটিই নয়"
+      ],
+      "correctAnswer": "ক) কাবিলের বোন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবু জাফর শামসুদ্দীন",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কাবিলের বোন",
+      "examNameYear": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর; সাঁট লিপিকার কাম কম্পিউটার অপারেটর/মুদ্রাক্ষরিক- '২০"
+    },
+    {
+      "num": "৬০",
+      "questionText": "মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?",
+      "options": [
+        "ক) তেইশ নাম্বার তৈলচিত্র",
+        "খ) আয়নামতির পালা",
+        "গ) ইছামতি",
+        "ঘ) একটি কালো মেয়ের কথা"
+      ],
+      "correctAnswer": "ঘ) একটি কালো মেয়ের কথা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "একটি কালো মেয়ের কথা",
+      "examNameYear": "স্বাস্থ্য অধিদপ্তর; মেডিকেল টেকনোলজিস্ট- '২০"
+    },
+    {
+      "num": "৬১",
+      "questionText": "রশীদ হায়দারের 'খাঁচায়' উপন্যাসের পটভূমি হলো -",
+      "options": [
+        "ক) ভাষা আন্দোলন",
+        "খ) মুক্তিযুদ্ধ",
+        "গ) স্বৈরাচার বিরোধী আন্দোলন",
+        "ঘ) ছাত্র আন্দোলন"
+      ],
+      "correctAnswer": "খ) মুক্তিযুদ্ধ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রশীদ হায়দার",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "খাঁচায়",
+      "examNameYear": "কারিগরী শিক্ষা অধিদপ্তর; জুনিয়র ইন্সট্রাক্টর- '২০"
+    },
+    {
+      "num": "৬২",
+      "questionText": "মুক্তিযুদ্ধ বিষয়ক উপন্যাস 'মা' রচনা করেন-",
+      "options": [
+        "ক) হুমায়ূন আহমেদ",
+        "খ) হুমায়ূন আজাদ",
+        "গ) সৈয়দ শামসুল হক",
+        "ঘ) আনিসুল হক"
+      ],
+      "correctAnswer": "ক) আনিসুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আনিসুল হক",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "মা",
+      "examNameYear": "কৃষি ব্যাংক- '২০"
+    },
+    {
+      "num": "৬৩",
+      "questionText": "শওকত আলীর 'যাত্রা' উপন্যাসের কাহিনী হলো -",
+      "options": [
+        "ক) মুক্তিযুদ্ধ",
+        "খ) গণ-অভ্যুত্থান",
+        "গ) ভাষা-আন্দোলন",
+        "ঘ) যুদ্ধবিজয়ের উল্লাস"
+      ],
+      "correctAnswer": "ক) মুক্তিযুদ্ধ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শওকত আলী",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "যাত্রা",
+      "examNameYear": "সাঁট মুদ্রাক্ষরিক; সিভিল এভিয়েশন অফিসের স্টেশন মাস্টার- '২২"
+    },
+    {
+      "num": "৬৪",
+      "questionText": "'এ গোল্ডেন এজ' উপন্যাসটির রচয়িতা?",
+      "options": [
+        "ক) তাহমিনা আনাম",
+        "খ) সৈয়দ মনজুরুল ইসলাম",
+        "গ) মনিকা আলী",
+        "ঘ) এদের কেউ নন"
+      ],
+      "correctAnswer": "ক) তাহমিনা আনাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "তাহমিনা আনাম",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "এ গোল্ডেন এজ",
+      "examNameYear": "বাংলাদেশ ওয়েল, গ্যাস ও মিনারেল কর্পোরেশন অ্যাসিস্ট্যান্ট ম্যানেজার- '১১"
+    },
+    {
+      "num": "৬৫",
+      "questionText": "মুক্তিযুদ্ধের বীরাঙ্গনাদের জীবনবৃত্তান্ত জিয়া হায়দারের কোন নাটকে ফুটেছে?",
+      "options": [
+        "ক) পঙ্কজ বিভাস",
+        "খ) শুভ্র কল্যাণ আনন্দ",
+        "গ) সাদা গোলাপের আগুন",
+        "ঘ) মুক্তি মুক্তি"
+      ],
+      "correctAnswer": "গ) সাদা গোলাপের আগুন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জিয়া হায়দার",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "সাদা গোলাপের আগুন",
+      "examNameYear": "সিজিডিএফ এর অডিটর- '২২"
+    },
+    {
+      "num": "৬৬",
+      "questionText": "১৯৭১ সালের মুক্তিযুদ্ধবিষয়ক পুস্তক কোনটি?",
+      "options": [
+        "ক) বিদ্রোহী বাঙালি",
+        "খ) মূলধারা-৭১",
+        "গ) বাঙালির ইতিহাস",
+        "ঘ) বাংলার বিদ্রোহী"
+      ],
+      "correctAnswer": "ক) মূলধারা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "পরিবেশ ও বন মন্ত্রণালয়ের রিসার্চ অফিসার- '০৮"
+    },
+    {
+      "num": "৬৭",
+      "questionText": "মুক্তিযুদ্ধভিত্তিক আত্মজীবনী 'A story of my Time' গ্রন্থের লেখক কে?",
+      "options": [
+        "ক) মোঃ সাহাবউদ্দিন",
+        "খ) মোঃ আব্দুল হামিদ",
+        "গ) মনজুরুল হক",
+        "ঘ) নজরুল ইসলাম"
+      ],
+      "correctAnswer": "ঘ) মনজুরুল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মনজুরুল হক",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "A story of my Time",
+      "examNameYear": "সিভিল সার্জন কার্যালয়, কুমিল্লা; স্বাস্থ্য সহকারী- '২৪"
+    },
+    {
+      "num": "৬৮",
+      "questionText": "১৯৭১ সালের মুক্তিযুদ্ধ বিষয়ক পুস্তক কোনটি?",
+      "options": [
+        "ক) বাংলার বিদ্রোহী",
+        "খ) মূলধারা",
+        "গ) বিদ্রোহী বাঙালী",
+        "ঘ) বাঙালীর ইতিহাস"
+      ],
+      "correctAnswer": "ক) বিদ্রোহী বাঙ্গালী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "বৈরিভক; এয়ারপোর্ট ফায়ার লিডার- '২৪"
+    },
+    {
+      "num": "৬৯",
+      "questionText": "মুক্তিযুদ্ধভিত্তিক নাটক কোনটি?",
+      "options": [
+        "ক) ছেঁড়াতার",
+        "খ) বাকি ইতিহাস",
+        "গ) কী চাহ হে শঙ্খচিল",
+        "ঘ) ঢাকা"
+      ],
+      "correctAnswer": "ক) কী চাহ হে শঙ্খচিল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "কী চাহ হে শঙ্খচিল",
+      "examNameYear": "ডাক অধিদপ্তর; ইন্সপেক্টর- '২৪"
+    },
+    {
+      "num": "৭০",
+      "questionText": "মুক্তিযুদ্ধ-কেন্দ্রিক উপন্যাস নয় কোনটি?",
+      "options": [
+        "ক) যাত্রা",
+        "খ) দুই সৈনিক",
+        "গ) রাইফেল রোটি আওরাত",
+        "ঘ) নীল ময়ূরের যৌবন"
+      ],
+      "correctAnswer": "ঘ) নীল ময়ূরের যৌবন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মুক্তিযুদ্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "",
+      "examNameYear": "প্রবাসী কল্যাণ মন্ত্রণালয়ের উপ-সহকারী পরিচালক- '১৭"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

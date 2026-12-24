@@ -1,0 +1,206 @@
+{
+  "part": 1,
+  "pdfPage": 50,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৪৯",
+  "heading": "ওরাকল বিসিএস — বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. ক ২. খ ৩. ঘ ৪. ক ৫. খ ৬. ক ৭. খ ৮. ক ৯. ক ১০. খ",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "বাংলা ভাষার প্রথম উপন্যাসিক কে?",
+      "options": [
+        "ক) প্যারীচাঁদ মিত্র",
+        "খ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "গ) অক্ষয়কুমার দত্ত",
+        "ঘ) মধুসূদন দত্ত"
+      ],
+      "correctAnswer": "ক) প্যারীচাঁদ মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "আলালের ঘরের দুলাল",
+      "examNameYear": "সহকারী পরিচালক-১৪"
+    },
+    {
+      "num": "২",
+      "questionText": "প্যারীচাঁদ মিত্রের ছদ্মনাম কী?",
+      "options": [
+        "ক) হুতোম প্যাঁচা",
+        "খ) টেকচাঁদ ঠাকুর",
+        "গ) বনফুল",
+        "ঘ) নীললোহিত"
+      ],
+      "correctAnswer": "খ) টেকচাঁদ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছদ্মনাম ও উপাধি",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩",
+      "questionText": "'আলালের ঘরের দুলাল' উপন্যাসটি কার লেখা?",
+      "options": [
+        "ক) রামমোহন রায়",
+        "খ) ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "গ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "ঘ) প্যারীচাঁদ মিত্র"
+      ],
+      "correctAnswer": "ঘ) প্যারীচাঁদ মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "আলালের ঘরের দুলাল",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪",
+      "questionText": "'আলালের ঘরের দুলাল' উপন্যাস প্রথমে কোন পত্রিকায় ধারাবাহিকভাবে প্রকাশিত হয়?",
+      "options": [
+        "ক) বিবিধার্থ সংগ্রহ",
+        "খ) মাসিক পত্রিকা",
+        "গ) সংবাদ প্রভাকর",
+        "ঘ) বঙ্গদর্শন"
+      ],
+      "correctAnswer": "ক) বিবিধার্থ সংগ্রহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "আলালের ঘরের দুলাল",
+      "examNameYear": "৩৫তম বিসিএস"
+    },
+    {
+      "num": "৫",
+      "questionText": "প্যারীচাঁদ মিত্রের 'আলালের ঘরের দুলাল' প্রথম গ্রন্থাকারে প্রকাশিত হয় কত সালে?",
+      "options": [
+        "ক) ১৮৫৮ সালে",
+        "খ) ১৮৫৭ সালে",
+        "গ) ১৮৪৮ সালে",
+        "ঘ) ১৮৬৩ সালে"
+      ],
+      "correctAnswer": "খ) ১৮৫৭ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "আলালের ঘরের দুলাল",
+      "examNameYear": ""
+    },
+    {
+      "num": "৬",
+      "questionText": "'আলালের ঘরের দুলাল'",
+      "options": [
+        "ক) বঙ্কিমচন্দ্র প্রণীত গ্রন্থ",
+        "খ) বিদ্যাসাগর প্রণীত গ্রন্থ",
+        "গ) রবীন্দ্রনাথ প্রণীত গ্রন্থ",
+        "ঘ) কালীপ্রসন্ন সিংহ প্রণীত গ্রন্থ"
+      ],
+      "correctAnswer": "ক) বঙ্কিমচন্দ্র প্রণীত গ্রন্থ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "আলালের ঘরের দুলাল",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭",
+      "questionText": "'ঠকচাচা' কোন উপন্যাসের চরিত্র?",
+      "options": [
+        "ক) ইতিহাসমালা",
+        "খ) আলালের ঘরের দুলাল",
+        "গ) রত্নবতী",
+        "ঘ) কপালকুণ্ডলা"
+      ],
+      "correctAnswer": "খ) আলালের ঘরের দুলাল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "আলালের ঘরের দুলাল",
+      "examNameYear": ""
+    },
+    {
+      "num": "৮",
+      "questionText": "বাংলা গদ্য সাহিত্য কোন লেখকের রচনা রীতিকে 'আলালী ভাষা' আখ্যা দেয়া হয়?",
+      "options": [
+        "ক) প্যারীচাঁদ মিত্র",
+        "খ) বঙ্কিমচন্দ্র রায়",
+        "গ) কালীপ্রসন্ন সিংহ",
+        "ঘ) মাইকেল মধুসূদন দত্ত"
+      ],
+      "correctAnswer": "ক) প্যারীচাঁদ মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৯",
+      "questionText": "'আধ্যাত্মিকা' উপন্যাসের লেখক কে?",
+      "options": [
+        "ক) প্যারীচাঁদ মিত্র",
+        "খ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "গ) দয়ারাম বন্দ্যোপাধ্যায়",
+        "ঘ) শরৎচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "ক) প্যারীচাঁদ মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "আধ্যাত্মিকা",
+      "examNameYear": "৩৩তম বিসিএস"
+    },
+    {
+      "num": "১০",
+      "questionText": "প্যারীচাঁদ মিত্রের লেখা নয় -",
+      "options": [
+        "ক) মদ খাওয়া বড় দায় জাত থাকার কি উপায়",
+        "খ) বিষবৃক্ষ",
+        "গ) রামারঞ্জন",
+        "ঘ) ব্রজবিলাস"
+      ],
+      "correctAnswer": "খ) বিষবৃক্ষ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্যারীচাঁদ মিত্র",
+      "chapterName": "প্যারীচাঁদ মিত্র",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": ""
+    }
+  ],
+  "written": [
+    {
+      "num": "১",
+      "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়কে বাংলা উপন্যাসের জনক বলা হয় কেন?",
+      "printedAnswer": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়কে বাংলা উপন্যাসের জনক বলা হয় কারণ তার পূর্বে খ্রিস্টান মিশনারিদের অনুবাদের উপন্যাস এবং প্যারীচাঁদ মিত্রের 'আলালের ঘরের দুলাল' (১৮৫৮) এবং কালীপ্রসন্ন সিংহের 'হুতোম প্যাঁচার নকশা' (১৮৬২) প্রকাশিত হলেও বঙ্কিমচন্দ্রই প্রথম শিল্পসম্মত সার্থক উপন্যাসের স্রষ্টা।",
+      "writerName": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দুর্গেশনন্দিনী",
+      "examNameYear": "৩৫তম লিখিত"
+    }
+  ],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

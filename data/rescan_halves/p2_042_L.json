@@ -1,0 +1,158 @@
+{
+  "part": 2,
+  "pdfPage": 42,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৩৮",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ২. ক) রাবেয়া খাতুন, ৩. খ) ১৯৭৩ সাল, ৩. গ) রাবেয়া খাতুন, ৫. ক) ড. নীলিমা ইব্রাহিম, ২. খ) ড. নীলিমা ইব্রাহিম ৩. গ) ড. নীলিমা ইব্রাহিম, ৪. গ) ড. নীলিমা ইব্রাহিম, ৫. ঘ) আমি বীরাঙ্গনা বলছি",
+  "mcqs": [
+    {
+      "num": "২",
+      "questionText": "রাবেয়া খাতুন বাংলা একাডেমি পুরস্কার পান -",
+      "options": [
+        "ক) ১৯৭২ সাল",
+        "খ) ১৯৭৩ সাল",
+        "গ) ১৯৭৪ সাল",
+        "ঘ) ১৯৭৫ সাল"
+      ],
+      "correctAnswer": "খ) ১৯৭৩ সাল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাবেয়া খাতুন",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "রাবেয়া খাতুন",
+      "examNameYear": "সহকারী তথ্য অফিসার-০৮"
+    },
+    {
+      "num": "৩",
+      "questionText": "'ফেরারী সূর্য' উপন্যাসের রচয়িতা -",
+      "options": [
+        "ক) সেলিনা হোসেন",
+        "খ) রাবেয়া খাতুন",
+        "গ) রিজিয়া খান",
+        "ঘ) ড. নীলিমা ইব্রাহিম"
+      ],
+      "correctAnswer": "খ) রাবেয়া খাতুন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাবেয়া খাতুন",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "ফেরারী সূর্য",
+      "examNameYear": "তথ্য মন্ত্রণালয়ের অধীন বাংলাদেশ কোস্ট গার্ডের উপ-সহকারী প্রকৌশলী (পুর)-২০"
+    },
+    {
+      "num": "৫",
+      "questionText": "নীলিমা ইব্রাহিমের বিখ্যাত গ্রন্থটির নাম -",
+      "options": [
+        "ক) নীলিমা ইব্রাহিমের সহকারী তথ্য অফিসার-২২",
+        "খ) আমি বাঙালি বলছি",
+        "গ) আমি বীরাঙ্গনা বলছি",
+        "ঘ) বাঙালি জীবনে রমণী"
+      ],
+      "correctAnswer": "গ) আমি বীরাঙ্গনা বলছি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ড. নীলিমা ইব্রাহিম",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "আমি বীরাঙ্গনা বলছি",
+      "examNameYear": ""
+    },
+    {
+      "num": "১",
+      "questionText": "'বিশ শতকের মেয়ে' উপন্যাসটির রচয়িতা কে?",
+      "options": [
+        "ক) ড. নীলিমা ইব্রাহিম",
+        "খ) আনিস চৌধুরী",
+        "গ) আনোয়ারা পাশা",
+        "ঘ) শহীদুল্লা কায়সার"
+      ],
+      "correctAnswer": "ক) ড. নীলিমা ইব্রাহিম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ড. নীলিমা ইব্রাহিম",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "বিশ শতকের মেয়ে",
+      "examNameYear": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর সহকারী -২০"
+    },
+    {
+      "num": "২",
+      "questionText": "'আমি বীরাঙ্গনা বলছি' গ্রন্থের লেখক কে?",
+      "options": [
+        "ক) ড. নীলিমা ইব্রাহিম",
+        "খ) বেগম সুফিয়া কামাল",
+        "গ) বেগম রোকেয়া বেগম",
+        "ঘ) পান্না কায়সার"
+      ],
+      "correctAnswer": "ক) ড. নীলিমা ইব্রাহিম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ড. নীলিমা ইব্রাহিম",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "আমি বীরাঙ্গনা বলছি",
+      "examNameYear": "রেলওয়ে স্টেশন মাস্টার-২০"
+    },
+    {
+      "num": "৩",
+      "questionText": "'রমনা পার্কে' নাটকটি কে রচনা করেছেন?",
+      "options": [
+        "ক) মুনীর চৌধুরী",
+        "খ) শাহাদৎ হোসেন",
+        "গ) সৈয়দ ওয়ালীউল্লাহ",
+        "ঘ) ড. নীলিমা ইব্রাহিম"
+      ],
+      "correctAnswer": "ঘ) ড. নীলিমা ইব্রাহিম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ড. নীলিমা ইব্রাহিম",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "রমনা পার্কে",
+      "examNameYear": "প্রাথমিক প্রধান শিক্ষক (জেনারেল)-২১"
+    },
+    {
+      "num": "৪",
+      "questionText": "'কেয়া বন সঞ্চারিণী' ও 'বিশ শতকের মেয়ে' - উপন্যাসদ্বয়ের রচয়িতা কে?",
+      "options": [
+        "ক) ইসহাক চাধারী",
+        "খ) সেলিনা হোসেন",
+        "গ) রাহাত খান",
+        "ঘ) ড. নীলিমা ইব্রাহিম"
+      ],
+      "correctAnswer": "ঘ) ড. নীলিমা ইব্রাহিম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ড. নীলিমা ইব্রাহিম",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কেয়া বন সঞ্চারিণী; বিশ শতকের মেয়ে",
+      "examNameYear": ""
+    },
+    {
+      "num": "১",
+      "questionText": "'কালো বরফ' উপন্যাসটির বিষয়:",
+      "options": [
+        "ক) তেভাগা আন্দোলন",
+        "খ) ভাষা আন্দোলন",
+        "গ) মুক্তিযুদ্ধ",
+        "ঘ) দেশভাগ"
+      ],
+      "correctAnswer": "ঘ) দেশভাগ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাহমুদুল হক",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "কালো বরফ",
+      "examNameYear": "৪০তম বিসিএস"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

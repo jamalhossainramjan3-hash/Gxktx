@@ -1,0 +1,80 @@
+{
+  "part": 2,
+  "pdfPage": 39,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৩৩",
+  "heading": "রাজশেখর বসু (১৮৮০-১৯৬০)",
+  "answerKeyRaw": "১. খ) রাজশেখর বসু ২. ক) রাজশেখর বসু ৩. গ) রাজশেখর বসু",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "'পরশুরাম' কার ছদ্মনাম?",
+      "options": [
+        "ক) সৈয়দ মুজতবা আলী",
+        "খ) রাজশেখর বসু",
+        "গ) মনোজ বসু",
+        "ঘ) মানিক বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "খ) রাজশেখর বসু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাজশেখর বসু",
+      "chapterName": "রাজশেখর বসু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছদ্মনাম ও উপাধি",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "'হাসির গল্পকার' কাকে বলা হয়?",
+      "options": [
+        "ক) শিবরাম চক্রবর্তী",
+        "খ) রাজশেখর বসু",
+        "গ) ভানু সিংহ",
+        "ঘ) গোপাল ভাড়"
+      ],
+      "correctAnswer": "ক) রাজশেখর বসু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাজশেখর বসু",
+      "chapterName": "রাজশেখর বসু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩",
+      "questionText": "বাংলা ভাষার বহুল প্রচলিত অভিধান 'চলন্তিকা'-এর প্রণেতা কে?",
+      "options": [
+        "ক) কাজী আব্দুল ওদুদ",
+        "খ) হরিচরণ বন্দ্যোপাধ্যায়",
+        "গ) রাজশেখর বসু",
+        "ঘ) সুবল চন্দ্র মিত্র"
+      ],
+      "correctAnswer": "গ) রাজশেখর বসু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাজশেখর বসু",
+      "chapterName": "রাজশেখর বসু",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চলন্তিকা",
+      "examNameYear": "প্রাক প্রাথমিক ও গণশিক্ষা দপ্তর কর্তৃপক্ষ, বিভিন্ন পদ-'২০"
+    }
+  ],
+  "written": [
+    {
+      "num": "১",
+      "questionText": "হাসান আজিজুল হক রচিত ছোটগল্পের পরিচয় দিন।",
+      "printedAnswer": "ছোটগল্পে মানুষের জীবনধারাকে তুলে ধরতে উৎসাহী গল্পকার হাসান আজিজুল হক। সাম্প্রতিককালে তিনি স্বতন্ত্র দৃষ্টিভঙ্গির পরিচয় দিতে সক্ষম হয়েছেন। তাঁর রচিত ছোটগল্পে তিনি",
+      "writerName": "হাসান আজিজুল হক",
+      "chapterName": "হাসান আজিজুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "",
+      "examNameYear": ""
+    }
+  ],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

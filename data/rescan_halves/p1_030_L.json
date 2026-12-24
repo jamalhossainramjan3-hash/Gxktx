@@ -1,0 +1,68 @@
+{
+  "part": 1,
+  "pdfPage": 30,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৫৮",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "১. (ঘ) রোসাং ২. (খ) রোসাং ৩. (খ) সপ্তদশ শতক ৪. (গ) দৌলত কাজী ৫. (ক) দৌলত কাজী ৬. (খ) দৌলত কাজী ৭. (ক) দৌলত কাজী ৮. (ঘ) কাব্য ৯. (খ) কবি মরদন ১০. (ক) কায়কোবাদ",
+  "mcqs": [
+    {
+      "num": "৮.",
+      "questionText": "'চন্দ্রাবতী' কী?",
+      "options": [
+        "ক) নাটক",
+        "খ) কাব্য",
+        "গ) পদাবলি",
+        "ঘ) পালাগান"
+      ],
+      "correctAnswer": "ঘ) কাব্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মধ্যযুগ",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চন্দ্রাবতী",
+      "examNameYear": "৩৮তম বিসিএস; বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড: লাইনম্যান-'২৫; পোস্টমাস্টার জেনারেলের কার্যালয়ে মেইল অপারেটর (খুলনা অঞ্চল)-'২৩"
+    },
+    {
+      "num": "৯.",
+      "questionText": "'নসীরাnama' কাব্য কার রচনা?",
+      "options": [
+        "ক) দৌলত কাজী",
+        "খ) কবি মরদন",
+        "গ) কোরেসী",
+        "ঘ) মাগন ঠাকুর"
+      ],
+      "correctAnswer": "খ) কবি মরদন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কবি মরদন",
+      "chapterName": "মধ্যযুগ",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নসীরাnama",
+      "examNameYear": "জীবন বীমা কর্পোরেশনে উচ্চমান সহকারী-'২১"
+    },
+    {
+      "num": "১০.",
+      "questionText": "নিচের কোন জন মধ্যযুগের কবি নন?",
+      "options": [
+        "ক) কায়কোবাদ",
+        "খ) আলাওল",
+        "গ) মাগন ঠাকুর",
+        "ঘ) জ্ঞানদাস"
+      ],
+      "correctAnswer": "ক) কায়কোবাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কায়কোবাদ",
+      "chapterName": "মধ্যযুগ",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "রূপালী ব্যাংক লি. জুনিয়র অফিসার-'১৬"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,410 @@
+{
+  "part": 1,
+  "pdfPage": 79,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৬৩",
+  "heading": "রবীন্দ্রনাথ ঠাকুর",
+  "answerKeyRaw": "",
+  "mcqs": [
+    {
+      "num": "১.",
+      "questionText": "রবীন্দ্রনাথ ঠাকুরের প্রথম প্রকাশিত গদ্যগ্রন্থ -",
+      "options": [
+        "ক) ইউরোপ প্রবাসীর পত্র",
+        "খ) ইউরোপ যাত্রীর ডায়েরি",
+        "গ) জাপান যাত্রীর পত্র",
+        "ঘ) জাযাত্রীর পত্র"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ইউরোপ প্রবাসীর পত্র",
+      "examNameYear": "সাব রেজিস্টার-'০১"
+    },
+    {
+      "num": "২.",
+      "questionText": "রবীন্দ্রনাথ নিচের কোন দেশে ভ্রমণ করে প্রবন্ধ লিখেন?",
+      "options": [
+        "ক) সুইজারল্যান্ড",
+        "খ) তুরস্ক",
+        "গ) জাপান",
+        "ঘ) জার্মানি"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩.",
+      "questionText": "'জাপান যাত্রী' এর রচয়িতা কে?",
+      "options": [
+        "ক) জসীমউদ্দীন",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) ইব্রাহিম খাঁ",
+        "ঘ) আহমদ ছফা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "জাপান যাত্রী",
+      "examNameYear": "সমবায় অধিদপ্তর: সহকারী পরিদর্শক/মহিলা সহকারী পরিদর্শক-'২০; কন্ট্রোলার জেনারেল অব অ্যাকাউন্টস (সিজিএ) এর অডিটর-'২১"
+    },
+    {
+      "num": "৪.",
+      "questionText": "'রাশিয়ার চিঠি' রবীন্দ্রনাথের কোন জাতীয় রচনা?",
+      "options": [
+        "ক) পত্র",
+        "খ) উপন্যাস",
+        "গ) প্রবন্ধ",
+        "ঘ) ভ্রমণকাহিনি"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "রাশিয়ার চিঠি",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫.",
+      "questionText": "'রাশিয়ার চিঠি' ভ্রমণ কাহিনিটি কার লেখা?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) সৈয়দ মুজতবা আলী",
+        "গ) অন্নদা শংকর রায়",
+        "ঘ) বিভূতিভূষণ বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "রাশিয়ার চিঠি",
+      "examNameYear": "ঔষধ প্রশাসন অধিদপ্তর: অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক-'২৪"
+    },
+    {
+      "num": "৬.",
+      "questionText": "বাউল মতের প্রতি শিক্ষিত মহলকে উৎসুক করে তোলেন কে?",
+      "options": [
+        "ক) লালন ফকির",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) মাধব বিবি",
+        "ঘ) ফরিদা পারভীন"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সার্কেল এডজুটেন্ট (স্বরাষ্ট্র মন্ত্রণালয়)-'১০"
+    },
+    {
+      "num": "৭.",
+      "questionText": "'মানুষের প্রতি বিশ্বাস হারানো পাপ' - কার উক্তি?",
+      "options": [
+        "ক) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "খ) মীর মশাররফ হোসেন",
+        "গ) রবীন্দ্রনাথ ঠাকুর",
+        "ঘ) শরৎচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": "পানি উন্নয়ন বোর্ডর মার্কম্যান-'১৪; পল্লী উন্নয়ন ও সমবায় এর মাঠ সংগঠক-'১৪"
+    },
+    {
+      "num": "৮.",
+      "questionText": "রবীন্দ্রনাথ ঠাকুরের প্রবন্ধগ্রন্থ কোনটি?",
+      "options": [
+        "ক) ডাকঘর",
+        "খ) কালান্তর",
+        "গ) চিত্রা",
+        "ঘ) বলাকা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কালান্তর",
+      "examNameYear": "ক্রিাল পাওয়ার কোম্পানি লিমিটেড: উপ-সহকারী প্রকৌশলী-'২৫"
+    },
+    {
+      "num": "৯.",
+      "questionText": "'কালান্তর' শীর্ষক প্রবন্ধ গ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "খ) রামেন্দ্র সুন্দর ত্রিবেদী",
+        "গ) প্রমথ চৌধুরী",
+        "ঘ) রবীন্দ্রনাথ ঠাকুর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কালান্তর",
+      "examNameYear": "উপজেলা/থানা সহকারী শিক্ষা অফিসার-'১২"
+    },
+    {
+      "num": "১০.",
+      "questionText": "'জীবনস্মৃতি' কার রচনা?",
+      "options": [
+        "ক) ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+        "ঘ) রোকেয়া সাখাওয়াত হোসেন"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "জীবনস্মৃতি",
+      "examNameYear": "৪০তম বিসিএস"
+    },
+    {
+      "num": "১১.",
+      "questionText": "রবীন্দ্রনাথের বিজ্ঞান বিষয়ক প্রবন্ধগ্রন্থ কোনটি?",
+      "options": [
+        "ক) সভ্যতার সংকট",
+        "খ) কঙ্কাল",
+        "গ) ল্যাবরেটরী",
+        "ঘ) বিশ্বপরিচয়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বিশ্বপরিচয়",
+      "examNameYear": ""
+    },
+    {
+      "num": "১২.",
+      "questionText": "কোনটি রবীন্দ্রনাথ ঠাকুরের প্রবন্ধের নাম?",
+      "options": [
+        "ক) যৌবনে দাও রাজটীকা",
+        "খ) বই পড়া",
+        "গ) বাজে কথা",
+        "ঘ) সাহিত্যে খেলা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বই পড়া",
+      "examNameYear": "সার্কেল এডজুটেন্ট (স্বরাষ্ট্র মন্ত্রণালয়)-'১০"
+    },
+    {
+      "num": "১৩.",
+      "questionText": "'ছিন্নপত্র' কার লেখা?",
+      "options": [
+        "ক) ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) হুমায়ূন আহমেদ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ছিন্নপত্র",
+      "examNameYear": "বিআরসি অফিসার-'০৮"
+    },
+    {
+      "num": "১৪.",
+      "questionText": "'ছিন্নপত্র' রচনাটি কোন শ্রেণির?",
+      "options": [
+        "ক) ছোটগল্প",
+        "খ) আত্মকথন",
+        "গ) নাটক",
+        "ঘ) রম্যরচনা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ছিন্নপত্র",
+      "examNameYear": "উপজেলা/থানা সহকারী শিক্ষা অফিসার-'১০"
+    },
+    {
+      "num": "১৫.",
+      "questionText": "ছিন্নপত্র'র অধিকাংশ পত্র কাকে উদ্দেশ্য করে লেখা?",
+      "options": [
+        "ক) ইন্দিরা দেবী",
+        "খ) কাদম্বরী দেবী",
+        "গ) মৃণালিনী দেবী",
+        "ঘ) মৈত্রেয়ী দেবী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "ছিন্নপত্র",
+      "examNameYear": "১৩তম বিসিএস"
+    },
+    {
+      "num": "১৬.",
+      "questionText": "রবীন্দ্রনাথের সঙ্গে সম্পৃক্ত রবীন্দ্ররচনা -",
+      "options": [
+        "ক) মুকুট",
+        "খ) বলাকা",
+        "গ) চোখের বালি",
+        "ঘ) ছিন্নপত্র"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয়: বি-ইউনিট-২০১৪-২০১৫"
+    },
+    {
+      "num": "১৭.",
+      "questionText": "রবীন্দ্রনাথ ঠাকুরের কোন সাহিত্যকর্মে প্রত্যক্ষভাবে বাংলাদেশ প্রসঙ্গ আছে?",
+      "options": [
+        "ক) মানসী",
+        "খ) যোগাযোগ",
+        "গ) ছিন্নপত্র",
+        "ঘ) কালান্তর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ছিন্নপত্র",
+      "examNameYear": "সঞ্চয় ব্যাংক ও ১টি আর্থিক প্রতিষ্ঠান: অফিসার (সাধারণ)-'২৫"
+    },
+    {
+      "num": "১৮.",
+      "questionText": "'আমরা আরম্ভ করি শেষ করি না, আড়ম্বর করি কাজ করি না, যাহা অনুষ্ঠান করি, তাহা বিশ্বাস করি না' - এ উক্তিটি করেছেন -",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) অরুন্ধতী রায়",
+        "ঘ) রাজা রামমোহন রায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": "উপজেলা/থানা সহকারী শিক্ষা অফিসার-'১০"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "নিচের কোনটি রবীন্দ্রনাথ ঠাকুর প্রণীত শিক্ষা বিষয়ক গ্রন্থ?",
+      "options": [
+        "ক) শিক্ষার হেরফের",
+        "খ) শিক্ষাতত্ত্ব",
+        "গ) শিক্ষার বনিয়াদ",
+        "ঘ) শিক্ষার রূপরেখা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শিক্ষার হেরফের",
+      "examNameYear": "পিটিআই ইন্সট্রাক্টর-'১৯"
+    },
+    {
+      "num": "২০.",
+      "questionText": "'বাংলা ভাষার পরিচয়' গ্রন্থের লেখক কে?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) ড. মুহম্মদ শহীদুল্লাহ",
+        "গ) সুকুমার সেন",
+        "ঘ) ড. এনামুল হক"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বাংলা ভাষার পরিচয়",
+      "examNameYear": "বেগম রোকেয়া বিশ্ববিদ্যালয়: ১১-১২"
+    },
+    {
+      "num": "২১.",
+      "questionText": "কোন প্রবন্ধগ্রন্থ রবীন্দ্রনাথ ঠাকুরের?",
+      "options": [
+        "ক) লোকরহস্য, কমলাকান্তের দপ্তর, মুচিরাম গুড়ের জীবনচরিত",
+        "খ) সভ্যতার সংকট, কালান্তর, স্বদেশ",
+        "গ) বাংলার ইতিহাস, অনুকরণ, ভারতবর্ষের স্বাধীনতা ও পরাধীনতা",
+        "ঘ) কৃষ্ণচরিত্র, বিজ্ঞানরহস্য, সাম্য"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সভ্যতার সংকট, কালান্তর, স্বদেশ",
+      "examNameYear": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (গ-ইউনিট): ১৭-১৮"
+    },
+    {
+      "num": "২২.",
+      "questionText": "কোন প্রবন্ধগ্রন্থ রবীন্দ্রনাথ ঠাকুরের?",
+      "options": [
+        "ক) পশ্চিম যাত্রীর ডায়েরি, জাপানে-পারস্যে, পথেও পথের প্রান্তে",
+        "খ) ব্যথার দান, রিক্তের বেদনা, হেনা",
+        "গ) সংসারসীমান্তে, সাগর সঙ্গম, তেরেনাপাতা আবিষ্কার",
+        "ঘ) ঘাটের কথা, রাজপথের কথা, খাতা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "পশ্চিম যাত্রীর ডায়েরি, জাপানে-পারস্যে, পথেও পথের প্রান্তে",
+      "examNameYear": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় ভর্তি (গ ইউনিট): ১৭-১৮"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

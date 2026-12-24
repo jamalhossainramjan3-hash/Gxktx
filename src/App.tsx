@@ -1,529 +1,333 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { Suspense, lazy, useCallback, useEffect, useRef, useState } from 'react';
+import { AppPreferencesProvider } from './context/AppPreferencesContext';
+import { SubjectHubView } from './components/SubjectHubView';
+import { AppView } from './types';
+import { MathView, SubjectModule } from './types/math';
+import { ToeflView } from './types/toefl';
+import type { AppTab as BanglaTab } from './bangla/types/bank';
 import {
-  Home,
-  BookOpen,
-  Dumbbell,
-  ClipboardCheck,
-  BarChart3,
-  Search,
-  Moon,
-  Sun,
-  Settings,
-} from 'lucide-react';
-import rawBank from './data/questionBank.json';
-import type {
-  AppTab,
-  BankQuestion,
-  MockHistoryItem,
-  QuestionBankData,
-  UserNote,
-  UserState,
-} from './types/bank';
-import {
-  createDefaultUserState,
-  isOptionCorrect,
-  isQuestionStarred,
-  loadUserState,
-  mergeQuestionsWithState,
-  saveUserState,
-} from './lib/localStore';
-import { OfflineBanner } from './components/vocab/PWAInstallButton';
-import { HomeTab } from './components/vocab/HomeTab';
-import { GroupTab } from './components/vocab/GroupTab';
-import { PracticeTab, type PracticeMode } from './components/vocab/PracticeTab';
-import { MockTab } from './components/vocab/MockTab';
-import { ProgressTab } from './components/vocab/ProgressTab';
-import { SearchOverlay } from './components/vocab/SearchOverlay';
-import { SettingsPanel } from './components/vocab/SettingsPanel';
-import { QuestionEditModal } from './components/vocab/QuestionEditModal';
-import { PdfVerifyModal } from './components/vocab/PdfVerifyModal';
+  clearAllNavLayers,
+  popNavLayer,
+  pushNavLayer,
+  replaceCurrentHash,
+  setOnExternalHashChange,
+} from './utils/navHistory';
 
-const BANK = rawBank as unknown as QuestionBankData;
-const PDF_URL_P1 = `/assets/aistudio/${BANK.sourceFiles.part1}`;
-const PDF_URL_P2 = `/assets/aistudio/${BANK.sourceFiles.part2}`;
+const loadVocabWorkspace = () => import('./workspaces/VocabWorkspace');
+const loadMathWorkspace = () => import('./workspaces/MathWorkspace');
+const loadToeflWorkspace = () => import('./workspaces/ToeflWorkspace');
+const loadBanglaWorkspace = () => import('./workspaces/BanglaWorkspace');
+const loadHubSettingsView = () =>
+  import('./components/HubSettingsView').then((m) => ({ default: m.HubSettingsView }));
 
-const NAV_ITEMS: Array<{ id: AppTab; label: string; icon: typeof Home }> = [
-  { id: 'home', label: 'HOME', icon: Home },
-  { id: 'group', label: 'GROUP', icon: BookOpen },
-  { id: 'practice', label: 'PRACTICE', icon: Dumbbell },
-  { id: 'mock', label: 'MOCK', icon: ClipboardCheck },
-  { id: 'progress', label: 'PROGRESS', icon: BarChart3 },
-];
+const VocabWorkspace = lazy(loadVocabWorkspace);
+const MathWorkspace = lazy(loadMathWorkspace);
+const ToeflWorkspace = lazy(loadToeflWorkspace);
+const BanglaWorkspace = lazy(loadBanglaWorkspace);
+const HubSettingsView = lazy(loadHubSettingsView);
 
-export default function App() {
-  const [state, setState] = useState<UserState>(() => loadUserState());
-  const [activeTab, setActiveTab] = useState<AppTab>('home');
-  const [selectedChapterId, setSelectedChapterId] = useState<string | null>(null);
-  const [practiceConfig, setPracticeConfig] = useState<{
-    mode: PracticeMode;
-    chapterId: string | null;
-    subtopic: string | null;
-  }>({ mode: 'all', chapterId: null, subtopic: null });
+function preloadSubjectWorkspace(subject: Exclude<SubjectModule, 'hub'>, eagerData = false) {
+  if (subject === 'vocab') {
+    void loadVocabWorkspace();
+  } else if (subject === 'math') {
+    void loadMathWorkspace();
+  } else if (subject === 'toefl') {
+    void loadToeflWorkspace();
+  } else if (subject === 'bangla') {
+    void loadBanglaWorkspace().then((mod) => {
+      if (eagerData && typeof mod.preloadBanglaBank === 'function') {
+        void mod.preloadBanglaBank();
+      }
+    });
+  }
+}
 
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [settingsOpen, setSettingsOpen] = useState(false);
-  const [editingQuestion, setEditingQuestion] = useState<BankQuestion | null | undefined>(undefined);
-  const [pdfModal, setPdfModal] = useState<{ page: number; part: 1 | 2 } | null>(null);
+function readSubjectFromHash(): SubjectModule {
+  if (typeof window === 'undefined') return 'hub';
+  const h = window.location.hash.replace('#', '').toLowerCase();
+  if (h === 'vocab') return 'vocab';
+  if (h === 'math') return 'math';
+  if (h === 'toefl') return 'toefl';
+  if (h === 'bangla' || h === 'bornosathi') return 'bangla';
+  return 'hub';
+}
 
-  useEffect(() => {
-    const root = document.documentElement;
-    if (state.theme === 'dark') root.classList.add('dark');
-    else root.classList.remove('dark');
-  }, [state.theme]);
+const WorkspaceFallback: React.FC<{ label?: string }> = ({ label = 'Opening…' }) => (
+  <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex flex-col items-center justify-center gap-3 text-slate-600 dark:text-slate-300">
+    <div className="h-8 w-8 rounded-full border-2 border-slate-900 dark:border-slate-100 border-t-transparent animate-spin" />
+    <span className="text-sm font-medium">{label}</span>
+  </div>
+);
 
-  useEffect(() => {
-    saveUserState(state);
-  }, [state]);
+const CompetitiveExamRoot: React.FC = () => {
+  const [activeSubject, setActiveSubject] = useState<SubjectModule>(() => readSubjectFromHash());
+  const [showHubSettings, setShowHubSettings] = useState<boolean>(false);
+  const [hubAnim, setHubAnim] = useState<'fade' | 'back'>('fade');
+  const [initialVocabView, setInitialVocabView] = useState<AppView>('home');
+  const [initialMathView, setInitialMathView] = useState<MathView>('dashboard');
+  const [initialToeflView, setInitialToeflView] = useState<ToeflView>('dashboard');
+  const [initialBanglaTab, setInitialBanglaTab] = useState<BanglaTab>('home');
+  const [initialBanglaSettings, setInitialBanglaSettings] = useState<boolean>(false);
 
-  const { questions, chapters } = useMemo(
-    () => mergeQuestionsWithState(BANK, state),
-    [state],
-  );
+  const hubScrollRef = useRef<number>(0);
+  const subjectLayerIdRef = useRef<number | null>(null);
+  const settingsLayerIdRef = useRef<number | null>(null);
 
-  const qMap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]);
-
-  const handleToggleStar = useCallback(
-    (id: string) => {
-      setState((prev) => {
-        const q = qMap.get(id);
-        const currentlyStarred = q ? isQuestionStarred(q, prev) : prev.starredIds.includes(id);
-        const studiedIds = prev.studiedIds.includes(id)
-          ? prev.studiedIds
-          : [id, ...prev.studiedIds];
-
-        if (currentlyStarred) {
-          return {
-            ...prev,
-            studiedIds,
-            starredIds: prev.starredIds.filter((x) => x !== id),
-            unstarredAutoIds:
-              q?.isImportant && !prev.unstarredAutoIds.includes(id)
-                ? [...prev.unstarredAutoIds, id]
-                : prev.unstarredAutoIds,
-          };
-        }
-        return {
-          ...prev,
-          studiedIds,
-          starredIds: prev.starredIds.includes(id) ? prev.starredIds : [id, ...prev.starredIds],
-          unstarredAutoIds: prev.unstarredAutoIds.filter((x) => x !== id),
-        };
+  const restoreHubScroll = useCallback(() => {
+    const y = hubScrollRef.current;
+    if (y <= 0) return;
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        window.scrollTo({ top: y, behavior: 'auto' });
       });
-    },
-    [qMap],
-  );
-
-  const toggleId = useCallback((key: 'difficultIds' | 'masteredIds', id: string) => {
-    setState((prev) => {
-      const has = prev[key].includes(id);
-      const nextList = has ? prev[key].filter((x) => x !== id) : [id, ...prev[key]];
-      const studiedIds = prev.studiedIds.includes(id)
-        ? prev.studiedIds
-        : [id, ...prev.studiedIds];
-      return { ...prev, [key]: nextList, studiedIds };
     });
   }, []);
 
-  const handleToggleDifficult = useCallback((id: string) => toggleId('difficultIds', id), [toggleId]);
-  const handleToggleMastered = useCallback((id: string) => toggleId('masteredIds', id), [toggleId]);
+  useEffect(() => {
+    setOnExternalHashChange(() => {
+      const next = readSubjectFromHash();
+      setShowHubSettings(false);
+      setActiveSubject(next);
+      if (next === 'hub') {
+        setHubAnim('back');
+        restoreHubScroll();
+      }
+    });
+    return () => setOnExternalHashChange(null);
+  }, [restoreHubScroll]);
 
-  const handleMarkStudied = useCallback((id: string) => {
-    setState((prev) =>
-      prev.studiedIds.includes(id) ? prev : { ...prev, studiedIds: [id, ...prev.studiedIds] },
+  const openSubject = useCallback(
+    (
+      next: Exclude<SubjectModule, 'hub'>,
+      opts?: {
+        vocabView?: AppView;
+        mathView?: MathView;
+        toeflView?: ToeflView;
+        banglaTab?: BanglaTab;
+        banglaOpenSettings?: boolean;
+        fromSettings?: boolean;
+      }
+    ) => {
+      if (!opts?.fromSettings) {
+        hubScrollRef.current = typeof window !== 'undefined' ? window.scrollY || 0 : 0;
+      }
+      setInitialVocabView(opts?.vocabView ?? 'home');
+      setInitialMathView(opts?.mathView ?? 'dashboard');
+      setInitialToeflView(opts?.toeflView ?? 'dashboard');
+      setInitialBanglaTab(opts?.banglaTab ?? 'home');
+      setInitialBanglaSettings(Boolean(opts?.banglaOpenSettings));
+      setShowHubSettings(false);
+      settingsLayerIdRef.current = null;
+      clearAllNavLayers('');
+
+      const layerId = pushNavLayer(() => {
+        subjectLayerIdRef.current = null;
+        setActiveSubject('hub');
+        setHubAnim('back');
+        replaceCurrentHash('');
+        restoreHubScroll();
+      }, `#${next}`);
+      subjectLayerIdRef.current = layerId;
+
+      setActiveSubject(next);
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    },
+    [restoreHubScroll]
+  );
+
+  const returnToHub = useCallback(() => {
+    clearAllNavLayers('');
+    subjectLayerIdRef.current = null;
+    settingsLayerIdRef.current = null;
+    setShowHubSettings(false);
+    setActiveSubject('hub');
+    setHubAnim('back');
+    restoreHubScroll();
+  }, [restoreHubScroll]);
+
+  const openHubSettings = useCallback(() => {
+    hubScrollRef.current = typeof window !== 'undefined' ? window.scrollY || 0 : 0;
+    const layerId = pushNavLayer(() => {
+      settingsLayerIdRef.current = null;
+      setShowHubSettings(false);
+      setHubAnim('back');
+      replaceCurrentHash('');
+      restoreHubScroll();
+    }, '#settings');
+    settingsLayerIdRef.current = layerId;
+    setShowHubSettings(true);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }, [restoreHubScroll]);
+
+  const closeHubSettings = useCallback(() => {
+    const id = settingsLayerIdRef.current;
+    settingsLayerIdRef.current = null;
+    if (id !== null) {
+      popNavLayer(id);
+    } else {
+      replaceCurrentHash('');
+    }
+    setShowHubSettings(false);
+    setHubAnim('back');
+    restoreHubScroll();
+  }, [restoreHubScroll]);
+
+  if (activeSubject === 'vocab') {
+    return (
+      <Suspense fallback={<WorkspaceFallback label="Loading Vocabulary…" />}>
+        <VocabWorkspace initialView={initialVocabView} onReturnToHub={returnToHub} />
+      </Suspense>
     );
-  }, []);
+  }
 
-  const handleAddNote = useCallback((note: UserNote) => {
-    setState((prev) => ({
-      ...prev,
-      userNotes: [note, ...prev.userNotes],
-    }));
-  }, []);
+  if (activeSubject === 'math') {
+    return (
+      <Suspense fallback={<WorkspaceFallback label="Loading Mathematics…" />}>
+        <MathWorkspace initialView={initialMathView} onReturnToHub={returnToHub} />
+      </Suspense>
+    );
+  }
 
-  const handleDeleteNote = useCallback((id: string) => {
-    setState((prev) => ({
-      ...prev,
-      userNotes: prev.userNotes.filter((n) => n.id !== id),
-    }));
-  }, []);
+  if (activeSubject === 'toefl') {
+    return (
+      <Suspense fallback={<WorkspaceFallback label="Loading TOEFL Grammar…" />}>
+        <ToeflWorkspace initialView={initialToeflView} onReturnToHub={returnToHub} />
+      </Suspense>
+    );
+  }
 
-  const handleRecordAnswer = useCallback(
-    (questionId: string, selectedOption: string, isCorrect: boolean) => {
-      setState((prev) => {
-        const existing = prev.questionStats[questionId] || {
-          attempts: 0,
-          correct: 0,
-          incorrect: 0,
-          lastAt: '',
-          lastCorrect: false,
-        };
-        const now = new Date().toISOString();
-        const updatedStat = {
-          attempts: existing.attempts + 1,
-          correct: existing.correct + (isCorrect ? 1 : 0),
-          incorrect: existing.incorrect + (isCorrect ? 0 : 1),
-          lastAt: now,
-          lastCorrect: isCorrect,
-        };
-        const studiedIds = prev.studiedIds.includes(questionId)
-          ? prev.studiedIds
-          : [questionId, ...prev.studiedIds];
-        const masteredIds =
-          isCorrect && !prev.masteredIds.includes(questionId)
-            ? [questionId, ...prev.masteredIds]
-            : prev.masteredIds;
-        return {
-          ...prev,
-          studiedIds,
-          masteredIds,
-          questionStats: { ...prev.questionStats, [questionId]: updatedStat },
-          practiceHistory: [
-            {
-              id: `ph_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-              questionId,
-              isCorrect,
-              selectedOption,
-              timestamp: now,
-            },
-            ...prev.practiceHistory,
-          ].slice(0, 800),
-        };
-      });
-    },
-    [],
-  );
+  if (activeSubject === 'bangla') {
+    return (
+      <Suspense fallback={<WorkspaceFallback label="Loading বর্ণসাথী…" />}>
+        <BanglaWorkspace
+          initialTab={initialBanglaTab}
+          initialOpenSettings={initialBanglaSettings}
+          onReturnToHub={returnToHub}
+        />
+      </Suspense>
+    );
+  }
 
-  const handleSaveMockResult = useCallback(
-    (result: MockHistoryItem) => {
-      setState((prev) => {
-        const stats = { ...prev.questionStats };
-        const now = new Date().toISOString();
-        for (const qId of result.questionIds) {
-          const ans = result.answers[qId];
-          if (!ans) continue;
-          const q = qMap.get(qId);
-          if (!q) continue;
-          const isCorrect = isOptionCorrect(ans, q.correctAnswer);
-          const cur = stats[qId] || {
-            attempts: 0,
-            correct: 0,
-            incorrect: 0,
-            lastAt: now,
-            lastCorrect: isCorrect,
-          };
-          stats[qId] = {
-            attempts: cur.attempts + 1,
-            correct: cur.correct + (isCorrect ? 1 : 0),
-            incorrect: cur.incorrect + (isCorrect ? 0 : 1),
-            lastAt: now,
-            lastCorrect: isCorrect,
-          };
-        }
-        return {
-          ...prev,
-          questionStats: stats,
-          mockHistory: [result, ...prev.mockHistory].slice(0, 100),
-        };
-      });
-    },
-    [qMap],
-  );
-
-  const handleSaveQuestion = useCallback((q: BankQuestion, isNew: boolean) => {
-    setState((prev) => {
-      if (isNew || q.isCustom) {
-        const exists = prev.customQuestions.some((item) => item.id === q.id);
-        return {
-          ...prev,
-          customQuestions: exists
-            ? prev.customQuestions.map((item) => (item.id === q.id ? q : item))
-            : [q, ...prev.customQuestions],
-        };
-      }
-      return {
-        ...prev,
-        questionEdits: { ...prev.questionEdits, [q.id]: q },
-      };
-    });
-  }, []);
-
-  const handleOpenPdfVerify = useCallback((page: number, part: 1 | 2 = 1) => {
-    setPdfModal({ page, part });
-  }, []);
-
-  const handleNavigate = useCallback(
-    (tab: AppTab, opts?: { chapterId?: string; practiceMode?: string; subtopic?: string }) => {
-      setActiveTab(tab);
-      if (tab === 'group') {
-        setSelectedChapterId(opts?.chapterId || null);
-      }
-      if (tab === 'practice') {
-        setPracticeConfig({
-          mode: (opts?.practiceMode as PracticeMode) || 'all',
-          chapterId: opts?.chapterId || null,
-          subtopic: opts?.subtopic || null,
-        });
-      }
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    },
-    [],
-  );
-
-  const handleResetProgress = useCallback(() => {
-    setState((prev) => ({
-      ...createDefaultUserState(),
-      theme: prev.theme,
-      dailyGoal: prev.dailyGoal,
-      negativeMarking: prev.negativeMarking,
-      questionEdits: prev.questionEdits,
-      customQuestions: prev.customQuestions,
-      userNotes: prev.userNotes,
-    }));
-  }, []);
-
-  return (
-    <div className="min-h-screen bg-stone-100/80 dark:bg-stone-950 text-stone-900 dark:text-stone-100 flex flex-col">
-      {/* Compact Sticky Top Header */}
-      <header className="sticky top-0 z-30 bg-white/95 dark:bg-stone-900/95 backdrop-blur border-b border-stone-200 dark:border-stone-800">
-        <OfflineBanner />
-        <div className="max-w-5xl mx-auto h-14 px-4 flex items-center justify-between gap-3">
-          <button
-            type="button"
-            onClick={() => handleNavigate('home')}
-            className="flex items-center gap-2.5 shrink-0 cursor-pointer"
-          >
-            <img src="/icon.svg" alt="বর্ণসাথী" className="w-8 h-8 rounded-lg shrink-0" />
-            <div className="text-left leading-none">
-              <div className="font-serif font-bold text-base text-emerald-900 dark:text-emerald-400">
-                বর্ণসাথী
-              </div>
-              <div className="text-[10px] text-stone-500 dark:text-stone-400 mt-0.5 hidden sm:block">
-                বাংলা সাহিত্য প্রশ্নব্যাংক
-              </div>
-            </div>
-          </button>
-
-          <nav className="hidden md:flex items-center gap-1" aria-label="Primary navigation">
-            {NAV_ITEMS.map((item) => {
-              const Icon = item.icon;
-              const active = activeTab === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => handleNavigate(item.id)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-wide transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                    active
-                      ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300'
-                      : 'text-stone-600 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800'
-                  }`}
-                >
-                  <Icon className="w-4 h-4 shrink-0" />
-                  <span>{item.label}</span>
-                </button>
-              );
-            })}
-          </nav>
-
-          <div className="flex items-center gap-1 shrink-0">
-            <button
-              type="button"
-              onClick={() => setSearchOpen(true)}
-              aria-label="Search"
-              className="p-2 rounded-xl text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 cursor-pointer"
-            >
-              <Search className="w-5 h-5" />
-            </button>
-            <button
-              type="button"
-              onClick={() =>
-                setState((prev) => ({
-                  ...prev,
-                  theme: prev.theme === 'dark' ? 'light' : 'dark',
-                }))
-              }
-              aria-label="Toggle theme"
-              className="p-2 rounded-xl text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 cursor-pointer"
-            >
-              {state.theme === 'dark' ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
-            </button>
-            <button
-              type="button"
-              onClick={() => setSettingsOpen(true)}
-              aria-label="Settings"
-              className="p-2 rounded-xl text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 cursor-pointer"
-            >
-              <Settings className="w-5 h-5" />
-            </button>
-          </div>
-        </div>
-      </header>
-
-      {/* Main Content */}
-      <main className="flex-1 max-w-5xl w-full mx-auto px-4 pt-4 pb-24 md:pb-8">
-        {activeTab === 'home' && (
-          <HomeTab
-            bookTitle={BANK.bookTitle}
-            processedPages={BANK.processedPdfPages}
-            totalPdfPages={BANK.totalPdfPages}
-            questions={questions}
-            chapters={chapters}
-            state={state}
-            onNavigate={handleNavigate}
-            onOpenSearch={() => setSearchOpen(true)}
-            onToggleStar={handleToggleStar}
-            onToggleDifficult={handleToggleDifficult}
-            onToggleMastered={handleToggleMastered}
-            onAddNote={handleAddNote}
-            onDeleteNote={handleDeleteNote}
-            onEdit={(q) => setEditingQuestion(q)}
-            onVerifyPdf={handleOpenPdfVerify}
-          />
-        )}
-
-        {activeTab === 'group' && (
-          <GroupTab
-            questions={questions}
-            chapters={chapters}
-            state={state}
-            selectedChapterId={selectedChapterId}
-            onSelectChapter={setSelectedChapterId}
-            onToggleStar={handleToggleStar}
-            onToggleDifficult={handleToggleDifficult}
-            onToggleMastered={handleToggleMastered}
-            onMarkStudied={handleMarkStudied}
-            onEdit={(q) => setEditingQuestion(q)}
-            onVerifyPdf={handleOpenPdfVerify}
-            onStartChapterPractice={(chId, sub) =>
-              handleNavigate('practice', {
-                practiceMode: 'all',
-                chapterId: chId,
-                subtopic: sub,
+  if (showHubSettings) {
+    return (
+      <Suspense fallback={<WorkspaceFallback label="Loading Settings…" />}>
+        <div className="iba-enter-forward">
+          <HubSettingsView
+            onBack={closeHubSettings}
+            onOpenVocabView={(view) => openSubject('vocab', { vocabView: view, fromSettings: true })}
+            onOpenMathView={(view) => openSubject('math', { mathView: view, fromSettings: true })}
+            onOpenToeflView={(view) => openSubject('toefl', { toeflView: view, fromSettings: true })}
+            onOpenBanglaView={(tab, openSettings) =>
+              openSubject('bangla', {
+                banglaTab: tab,
+                banglaOpenSettings: openSettings,
+                fromSettings: true,
               })
             }
           />
-        )}
-
-        {activeTab === 'practice' && (
-          <PracticeTab
-            questions={questions}
-            chapters={chapters}
-            state={state}
-            initialMode={practiceConfig.mode}
-            initialChapterId={practiceConfig.chapterId}
-            initialSubtopic={practiceConfig.subtopic}
-            onRecordAnswer={handleRecordAnswer}
-            onToggleStar={handleToggleStar}
-            onToggleDifficult={handleToggleDifficult}
-            onToggleMastered={handleToggleMastered}
-            onEdit={(q) => setEditingQuestion(q)}
-            onVerifyPdf={handleOpenPdfVerify}
-            onOpenChapter={(chId) => handleNavigate('group', { chapterId: chId })}
-          />
-        )}
-
-        {activeTab === 'mock' && (
-          <MockTab
-            questions={questions}
-            chapters={chapters}
-            state={state}
-            onSaveMockResult={handleSaveMockResult}
-            onToggleStar={handleToggleStar}
-            onToggleDifficult={handleToggleDifficult}
-            onToggleMastered={handleToggleMastered}
-            onVerifyPdf={handleOpenPdfVerify}
-          />
-        )}
-
-        {activeTab === 'progress' && (
-          <ProgressTab
-            questions={questions}
-            chapters={chapters}
-            state={state}
-            onNavigate={handleNavigate}
-            onToggleStar={handleToggleStar}
-          />
-        )}
-      </main>
-
-      {/* Mobile Bottom Navigation Bar */}
-      <nav
-        aria-label="Mobile navigation"
-        className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-stone-900/95 backdrop-blur border-t border-stone-200 dark:border-stone-800 pb-[env(safe-area-inset-bottom)]"
-      >
-        <div className="grid grid-cols-5 h-15">
-          {NAV_ITEMS.map((item) => {
-            const Icon = item.icon;
-            const active = activeTab === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => handleNavigate(item.id)}
-                className={`flex flex-col items-center justify-center gap-0.5 transition-colors cursor-pointer ${
-                  active
-                    ? 'text-emerald-700 dark:text-emerald-400'
-                    : 'text-stone-500 dark:text-stone-400'
-                }`}
-              >
-                <Icon className="w-5 h-5" strokeWidth={active ? 2.4 : 1.9} />
-                <span className="text-[9.5px] font-semibold tracking-wider leading-none">
-                  {item.label}
-                </span>
-              </button>
-            );
-          })}
         </div>
-      </nav>
+      </Suspense>
+    );
+  }
 
-      {/* Overlays & Modals */}
-      <SearchOverlay
-        open={searchOpen}
-        onClose={() => setSearchOpen(false)}
-        questions={questions}
-        state={state}
-        onToggleStar={handleToggleStar}
-        onToggleDifficult={handleToggleDifficult}
-        onToggleMastered={handleToggleMastered}
-        onEdit={(q) => setEditingQuestion(q)}
-        onVerifyPdf={handleOpenPdfVerify}
-        onOpenChapter={(chId) => handleNavigate('group', { chapterId: chId })}
-      />
-
-      <SettingsPanel
-        open={settingsOpen}
-        onClose={() => setSettingsOpen(false)}
-        bookTitle={BANK.bookTitle}
-        totalQuestions={questions.length}
-        totalWriters={chapters.filter((c) => c.isWriter).length}
-        processedPages={BANK.processedPdfPages}
-        totalPdfPages={BANK.totalPdfPages}
-        state={state}
-        onUpdateState={(patch) => setState((prev) => ({ ...prev, ...patch }))}
-        onRestoreState={(next) => setState(next)}
-        onResetProgress={handleResetProgress}
-        onAddQuestion={() => setEditingQuestion(null)}
-        onOpenPdfVerify={(p) => handleOpenPdfVerify(p, 1)}
-      />
-
-      {editingQuestion !== undefined && (
-        <QuestionEditModal
-          question={editingQuestion}
-          chapters={chapters}
-          onClose={() => setEditingQuestion(undefined)}
-          onSave={handleSaveQuestion}
-        />
-      )}
-
-      <PdfVerifyModal
-        pageNumber={pdfModal?.page ?? null}
-        totalPages={pdfModal?.part === 2 ? 85 : 80}
-        pdfUrl={pdfModal?.part === 2 ? PDF_URL_P2 : PDF_URL_P1}
-        onChangePage={(p) =>
-          setPdfModal((prev) => (prev ? { ...prev, page: p } : { page: p, part: 1 }))
-        }
-        onClose={() => setPdfModal(null)}
+  return (
+    <div className={hubAnim === 'back' ? 'iba-enter-back' : 'iba-enter-fade'}>
+      <SubjectHubView
+        onSelectSubject={(s) => openSubject(s)}
+        onOpenSettings={openHubSettings}
+        onPreloadSubject={preloadSubjectWorkspace}
+        onPreloadSettings={() => {
+          void loadHubSettingsView();
+        }}
       />
     </div>
   );
+};
+
+interface ErrorBoundaryState {
+  hasError: boolean;
+  message: string;
 }
+
+class AppErrorBoundary extends React.Component<{ children: React.ReactNode }, ErrorBoundaryState> {
+  state: ErrorBoundaryState = { hasError: false, message: '' };
+
+  static getDerivedStateFromError(error: Error): ErrorBoundaryState {
+    return { hasError: true, message: error?.message || 'Unexpected rendering error' };
+  }
+
+  handleReturnHome = () => {
+    try {
+      clearAllNavLayers('');
+    } catch {
+      // Ignore
+    }
+    this.setState({ hasError: false, message: '' });
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  handleRecover = async () => {
+    try {
+      if ('serviceWorker' in navigator) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map((r) => r.unregister()));
+      }
+      if ('caches' in window) {
+        const names = await caches.keys();
+        await Promise.all(names.map((n) => caches.delete(n)));
+      }
+    } catch {
+      // Ignore cache clear failures
+    }
+    try {
+      clearAllNavLayers('');
+    } catch {
+      // Ignore
+    }
+    window.location.reload();
+  };
+
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex items-center justify-center p-6">
+          <div className="max-w-md w-full rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-4">
+            <h1 className="text-lg font-bold">Unable to display view</h1>
+            <p className="text-sm text-slate-600 dark:text-slate-400 break-words">
+              {this.state.message}
+            </p>
+            <div className="space-y-2.5">
+              <button
+                type="button"
+                onClick={this.handleReturnHome}
+                className="w-full min-h-[44px] rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-sm font-semibold transition hover:opacity-90"
+              >
+                Return to Home
+              </button>
+              <button
+                type="button"
+                onClick={() => void this.handleRecover()}
+                className="w-full min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold transition"
+              >
+                Clear Cache &amp; Reload
+              </button>
+            </div>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
+
+export function App() {
+  return (
+    <AppErrorBoundary>
+      <AppPreferencesProvider>
+        <CompetitiveExamRoot />
+      </AppPreferencesProvider>
+    </AppErrorBoundary>
+  );
+}
+
+export default App;

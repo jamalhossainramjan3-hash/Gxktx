@@ -1,0 +1,374 @@
+{
+  "part": 1,
+  "pdfPage": 8,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৯৯",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "বাংলা ভাষা ও সাহিত্যের প্রাচীন/প্রথম নিদর্শন কোনটি?",
+      "options": [
+        "ক) শ্রীকৃষ্ণকীর্তন",
+        "খ) শ্রীকৃষ্ণবিজয়",
+        "গ) শূন্যপুরাণ",
+        "ঘ) চর্যাপদ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "প্রেসিডেন্সি এভ কার্যালয়: সহকারী প্রটোকল অফিসার -'২৪; ১৮তম প্রভাষক নিবন্ধন -'২৪; স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় বায়োকেমিস্ট -'২০"
+    },
+    {
+      "num": "২",
+      "questionText": "বাংলা সাহিত্যের প্রাচীন যুগের নিদর্শন কোনটি?",
+      "options": [
+        "ক) নিরঞ্জনের রুম্মা",
+        "খ) দোহাকোষ",
+        "গ) গোপীচন্দ্রের সন্ন্যাস",
+        "ঘ) ময়নামতীর গান"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "৩৫তম বিসিএস; নির্বাচন কমিশন সচিবালয়: ডেসপাচ রাইটার/অফিস সহায়/রেস্ট হাউস কেয়ারটেকার/নিরাপত্তা প্রহরী -'২৫; মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর: সিনিয়র স্টাফ নার্স -'২৫"
+    },
+    {
+      "num": "৩",
+      "questionText": "বাংলা সাহিত্যের আদি নিদর্শন কোনটি?",
+      "options": [
+        "ক) চর্যাগীতিঝা",
+        "খ) শূন্যপুরাণ",
+        "গ) শেখ শুভোদয়া",
+        "ঘ) বৈষ্ণব পদাবলি"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "সিভিল সার্জন কার্যালয়, কুমিল্লা: স্বাস্থ্য সহকারী -'২৪; উত্তরা ব্যাংক: প্রবেশনারি অফিসার -'২৪; কিশোরগঞ্জ পল্লী বিদ্যুৎ সমিতির মিটার রিডার কাম মেসেঞ্জার -'২৪"
+    },
+    {
+      "num": "৪",
+      "questionText": "বাংলা ভাষার প্রাচীন নমুনা পাওয়া যায়-",
+      "options": [
+        "ক) মহাভারতে",
+        "খ) চর্যাপদে",
+        "গ) বৈষ্ণব পদাবলীতে",
+        "ঘ) মঙ্গল কাব্যে"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "পিজিবি: স্টেশন এটেনডেন্ট -'২৫; পিকেএসএফ: সহকারী ব্যবস্থাপক -'২৩; বিআরডিবি পল্লী উন্নয়ন কর্মকর্তা -'২০"
+    },
+    {
+      "num": "৫",
+      "questionText": "বাংলা ভাষায় রচিত প্রথম গ্রন্থের নাম কী?",
+      "options": [
+        "ক) চর্যাপদ",
+        "খ) বৈষ্ণব পদাবলী",
+        "গ) ঐতরেয় আরণ্যক",
+        "ঘ) দোহাকোষ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "বাংলাদেশ সরকারি কর্ম কমিশন (BPSC) সিনিয়র স্টাফ নার্স -'২০"
+    },
+    {
+      "num": "৬",
+      "questionText": "বাংলা ভাষার প্রথম কবিতা সংকলন কোনটি?",
+      "options": [
+        "ক) চর্যাপদ",
+        "খ) ডাকার্ণব",
+        "গ) দোহাকোষ",
+        "ঘ) ব্রাহ্মণ সংহিতা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "কারিগরি শিক্ষা অধিদপ্তরের বিভিন্ন পদ -'২১"
+    },
+    {
+      "num": "৭",
+      "questionText": "চর্যাপদ রচনাটি বাংলা সাহিত্যের কোন যুগের কাব্য নিদর্শন?",
+      "options": [
+        "ক) আদিযুগ",
+        "খ) মধ্যযুগ",
+        "গ) আধুনিক যুগ",
+        "ঘ) অতি আধুনিক যুগ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "স্বাস্থ্য প্রকৌশল অধিদপ্তর অফিস সহায়ক -'২৩"
+    },
+    {
+      "num": "৮",
+      "questionText": "'চর্যাপদের' বয়স আনুমানিক কত বছর?",
+      "options": [
+        "ক) ৪০০ বছর",
+        "খ) ১০০০ বছর",
+        "গ) ১১০০ বছর",
+        "ঘ) ১২০০ বছর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "রেলওয়ে কম্যান্ডেন্ট -'০০"
+    },
+    {
+      "num": "৯",
+      "questionText": "'চর্যাপদ' হলো মূলত-",
+      "options": [
+        "ক) গানের সংকলন",
+        "খ) কবিতার সংকলন",
+        "গ) প্রবন্ধের সংকলন",
+        "ঘ) কোনটিই নয়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়: ATEO -'২৪; পিএসসি'র ইন্সপেক্টর টেকনিক্যাল -'২০"
+    },
+    {
+      "num": "১০",
+      "questionText": "'চর্যাপদ' হলো-",
+      "options": [
+        "ক) একগুচ্ছ ধর্মোপদেশ",
+        "খ) সাধন সঙ্গীত",
+        "গ) জীবনচরন পদ্ধতি",
+        "ঘ) দেবী বন্দনা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "কর্মসংস্থান ব্যাংক সহকারী অফিসার (ক্যাশ) -'২১"
+    },
+    {
+      "num": "১১",
+      "questionText": "চর্যাপদ কী ধরনের?",
+      "options": [
+        "ক) উপন্যাসধর্মী",
+        "খ) কাব্যধর্মী",
+        "গ) আত্মজীবনী",
+        "ঘ) ভ্রমণকাহিনী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড সহকারী পরিচালক (অর্থ) -'২০"
+    },
+    {
+      "num": "১২",
+      "questionText": "'চর্যাপদবিনিশ্চয়' এর অর্থ কী?",
+      "options": [
+        "ক) কোনটি চর্যাপদ, আর কোনটি নয়",
+        "খ) কোনটি আচরণীয়, আর কোনটি নয়",
+        "গ) কোনটি চর্চাচর, আর কোনটি নয়",
+        "ঘ) কোনটি আচার্যের, আর কোনটি নয়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "৩৭তম বিসিএস"
+    },
+    {
+      "num": "১৩",
+      "questionText": "প্রাচীন বাংলার অর্থনৈতিক পরিচিতি জানা যায় কোন গ্রন্থ থেকে?",
+      "options": [
+        "ক) চর্যাপদ",
+        "খ) কৌটিল্যের অর্থশাস্ত্র",
+        "গ) রঘুবংশ",
+        "ঘ) জমিদার দর্পণ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় ভর্তি: '১৬-১৭"
+    },
+    {
+      "num": "১৪",
+      "questionText": "বাংলা ভাষার আদি নিদর্শন 'চর্যাপদ' কত সালে আবিষ্কৃত",
+      "options": [
+        "ক) ১৮০০",
+        "খ) ১৮৫৭",
+        "গ) ১৯০৭",
+        "ঘ) ১৯০৯"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "৩৪তম ও ৩৩তম বিসিএস; কারা অধিদপ্তর- '২৪; বিটিটিসি: উপ-সহকারী প্রকৌশলী -'২৪; বিপিএসসি: হোম ইকোনমিক্স-'২৪; বিপিএসসি: সিনিয়র স্টাফ নার্স-'২৪"
+    },
+    {
+      "num": "১৫",
+      "questionText": "বাংলা ভাষার প্রথম কাব্য সংকলন চর্যাপদের আবিষ্কারক -",
+      "options": [
+        "ক) ড. হরপ্রসাদ শাস্ত্রী",
+        "খ) ড. সুনীতিকুমার চট্টোপাধ্যায়",
+        "গ) ড. সুকুমার সেন",
+        "ঘ) রাজা রাজেন্দ্রলাল মিত্র"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "১৭তম বিসিএস; বাংলাদেশ উম্মুক্ত বিশ্ববিদ্যালয়: বিএড ভর্তি -'২৫"
+    },
+    {
+      "num": "১৬",
+      "questionText": "'হরপ্রসাদ শাস্ত্রী প্রথম কোথা থেকে 'চর্যাপদ' আবিষ্কার করেন?",
+      "options": [
+        "ক) চীনের রাজদরবার",
+        "খ) নেপালের রাজদরবার",
+        "গ) ভারতের গ্রন্থাগার",
+        "ঘ) শ্রীলঙ্কার গ্রন্থাগার"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর: ইলেকট্রিশিয়ান ও সার্ভেয়ার -'২৩"
+    },
+    {
+      "num": "১৭",
+      "questionText": "চর্যাপদের প্রাপ্তিস্থান কোথায়?",
+      "options": [
+        "ক) বাংলাদেশ",
+        "খ) নেপাল",
+        "গ) উড়িষ্যা",
+        "ঘ) ভুটান"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "৪৩তম বিসিএস; ইন্সপেক্টর/সিনিয়র অফিসার -'২৪; বাংলাদেশ নির্বাচন কমিশন: ডাটা এন্ট্রি অপারেটর -'২৩"
+    },
+    {
+      "num": "১৮",
+      "questionText": "‘চর্যাপদ আবিষ্কৃত হয় কোথা থেকে?",
+      "options": [
+        "ক) নেপালের রাজদরবার থেকে",
+        "খ) ভুটানের রাজদরবার থেকে",
+        "গ) কলকাতা থেকে",
+        "ঘ) মায়ানমারের রাজদরবার থেকে"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "২৮তম বিসিএস; স্থানীয় সরকার প্রকৌশল অধিদপ্তরে ইলেকট্রিশিয়ান -'২২"
+    },
+    {
+      "num": "১৯",
+      "questionText": "হরপ্রসাদ শাস্ত্রী পুঁথি সংগ্রহের জন্য কোথায় গিয়েছিলেন -",
+      "options": [
+        "ক) তিব্বত, নেপাল",
+        "খ) ভুটান, সিকিম",
+        "গ) কাশী, বেনারস",
+        "ঘ) বোম্বে, জয়পুর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা -'০৯"
+    },
+    {
+      "num": "২০",
+      "questionText": "হরপ্রসাদ শাস্ত্রীর উপাধি কী?",
+      "options": [
+        "ক) পণ্ডিত",
+        "খ) বিদ্যাসাগর",
+        "গ) শাস্ত্রজ্ঞ",
+        "ঘ) মহামহোপাধ্যায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চর্যাপদ",
+      "examNameYear": "৪৩তম বিসিএস; বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড: লাইনম্যান -'২৫"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,195 @@
+{
+  "part": 2,
+  "pdfPage": 39,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৩২",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "১. (ঘ) অলীকা মানুষ, ১. (গ) রফেল দাশগুপ্ত, হুমায়ুন আজাদ, ২. (ক) লাল নীল দীপাবলি ৩. (খ) হুমায়ুন আজাদ, ৪. (ঘ) লাল নীল দীপাবলি ৫. (ক) হুমায়ুন আজাদ ৬. (ঘ) হুমায়ুন আজাদ, ৭. (ক) হুমায়ুন আজাদ ৮. (খ) হুমায়ুন আজাদ, ৯. (গ) হুমায়ুন আজাদ",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "সৈয়দ মুস্তাফা সিরাজের গ্রন্থ কোনটি?",
+      "options": [
+        "ক) ১৩৭তম বিসিএস",
+        "খ) কৈবর্ত খণ্ড",
+        "গ) রত্ন চণ্ডালের হাড়",
+        "ঘ) অলীকা মানুষ"
+      ],
+      "correctAnswer": "ঘ) অলীকা মানুষ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ মুস্তাফা সিরাজ",
+      "chapterName": "সৈয়দ মুস্তাফা সিরাজ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "অলীকা মানুষ",
+      "examNameYear": "১৩৭তম বিসিএস; পরিবেশ অধিদপ্তর ৯৩"
+    },
+    {
+      "num": "১",
+      "questionText": "নিচের কোন দুজন লেখক বাংলাদেশের বাইরে মৃত্যুবরণ করেন?",
+      "options": [
+        "ক) ক) অগ্রণী ব্যাংক জুনিয়র অফিসার - ১৩",
+        "খ) রফেল দাশগুপ্ত, হুমায়ুন আজাদ",
+        "গ) হাসান হাফিজুর রহমান, জিয়া হায়দার",
+        "ঘ) সৈয়দ ওয়ালীউল্লাহ, আবু হেনা মোস্তফা কামাল",
+        "ঙ) হুমায়ুন আজাদ, মোহাম্মদ মনিরুজ্জামান"
+      ],
+      "correctAnswer": "গ) রফেল দাশগুপ্ত, হুমায়ুন আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "অগ্রণী ব্যাংক জুনিয়র অফিসার - ১৩"
+    },
+    {
+      "num": "২",
+      "questionText": "হুমায়ুন আজাদ রচিত শিশু-কিশোরদের গ্রন্থ কোনটি?",
+      "options": [
+        "ক) লাল নীল দীপাবলি",
+        "খ) অচিন যাদুকর",
+        "গ) ঘুম ভাঙানো নদী",
+        "ঘ) ফুল পাখি সৌরভ"
+      ],
+      "correctAnswer": "ক) লাল নীল দীপাবলি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "লাল নীল দীপাবলি",
+      "examNameYear": "ডাক অধিদপ্তর - ১৮"
+    },
+    {
+      "num": "৩",
+      "questionText": "'লাল নীল দীপাবলি' কার রচনা?",
+      "options": [
+        "ক) সৈয়দ শামসুল হক",
+        "খ) হুমায়ুন আহমেদ",
+        "গ) হুমায়ুন আজাদ",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "খ) হুমায়ুন আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "লাল নীল দীপাবলি",
+      "examNameYear": "সহকারী উপজেলা/থানা শিক্ষা অফিসার (ATEO)-০৮; প্রধানমন্ত্রীর কার্যালয়ে সহকারী পরিচালক ও গবেষণা কর্মকর্তা - ১০"
+    },
+    {
+      "num": "৪",
+      "questionText": "হুমায়ুন আজাদের রচনা কোনটি?",
+      "options": [
+        "ক) শঙ্খনীল কারাগার",
+        "খ) নূরজাহান",
+        "গ) হিমু",
+        "ঘ) লাল নীল দীপাবলি"
+      ],
+      "correctAnswer": "ঘ) লাল নীল দীপাবলি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "লাল নীল দীপাবলি",
+      "examNameYear": "বিএসবিসি অধিপ্তর অফিস সহকারী - ২১; উপজেলা/থানা সহকারী শিক্ষা অফিসার - ১৬"
+    },
+    {
+      "num": "৫",
+      "questionText": "'অলোকিত ইস্তিমার' কাব্যগ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) হুমায়ুন আজাদ",
+        "খ) হেলাল হাফিজ",
+        "গ) আসাদ চৌধুরী",
+        "ঘ) রফিক আজাদ"
+      ],
+      "correctAnswer": "ক) হুমায়ুন আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "অলোকিত ইস্তিমার",
+      "examNameYear": "৩৭তম বিসিএস"
+    },
+    {
+      "num": "৬",
+      "questionText": "'আততায়ীর সাথে কথোপকথন' উপন্যাসটির কার রচনা?",
+      "options": [
+        "ক) সৈয়দ শামসুল হক",
+        "খ) হুমায়ুন আহমেদ",
+        "গ) শামসুর রাহমান",
+        "ঘ) হুমায়ুন আজাদ"
+      ],
+      "correctAnswer": "ঘ) হুমায়ুন আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "আততায়ীর সাথে কথোপকথন",
+      "examNameYear": "বিশ্ববিদ্যালয় ভর্তি (ছ ইউনিট): ০৭-০৮"
+    },
+    {
+      "num": "৭",
+      "questionText": "'ছাপ্পান্ন হাজার বর্গমাইল' গ্রন্থের লেখক কে?",
+      "options": [
+        "ক) সৈয়দ শামসুল হক",
+        "খ) আখতারুজ্জামান ইলিয়াস",
+        "গ) শামসুর রাহমান",
+        "ঘ) হুমায়ুন আজাদ"
+      ],
+      "correctAnswer": "ক) হুমায়ুন আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ছাপ্পান্ন হাজার বর্গমাইল",
+      "examNameYear": "থানা অধিপ্তর পরিদর্শক - ১২"
+    },
+    {
+      "num": "৮",
+      "questionText": "'পাক সার জমিন সাদ বাদ' উপন্যাসটির লেখক কে?",
+      "options": [
+        "ক) শামসুর রাহমান",
+        "খ) হুমায়ুন আহমেদ",
+        "গ) হুমায়ুন আজাদ",
+        "ঘ) মুহম্মদ জাফর ইকবাল"
+      ],
+      "correctAnswer": "খ) হুমায়ুন আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "পাক সার জমিন সাদ বাদ",
+      "examNameYear": ""
+    },
+    {
+      "num": "৯",
+      "questionText": "'সবকিছু নষ্টদের অধিকারে যাবে' কাব্যগ্রন্থটির রচয়িতা কে?",
+      "options": [
+        "ক) সৈয়দ আলী আহসান",
+        "খ) সুকান্ত ভট্টাচার্য",
+        "গ) হুমায়ুন আজাদ",
+        "ঘ) নির্মলেন্দু গুণ"
+      ],
+      "correctAnswer": "গ) হুমায়ুন আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হুমায়ুন আজাদ",
+      "chapterName": "হুমায়ুন আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সবকিছু নষ্টদের অধিকারে যাবে",
+      "examNameYear": "৪১তম বিসিএস"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

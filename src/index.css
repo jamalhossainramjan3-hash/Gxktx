@@ -1,35 +1,50 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
-  --font-serif: "Noto Serif Bengali", Georgia, serif;
-  --font-sans: "Hind Siliguri", system-ui, -apple-system, sans-serif;
-  --font-serif-bn: "Noto Serif Bengali", Georgia, serif;
-  --font-sans-bn: "Hind Siliguri", system-ui, -apple-system, sans-serif;
-  --font-mono-num: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
-  --color-accent: #0F5C6E;
-  --color-accent-hover: #0B4A59;
-  --color-accent-dark: #2DD4BF;
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+
+  :root {
+    --font-heading: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+    font-size: 16px;
+  }
+
+  :root[data-font-scale="compact"] {
+    font-size: 14px;
+  }
+
+  :root[data-font-scale="standard"] {
+    font-size: 16px;
+  }
+
+  :root[data-font-scale="large"] {
+    font-size: 18px;
+  }
+
+  body {
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  button, a {
+    touch-action: manipulation;
+  }
 }
 
-:root {
-  color-scheme: light;
+.font-heading {
+  font-family: var(--font-heading);
 }
 
-.dark {
-  color-scheme: dark;
-}
-
-body {
-  font-family: "Hind Siliguri", system-ui, -apple-system, sans-serif;
-}
-
-.font-display {
-  font-family: "Noto Serif Bengali", Georgia, serif;
-}
-
-.font-mono-num {
-  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+.font-mono-tabular {
+  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
 }
 
@@ -37,16 +52,161 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Smooth print styles for chapter PDF export */
+/* Safe area padding for mobile bottom bar */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Flashcard 3D flip helpers */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Hide scrollbars cleanly where horizontal chips scroll */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle adaptive scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.6);
+}
+
+/* Lightweight compositor-only navigation transitions */
+@keyframes iba-enter-forward {
+  from {
+    opacity: 0.01;
+    transform: translate3d(14px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes iba-enter-back {
+  from {
+    opacity: 0.01;
+    transform: translate3d(-14px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes iba-enter-fade {
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes iba-modal-in {
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, 18px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.iba-enter-forward {
+  animation: iba-enter-forward 160ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.iba-enter-back {
+  animation: iba-enter-back 160ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.iba-enter-fade {
+  animation: iba-enter-fade 150ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.iba-modal-in {
+  animation: iba-modal-in 175ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iba-enter-forward,
+  .iba-enter-back,
+  .iba-enter-fade,
+  .iba-modal-in {
+    animation: none !important;
+  }
+}
+
+/* Scoped BornoSathi (Bangla Literature) typography & print helpers */
+@theme {
+  --color-accent: #0F5C6E;
+  --color-accent-hover: #0B4A59;
+  --color-accent-dark: #2DD4BF;
+  --font-serif-bn: "Noto Serif Bengali", "Noto Sans Bengali", Georgia, serif;
+  --font-sans-bn: "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+}
+
+.bornosathi-scope {
+  font-family: "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  --font-heading: "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  --font-body: "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  font-variant-numeric: normal;
+}
+
+.bornosathi-scope h1,
+.bornosathi-scope h2,
+.bornosathi-scope h3,
+.bornosathi-scope h4,
+.bornosathi-scope h5,
+.bornosathi-scope h6 {
+  font-family: inherit;
+}
+
+.bornosathi-scope .font-serif,
+.bornosathi-scope .font-display {
+  font-family: "Noto Serif Bengali", "Noto Sans Bengali", Georgia, serif;
+}
+
+.bornosathi-scope .font-mono-num {
+  font-family: "Noto Sans Bengali", "IBM Plex Mono", ui-monospace, sans-serif;
+}
+
 @media print {
-  .no-print {
+  .bornosathi-scope .no-print {
     display: none !important;
   }
-  body {
-    background: #ffffff !important;
-    color: #000000 !important;
-  }
-  .print-only {
+  .bornosathi-scope .print-only {
     display: block !important;
   }
 }

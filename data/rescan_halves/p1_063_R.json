@@ -1,0 +1,248 @@
+{
+  "part": 1,
+  "pdfPage": 63,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১২১",
+  "heading": "ওরাকল বিসিএস বাংলা সাহিত্য",
+  "answerKeyRaw": "১. ক ২. খ ৩. ঘ ৪. খ ৫. ক ৬. খ ৭. ঘ ৮. ঘ ৯. ঘ ১০. গ ১১. গ ১২. ক ১৩. ক ১৪. খ ১৫. ঘ ১৬. ঘ ১৭. ঘ ১৮. খ ১৯. ক ২০. গ ২১. গ ২২. ক ২৩. খ ২৪. ক ২৫. গ",
+  "mcqs": [
+    {
+      "num": "১৩.",
+      "questionText": "'প্যারাডাইস লস্ট' কার রচনা?",
+      "options": [
+        "ক) হোমার",
+        "খ) মিল্টন",
+        "গ) ফেরদৌসী",
+        "ঘ) ভার্জিল"
+      ],
+      "correctAnswer": "ক) হোমার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জন মিল্টন",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "প্যারাডাইস লস্ট",
+      "examNameYear": "থানা সব. শিক্ষা অফিসার-'০৫"
+    },
+    {
+      "num": "১৪.",
+      "questionText": "মাইকেল মধুসূদন দত্তের 'মেঘনাদবধ কাব্য' কোন ছন্দে রচিত?",
+      "options": [
+        "ক) স্বরবৃত্ত ছন্দ",
+        "খ) অক্ষরবৃত্ত ছন্দ",
+        "গ) মাত্রাবৃত্ত ছন্দ",
+        "ঘ) অমিত্রাক্ষর ছন্দ"
+      ],
+      "correctAnswer": "খ) অক্ষরবৃত্ত ছন্দ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "গোয়েন্দা পরিদর্শক (জাতীয় রাজস্ব বোর্ড)-'১০"
+    },
+    {
+      "num": "১৫.",
+      "questionText": "বিভীষণের স্ত্রীর নাম কী?",
+      "options": [
+        "ক) ঊর্মিলা",
+        "খ) মন্দোদরী",
+        "গ) চিত্রাঙ্গদা",
+        "ঘ) সরমা"
+      ],
+      "correctAnswer": "ঘ) সরমা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "সহকারী পরিচালক (জনশক্তি কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো)-'১২"
+    },
+    {
+      "num": "১৬.",
+      "questionText": "আমি কি ডরাই সখি ভিখারী রাঘবে? - ভিখারী রাঘব কে?",
+      "options": [
+        "ক) রাবণ",
+        "খ) মেঘনাদ",
+        "গ) রাম",
+        "ঘ) বিভীষণ"
+      ],
+      "correctAnswer": "ঘ) বিভীষণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "সমাজসেবা অফিসার (সমাজকল্যাণ মন্ত্রণালয়)-'১০"
+    },
+    {
+      "num": "১৭.",
+      "questionText": "নিচের কোনটি মহাকাব্য?",
+      "options": [
+        "ক) কপালকুণ্ডলা",
+        "খ) নীলদর্পণ",
+        "গ) মরফিয়া",
+        "ঘ) মেঘনাদবধ"
+      ],
+      "correctAnswer": "ঘ) মেঘনাদবধ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "বাংলাদেশ গ্যাস ফিল্ড কোম্পানি সহকারী ব্যবস্থাপক-'১১"
+    },
+    {
+      "num": "১৮.",
+      "questionText": "'মেঘনাদবধ' কাব্যে কোনটির প্রবল প্রকাশ ঘটেছে?",
+      "options": [
+        "ক) জাতিসত্তা",
+        "খ) দেশপ্রেম",
+        "গ) স্বজনপ্রীতি",
+        "ঘ) আত্মপ্রীতি"
+      ],
+      "correctAnswer": "খ) দেশপ্রেম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "ডিপ্লোমা পোস্টমাস্টার-'১৬"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "'অরিন্দম' কে?",
+      "options": [
+        "ক) বিভীষণ",
+        "খ) রাম",
+        "গ) মেঘনাদ",
+        "ঘ) লক্ষ্মণ"
+      ],
+      "correctAnswer": "ক) বিভীষণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "বঙ্গবন্ধু বিশ্ববিদ্যালয় ভর্তি (মানবিক)-'২০-২১"
+    },
+    {
+      "num": "২০.",
+      "questionText": "মধুসূদন দত্ত যে সাহিত্য রচনা করে অমর হয়ে আছেন তা হলো -?",
+      "options": [
+        "ক) বিষাদ সিন্ধু",
+        "খ) তিলোত্তমা সম্ভব",
+        "গ) মেঘনাদবধ",
+        "ঘ) দত্ত"
+      ],
+      "correctAnswer": "গ) মেঘনাদবধ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক-'০৬"
+    },
+    {
+      "num": "২১.",
+      "questionText": "বাংলা সাহিত্যে সার্থক মহাকাব্য রচনা করেন-",
+      "options": [
+        "ক) হেমচন্দ্র",
+        "খ) নবীনচন্দ্র",
+        "গ) মাইকেল মধুসূদন দত্ত",
+        "ঘ) কায়কোবাদ"
+      ],
+      "correctAnswer": "গ) মাইকেল মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "অধিদপ্তরে উপসহকারী প্রকৌশলী-'১০"
+    },
+    {
+      "num": "২২.",
+      "questionText": "'মেঘনাদবধ' কাব্যে যুদ্ধের সময় পশ্চিম দুয়ারে রক্ষক হিসেবে কে ছিলেন?",
+      "options": [
+        "ক) বীর নীল",
+        "খ) প্রমদ",
+        "গ) দাশরথি",
+        "ঘ) সুগ্রীব"
+      ],
+      "correctAnswer": "ক) বীর নীল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয় ব্যক্তিগত কর্মকর্তা-'০৬"
+    },
+    {
+      "num": "২৩.",
+      "questionText": "'এতক্ষণে অরিন্দম কহিলা বিষাদে' - অরিন্দম কে?",
+      "options": [
+        "ক) দূত",
+        "খ) শত্রু",
+        "গ) বিভীষণ",
+        "ঘ) ইন্দ্রজিৎ"
+      ],
+      "correctAnswer": "খ) শত্রু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয় ব্যক্তিগত কর্মকর্তা-'২২"
+    },
+    {
+      "num": "২৪.",
+      "questionText": "'আমি কি ডরাই সখি, ভিখারী রাঘবে?' - পঙক্তিটি কোন কবির রচনা?",
+      "options": [
+        "ক) বঙ্গলাল বন্দ্যোপাধ্যায়",
+        "খ) বিহারীলাল চক্রবর্তী",
+        "গ) কায়কোবাদ",
+        "ঘ) মাইকেল মধুসূদন দত্ত"
+      ],
+      "correctAnswer": "ক) বঙ্গলাল বন্দ্যোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "গণপূর্ত অধিদপ্তর সাব-অ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার-'২২"
+    },
+    {
+      "num": "২৫.",
+      "questionText": "'রাবণ-অনুজ, লভি রাবণ-আত্মজে'-এখানে 'সন্ধি' শব্দটি -",
+      "options": [
+        "ক) বিশেষ্য",
+        "খ) ক্রিয়া",
+        "গ) বিশেষণ",
+        "ঘ) সর্বনাম"
+      ],
+      "correctAnswer": "গ) বিশেষণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "মাইকেল মধুসূদন দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "মেঘনাদবধ কাব্য",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয়, ডি-ইউনিট-'২০১৪-১৫"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

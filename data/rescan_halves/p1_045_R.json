@@ -1,0 +1,32 @@
+{
+  "part": 1,
+  "pdfPage": 45,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৮৫",
+  "heading": "অক্ষয়কুমার দত্ত / ঈশ্বরচন্দ্র বিদ্যাসাগর",
+  "answerKeyRaw": "উত্তরপত্র: ১. (ক) অক্ষয়কুমার দত্ত",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "ব্রাহ্মসমাজের মুখপত্র হিসেবে খ্যাত 'তত্ত্ববোধিনী' পত্রিকার সম্পাদক কে ছিলেন?",
+      "options": [
+        "ক) অক্ষয়কুমার দত্ত",
+        "খ) রামমোহন রায়",
+        "গ) ঈশ্বরচন্দ্র গুপ্ত",
+        "ঘ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "ক) অক্ষয়কুমার দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "অক্ষয়কুমার দত্ত",
+      "chapterName": "অক্ষয়কুমার দত্ত",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "তত্ত্ববোধিনী পত্রিকা",
+      "examNameYear": "৩৩তম বিসিএস"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

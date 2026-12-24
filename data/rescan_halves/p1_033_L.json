@@ -1,0 +1,266 @@
+{
+  "part": 1,
+  "pdfPage": 33,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৫০",
+  "heading": "ওরাকল বিসিএস — বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. গ) শোকগীতি ২. ক) শোক বা আহাজারি ৩. গ) আরবি, ৪. গ) মসিয়া, ৫. ঘ) জঙ্গনামা, ৬. খ) শেখ ফয়জুল্লাহ ৭. খ) মধ্যযুগের ৮. ক) শেখ ফয়জুল্লাহ, ৯. ক) যুদ্ধ-বিগ্রহ, ১০. ক) যুদ্ধ-বিগ্রহ, ১১. ঘ) সৈয়দ নূরুদ্দীন, ১২. গ) মসিয়া, ১৩. গ) চিন্তাবিপ্লব, ১৪. ক) শেরবাজ",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "'মসিয়া' কি?",
+      "options": [
+        "ক) আনন্দগীতি",
+        "খ) চমকগীতি",
+        "গ) শোকগীতি",
+        "ঘ) পল্লীগীতি"
+      ],
+      "correctAnswer": "গ) শোকগীতি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মসিয়া",
+      "examNameYear": "রেজিস্ট্রার: ইন্সপেক্টর/সিনিয়র অফিসার-২৪; সরকারি মাধ্যমিক সহকারী শিক্ষক-১১"
+    },
+    {
+      "num": "২",
+      "questionText": "'মসিয়া' শব্দের অর্থ কী?",
+      "options": [
+        "ক) শোক বা আহাজারি",
+        "খ) দুঃখ",
+        "গ) শোক কাব্য",
+        "ঘ) বেদনামিশ্রিত কাব্য"
+      ],
+      "correctAnswer": "ক) শোক বা আহাজারি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মসিয়া",
+      "examNameYear": "সার্কেল অ্যাডজুটেন্ট (স্বরাষ্ট্র মন্ত্রণালয়)-১০"
+    },
+    {
+      "num": "৩",
+      "questionText": "'মসিয়া' শব্দের উৎপত্তি কোন ভাষা থেকে?",
+      "options": [
+        "ক) উর্দু",
+        "খ) ফারসি",
+        "গ) আরবি",
+        "ঘ) তুর্কি"
+      ],
+      "correctAnswer": "গ) আরবি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মসিয়া",
+      "examNameYear": "নার্সিং ও মিডওয়াইফারি অধিদপ্তর-২৪; সংস্কৃতি মন্ত্রণালয় গবেষণা সহকারী-২৩"
+    },
+    {
+      "num": "৪",
+      "questionText": "কোনটি শোকগীতি বা বিলাপ সঙ্গীত?",
+      "options": [
+        "ক) সারিগান",
+        "খ) ভাটিয়ালী গান",
+        "গ) মসিয়া",
+        "ঘ) হামদ"
+      ],
+      "correctAnswer": "গ) মসিয়া",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মসিয়া",
+      "examNameYear": "জাতীয় সংসদ সচিবালয় সহকারী পরিচালক-০৬"
+    },
+    {
+      "num": "৫",
+      "questionText": "কোনটি 'মসিয়া' সাহিত্য?",
+      "options": [
+        "ক) মধুমালতী",
+        "খ) চন্দ্রাবতী",
+        "গ) লায়লী-মজনু",
+        "ঘ) জঙ্গনামা"
+      ],
+      "correctAnswer": "ঘ) জঙ্গনামা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "জঙ্গনামা",
+      "examNameYear": "সিজিএ-এর অডিটর-২২"
+    },
+    {
+      "num": "৬",
+      "questionText": "মসিয়া সাহিত্যের আদি কবি কে?",
+      "options": [
+        "ক) শেখ ফয়জুল্লাহ",
+        "খ) মুহম্মদ খান",
+        "গ) হেয়াত মামুদ",
+        "ঘ) সৈয়দ সুলতান"
+      ],
+      "correctAnswer": "খ) মুহম্মদ খান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মুহম্মদ খান",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "মসিয়া",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭",
+      "questionText": "'চৌতিশা' বাংলা কোন যুগের সাহিত্যের বৈশিষ্ট্য?",
+      "options": [
+        "ক) প্রাচীন যুগের",
+        "খ) মধ্যযুগের",
+        "গ) আধুনিক যুগের",
+        "ঘ) বাংলাদেশ সাহিত্য"
+      ],
+      "correctAnswer": "খ) মধ্যযুগের",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বিপ্রদয় শেখ",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চৌতিশা",
+      "examNameYear": "মুজিবুর রহমান বি, ও প্রা. বিশ্ববিদ্যালয় (ছ ইউনিট)-১৯-২০"
+    },
+    {
+      "num": "৮",
+      "questionText": "'জয়লবের চৌতিশা' কে রচনা করেন?",
+      "options": [
+        "ক) কবি শেরবাজ",
+        "খ) মুহম্মদ খান",
+        "গ) বাহরাম খান",
+        "ঘ) শেখ ফয়জুল্লাহ"
+      ],
+      "correctAnswer": "ক) শেখ ফয়জুল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শেখ ফয়জুল্লাহ",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চৌতিশা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৯",
+      "questionText": "'জঙ্গনামা' কাব্যের বিষয় কী?",
+      "options": [
+        "ক) যুদ্ধবিগ্রহ",
+        "খ) শোকতাপ",
+        "গ) রোমান্স",
+        "ঘ) প্রেমভালবাসা"
+      ],
+      "correctAnswer": "ক) যুদ্ধ-বিগ্রহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "জঙ্গনামা",
+      "examNameYear": "গণপূর্ত অধিদপ্তর উপসহকারী প্রকৌশলী (সিভিল)-১১"
+    },
+    {
+      "num": "১০",
+      "questionText": "কোন ধরনের কাব্যকে 'জঙ্গনামা' বলা হয়?",
+      "options": [
+        "ক) যুদ্ধ-বিগ্রহ",
+        "খ) শোক-তাপ",
+        "গ) রোমান্স",
+        "ঘ) প্রেম-ভালবাসা"
+      ],
+      "correctAnswer": "ক) যুদ্ধ-বিগ্রহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "জঙ্গনামা",
+      "examNameYear": "উপ-সহকারী প্রকৌশলী, সিভিল (গণপূর্ত অধিদপ্তর)-১১"
+    },
+    {
+      "num": "১১",
+      "questionText": "নিচের কোন জন যুদ্ধকাব্যের রচয়িতা নন?",
+      "options": [
+        "ক) দৌলত উজির বাহরাম খাঁ",
+        "খ) সাবিরিদ খাঁ",
+        "গ) সৈয়দ সুলতান",
+        "ঘ) সৈয়দ নূরুদ্দীন"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ নূরুদ্দীন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "৪৫তম বিসিএস"
+    },
+    {
+      "num": "১২",
+      "questionText": "কোনটি শোকগীতি বা বিলাপ সঙ্গীত?",
+      "options": [
+        "ক) সারিগান",
+        "খ) ভাটিয়ালী গান",
+        "গ) মসিয়া",
+        "ঘ) হামদ"
+      ],
+      "correctAnswer": "গ) মসিয়া",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মসিয়া",
+      "examNameYear": "জাতীয় সংসদ সচিবালয়"
+    },
+    {
+      "num": "১৩",
+      "questionText": "ইসলাম ও সুফিমতের প্রভাবে ভারতবর্ষে ঘটেছিল-",
+      "options": [
+        "ক) বর্ণবাদের পুনরুত্থান",
+        "খ) রাষ্ট্রবিপ্লব",
+        "গ) চিন্তাবিপ্লব",
+        "ঘ) অভিবাসন বিপ্লব"
+      ],
+      "correctAnswer": "গ) চিন্তাবিপ্লব",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "৪৪তম বিসিএস"
+    },
+    {
+      "num": "১৪",
+      "questionText": "কাশিমের লড়াই গ্রন্থটির রচয়িতা--",
+      "options": [
+        "ক) হায়াত মাহমুদ",
+        "খ) বাহরাম খান",
+        "গ) আলাওল",
+        "ঘ) শেরবাজ"
+      ],
+      "correctAnswer": "ক) শেরবাজ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শেরবাজ",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কাশিমের লড়াই",
+      "examNameYear": "সিএজি কার্যালয়ে অডিটর-১১"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

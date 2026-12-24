@@ -1,0 +1,122 @@
+{
+  "part": 1,
+  "pdfPage": 79,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৫২",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ৪৩. ঘ) উপন্যাস ৪৪. ক) বঙ্গদর্শন, ৪৫. ঘ) মালঞ্চ ৪৬. গ) দুইবোন ৪৭. ক) গোরা/চার অধ্যায় ৪৮. খ) দোলন চাঁপা",
+  "mcqs": [
+    {
+      "num": "৪৩",
+      "questionText": "‘নৌকাডুবি’ রবীন্দ্রনাথ ঠাকুর রচিত একটি -",
+      "options": [
+        "ক) গল্প",
+        "খ) নাটক",
+        "গ) প্রবন্ধ",
+        "ঘ) উপন্যাস"
+      ],
+      "correctAnswer": "ঘ) উপন্যাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "নৌকাডুবি",
+      "examNameYear": "প্রাথমিক প্রধান শিক্ষক (নাগাউম)-'১২"
+    },
+    {
+      "num": "৪৪",
+      "questionText": "রবীন্দ্রনাথের ‘নৌকাডুবি’ উপন্যাসটি কোন পত্রিকায় প্রকাশিত হয়?",
+      "options": [
+        "ক) বঙ্গদর্শন",
+        "খ) রাজর্ষি",
+        "গ) করুণা",
+        "ঘ) গোরা"
+      ],
+      "correctAnswer": "ক) বঙ্গদর্শন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "নৌকাডুবি",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪৫",
+      "questionText": "নিচের কোনটি রবীন্দ্রনাথ ঠাকুরের উপন্যাস?",
+      "options": [
+        "ক) ছন্দ",
+        "খ) মুকুট",
+        "গ) দিদি",
+        "ঘ) মালঞ্চ"
+      ],
+      "correctAnswer": "ঘ) মালঞ্চ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "মালঞ্চ",
+      "examNameYear": "বিজিবি'১৪"
+    },
+    {
+      "num": "৪৬",
+      "questionText": "শর্মিলা রবীন্দ্রনাথ ঠাকুর রচিত কোন উপন্যাসের নায়িকা?",
+      "options": [
+        "ক) দুইবোন",
+        "খ) মালঞ্চ",
+        "গ) শেষের কবিতা",
+        "ঘ) বউ-ঠাকুরানীর হাট"
+      ],
+      "correctAnswer": "গ) দুইবোন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দুইবোন",
+      "examNameYear": "সরকারি প্রাথমিক সহকারী শিক্ষক-'০৮"
+    },
+    {
+      "num": "৪৭",
+      "questionText": "রবীন্দ্রনাথের রাজনৈতিক উপন্যাস কোনটি?",
+      "options": [
+        "ক) গোরা/চার অধ্যায়",
+        "খ) যোগাযোগ",
+        "গ) চোখের বালি",
+        "ঘ) নৌকাডুবি"
+      ],
+      "correctAnswer": "ক) গোরা/চার অধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গোরা; চার অধ্যায়",
+      "examNameYear": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়: বিএড ভর্তি-'২০; পররাষ্ট্র মন্ত্রণালয়য়ে সুপারিনটেনডেন্ট-'২৪; বিপিএসসির সহকারী ক্যাটাগরিয়ান-'২০"
+    },
+    {
+      "num": "৪৮",
+      "questionText": "কোন বইটি রবীন্দ্রনাথ ঠাকুর রচিত নয়?",
+      "options": [
+        "ক) শেষের কবিতা",
+        "খ) দোলন চাঁপা",
+        "গ) সোনার তরী",
+        "ঘ) মানসী"
+      ],
+      "correctAnswer": "খ) দোলন চাঁপা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবীন্দ্রনাথ ঠাকুর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দোলন চাঁপা",
+      "examNameYear": "১৮তম বিসিএস; পিএসসির সিনিয়র স্টাফ নার্স-'২০"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

@@ -1,0 +1,212 @@
+{
+  "part": 2,
+  "pdfPage": 9,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৭৩",
+  "heading": "রবীন্দ্রপর্বের নাটক ও প্রবন্ধ",
+  "answerKeyRaw": "উত্তরপত্র: ৩৯. খ, ৪০. গ, ৪১. ঘ, ৪২. গ, ৪৩. ক, ৪৪. ঘ, ৪৫. ক, ৪৬. গ, ৪৭. গ, ৪৮. গ, ৪৯. খ, ৫০. গ, ৫১. গ, ৫২. ক, ৫৩. খ, ৫৪. ক, ৫৫. ঘ, ১. গ, ২. ঘ, ১. ক",
+  "mcqs": [
+    {
+      "num": "৪৮",
+      "questionText": "শরৎচন্দ্র চট্টোপাধ্যায়ের লেখা প্রথম গল্পের নাম-",
+      "options": [
+        "ক) অভাগীর স্বর্গ",
+        "খ) মামলার ফল",
+        "গ) মন্দির",
+        "ঘ) মহেশ"
+      ],
+      "correctAnswer": "গ) মন্দির",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "মন্দির",
+      "examNameYear": "প্রাক সহকারী পরিচালক-১০; সহকারী পরিচালক (জনশক্তি কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো)-১২"
+    },
+    {
+      "num": "৪৯",
+      "questionText": "শরৎচন্দ্র চট্টোপাধ্যায়ের মহেশ গল্পের প্রধান চরিত্র কে?",
+      "options": [
+        "ক) হানিফ",
+        "খ) গফুর",
+        "গ) ভক্তপ্রসাদ",
+        "ঘ) হায়ওয়ান আলী"
+      ],
+      "correctAnswer": "খ) গফুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "মহেশ",
+      "examNameYear": "পরিবেশ ও বন মন্ত্রণালয়ে রিসার্চ অফিসার-০৬; কারা তদারককারক-০৬"
+    },
+    {
+      "num": "৫০",
+      "questionText": "গফুর ও আমিনা’ কোন গল্পের চরিত্র?",
+      "options": [
+        "ক) কাবুলিওয়ালা",
+        "খ) পথ জানা নেই",
+        "গ) মহেশ",
+        "ঘ) শিউলিমালা"
+      ],
+      "correctAnswer": "গ) মহেশ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "মহেশ",
+      "examNameYear": "সিভিল সার্জনের কার্যালয়, ফেনী; বাস্থ সহকারী-২৫"
+    },
+    {
+      "num": "৫১",
+      "questionText": "শরৎচন্দ্র রচিত 'মহেশ' গল্পে 'মহেশ' একটি ....... নাম।",
+      "options": [
+        "ক) যুবকের",
+        "খ) দেবতার",
+        "গ) গরুর",
+        "ঘ) দ্বীপের"
+      ],
+      "correctAnswer": "গ) গরুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "মহেশ",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫২",
+      "questionText": "শরৎচন্দ্রের রচিত সবচেয়ে সার্থক ছোটগল্প কোনটি?",
+      "options": [
+        "ক) মহেশ",
+        "খ) ষোড়শী",
+        "গ) বিলাসী",
+        "ঘ) মেজদিদি"
+      ],
+      "correctAnswer": "ক) মহেশ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "মহেশ",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫৩",
+      "questionText": "'হেমাঙ্গিনী' ও 'কাদম্বিনী' কোন বিখ্যাত গল্পের দুই চরিত্র?",
+      "options": [
+        "ক) মহেশ",
+        "খ) বড়দিদি",
+        "গ) মেজদিদি",
+        "ঘ) হরিলক্ষ্মী"
+      ],
+      "correctAnswer": "খ) বড়দিদি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "বড়দিদি",
+      "examNameYear": "পল্লী উন্নয়ন কর্পোরেশনে সহকারী ব্যবস্থাপক-১০; দুদক পরিদর্শক-০৩"
+    },
+    {
+      "num": "৫৪",
+      "questionText": "'বিজয়া' নাটকটির রচয়িতা কে?",
+      "options": [
+        "ক) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) দ্বিজেন্দ্রলাল রায়",
+        "ঘ) মীর মশাররফ হোসেন"
+      ],
+      "correctAnswer": "ক) শরৎচন্দ্র চট্টোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "বিজয়া",
+      "examNameYear": "প্রাথমিক প্রধান শিক্ষক-১২"
+    },
+    {
+      "num": "৫৫",
+      "questionText": "'বিলাসী' গল্পে উল্লেখ নেই -",
+      "options": [
+        "ক) হুমায়ুনের",
+        "খ) তোগলক খাঁর",
+        "গ) ভূদেব বাবুর",
+        "ঘ) বাবরের"
+      ],
+      "correctAnswer": "ঘ) বাবরের",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "ছোটগল্প ও নাটক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "বিলাসী",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয়; বি-ইউনিট-২০২৪-২৫"
+    },
+    {
+      "num": "১",
+      "questionText": "'বসের প্রতাপাদিত্য' এর নাট্যকার -",
+      "options": [
+        "ক) প্রমথ চৌধুরী",
+        "খ) মানিক বন্দ্যোপাধ্যায়",
+        "গ) ক্ষীরোদপ্রসাদ বিদ্যাবিনোদ",
+        "ঘ) সুধীন্দ্রনাথ দত্ত"
+      ],
+      "correctAnswer": "গ) ক্ষীরোদপ্রসাদ বিদ্যাবিনোদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ক্ষীরোদপ্রসাদ বিদ্যাবিনোদ",
+      "chapterName": "রবীন্দ্রপর্বের নাটক ও প্রবন্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "বসের প্রতাপাদিত্য",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "'আলীবাবা' নাটকটির রচয়িতা কে?",
+      "options": [
+        "ক) দ্বিজেন্দ্রলাল রায়",
+        "খ) সিকান্দার আবু জাফর",
+        "গ) ক্ষীরোদপ্রসাদ বিদ্যাবিনোদ",
+        "ঘ) শচীন্দ্রনাথ সেনগুপ্ত"
+      ],
+      "correctAnswer": "ঘ) ক্ষীরোদপ্রসাদ বিদ্যাবিনোদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ক্ষীরোদপ্রসাদ বিদ্যাবিনোদ",
+      "chapterName": "রবীন্দ্রপর্বের নাটক ও প্রবন্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "আলীবাবা",
+      "examNameYear": ""
+    },
+    {
+      "num": "১",
+      "questionText": "শচীন্দ্রনাথ সেনগুপ্তের বিখ্যাত নাটক কোনটি?",
+      "options": [
+        "ক) শাহজাহান",
+        "খ) নূরজাহান",
+        "গ) সিরাজউদ্দৌলা",
+        "ঘ) দেবাসুর"
+      ],
+      "correctAnswer": "ক) সিরাজউদ্দৌলা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শচীন্দ্রনাথ সেনগুপ্ত",
+      "chapterName": "রবীন্দ্রপর্বের নাটক ও প্রবন্ধ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "সিরাজউদ্দৌলা",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,392 @@
+{
+  "part": 1,
+  "pdfPage": 61,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৯৭",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ৪. ক ৫. খ ৬. গ ৭. ঘ ৮. ক ৯. খ ১০. ক ১১. খ ১২. ক ১৩. ঘ ১৪. ক ১৫. খ ১৬. ক ১৭. খ ১৮. ক ১৯. ঘ | উত্তরপত্র: ২০. ক ২১. খ ২২. খ ২৩. ক ২৪. খ ২৫. ক ২৬. ক",
+  "mcqs": [
+    {
+      "num": "৬",
+      "questionText": "বাংলার চাষিদের ওপর ইংরেজদের অত্যাচার নিয়ে রচিত নাটক কোনটি?",
+      "options": [
+        "ক) কৃষ্ণকুমারী",
+        "খ) মায়রসান",
+        "গ) নীলদর্পণ",
+        "ঘ) মায়াকানন"
+      ],
+      "correctAnswer": "গ) নীলদর্পণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়ে ব্যক্তিগত কর্মকর্তা-’১৮; ডাক অধিদপ্তরের এডিটর-’১৮"
+    },
+    {
+      "num": "৭",
+      "questionText": "'নীলদর্পণ' নাটকটি কার লেখা?",
+      "options": [
+        "ক) ইব্রাহিম খাঁ",
+        "খ) মীর মশাররফ হোসেন",
+        "গ) ডি. এল. রায়",
+        "ঘ) দীনবন্ধু মিত্র"
+      ],
+      "correctAnswer": "ঘ) দীনবন্ধু মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "বিভিন্ন মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-’১৮"
+    },
+    {
+      "num": "৮",
+      "questionText": "'দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটক প্রথম কোথা থেকে প্রকাশিত হয়?",
+      "options": [
+        "ক) কলকাতা",
+        "খ) ঢাকা",
+        "গ) লন্ডন",
+        "ঘ) মুর্শিদাবাদ"
+      ],
+      "correctAnswer": "ক) কলকাতা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "৩৮তম বিসিএস"
+    },
+    {
+      "num": "৯",
+      "questionText": "দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটকের ইংরেজি অনুবাদক-",
+      "options": [
+        "ক) জেমস মার্শম্যান",
+        "খ) মাইকেল মধুসূদন দত্ত",
+        "গ) ডেভিড হেয়ার",
+        "ঘ) ঈশ্বরচন্দ্র বিদ্যাসাগর"
+      ],
+      "correctAnswer": "খ) মাইকেল মধুসূদন দত্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "৪৬তম ও ৪০তম বিসিএস"
+    },
+    {
+      "num": "১০",
+      "questionText": "বিখ্যাত 'নীলদর্পণ' নাটকটির ইংরেজি অনুবাদ কি নামে প্রকাশিত হয়েছিল?",
+      "options": [
+        "ক) প্লাান্টিং মিরর ইন্ডিগো",
+        "খ) ইন্ডিগো প্লাান্টিং মিরর",
+        "গ) মিরর প্লাান্টিং ইন্ডিগো",
+        "ঘ) রুমির"
+      ],
+      "correctAnswer": "ক) প্লাান্টিং মিরর ইন্ডিগো",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": ""
+    },
+    {
+      "num": "১১",
+      "questionText": "'নীলদর্পণ' নাটকটি কত সালে প্রকাশিত হয়?",
+      "options": [
+        "ক) ১৮৫৭ সালে",
+        "খ) ১৮৫৮ সালে",
+        "গ) ১৮৪৯ সালে",
+        "ঘ) ১৮৬০ সালে"
+      ],
+      "correctAnswer": "খ) ১৮৫৮ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": ""
+    },
+    {
+      "num": "১২",
+      "questionText": "ব্রিটিশ ভারতের নীলকরদের অত্যাচারের কাহিনী উপজীব্য করে কে নাটক রচনা করেন?",
+      "options": [
+        "ক) দীনবন্ধু মিত্র",
+        "খ) তারাচরণ শিকদার",
+        "গ) মীর মশাররফ হোসেন",
+        "ঘ) রাম নারায়ণ তর্করত্ন"
+      ],
+      "correctAnswer": "ক) দীনবন্ধু মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "পরিবেশ অধিদপ্তরের সহকারী পরিচালক-’০৭"
+    },
+    {
+      "num": "১৩",
+      "questionText": "নীলদর্পণ প্রথম মঞ্চস্থ হয়-",
+      "options": [
+        "ক) ঢাকা",
+        "খ) কলকাতা",
+        "গ) চট্টগ্রাম",
+        "ঘ) বরিশাল"
+      ],
+      "correctAnswer": "ঘ) কলকাতা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৪",
+      "questionText": "নীলদর্পণ নাটকের বিষয়বস্তু কী?",
+      "options": [
+        "ক) নীলকরদের অত্যাচার",
+        "খ) ভাষা আন্দোলন",
+        "গ) অসহযোগ আন্দোলন",
+        "ঘ) তেভাগা আন্দোলন"
+      ],
+      "correctAnswer": "ক) নীলকরদের অত্যাচার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "৩৮তম বিসিএস; DWASA: সহকারী ইঞ্জিনিয়ার-’২৪; বিভিন্ন মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-’২২"
+    },
+    {
+      "num": "১৫",
+      "questionText": "'Uncle Tom's Cabin'-এর সাথে তুলনা করা হয় কোন নাটককে?",
+      "options": [
+        "ক) জমিদার দর্পণ",
+        "খ) নীল দর্পণ",
+        "গ) মানচিত্র",
+        "ঘ) পায়ের আওয়াজ পাওয়া যায়"
+      ],
+      "correctAnswer": "খ) নীল দর্পণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "সহকারী তথ্য অফিসার-’১৩"
+    },
+    {
+      "num": "১৬",
+      "questionText": "দীনবন্ধু মিত্রের কোন নাটকের অভিনয় দেখতে এসে ঈশ্বরচন্দ্র বিদ্যাসাগর মঞ্চে জুতো ছুড়ে মেরেছিলেন?",
+      "options": [
+        "ক) সবর একাদশী",
+        "খ) জামাই বারিক",
+        "গ) নীলদর্পণ",
+        "ঘ) লীলাবতী"
+      ],
+      "correctAnswer": "ক) সবর একাদশী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সধবার একাদশী",
+      "examNameYear": "কর্মসংস্থান মন্ত্রণালয়ে সহকারী শ্রম অফিসার-’০৩"
+    },
+    {
+      "num": "১৭",
+      "questionText": "তোরাপ চরিত্রটি নিম্নের কোন নাটকের?",
+      "options": [
+        "ক) জমিদার দর্পণ",
+        "খ) নীলদর্পণ",
+        "গ) জনা",
+        "ঘ) প্রফুল্ল"
+      ],
+      "correctAnswer": "খ) নীলদর্পণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৮",
+      "questionText": "'নবীন মাধব' কোন নাটকের চরিত্র?",
+      "options": [
+        "ক) ডাকঘর",
+        "খ) জমিদার দর্পণ",
+        "গ) সাজাহান",
+        "ঘ) নীলদর্পণ"
+      ],
+      "correctAnswer": "ক) নীলদর্পণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "বেসকো এর সাব-স্টেশন এটেনডেন্ট-’২২"
+    },
+    {
+      "num": "১৯",
+      "questionText": "'নীলদর্পণ' নাটকে 'শ্যামচাঁদ' হলো-",
+      "options": [
+        "ক) একটি চরিত্র",
+        "খ) কৃষ্ণপক্ষের চাঁদ",
+        "গ) চামড়ার তৈরি চাবুক",
+        "ঘ) হাতে পাওয়া চাঁদ"
+      ],
+      "correctAnswer": "ঘ) চামড়ার তৈরি চাবুক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "নীলদর্পণ",
+      "examNameYear": "বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প কর্পোরেশন (বিসিক) কম্পোন অফিসার-’২০"
+    },
+    {
+      "num": "২০",
+      "questionText": "কোনটি প্রহসন?",
+      "options": [
+        "ক) নীলদর্পণ",
+        "খ) কৃষ্ণকুমারী",
+        "গ) সধবার একাদশী",
+        "ঘ) জৈবতী কন্যার মন"
+      ],
+      "correctAnswer": "ক) সধবার একাদশী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সধবার একাদশী",
+      "examNameYear": "পিএসসির ইন্সট্রাক্টর টেকনিক্যাল-’২০"
+    },
+    {
+      "num": "২১",
+      "questionText": "নিচের কোন নাটকের রচয়িতা দীনবন্ধু মিত্র?",
+      "options": [
+        "ক) নবীন তপস্বিনী",
+        "খ) কমলে কামিনী",
+        "গ) বিয়ে পাগলা বুড়ো",
+        "ঘ) সবগুলো"
+      ],
+      "correctAnswer": "খ) সবগুলো",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "পুলিশ সহকারী রাসায়নিক পরীক্ষক-’০২"
+    },
+    {
+      "num": "২২",
+      "questionText": "দীনবন্ধু মিত্রের প্রহসন কোনটি?",
+      "options": [
+        "ক) চিত্রাঙদা",
+        "খ) বিয়ে পাগলা বুড়ো",
+        "গ) নীলদর্পণ",
+        "ঘ) সাজাহান"
+      ],
+      "correctAnswer": "খ) বিয়ে পাগলা বুড়ো",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বিয়ে পাগলা বুড়ো",
+      "examNameYear": "২৮তম বিসিএস"
+    },
+    {
+      "num": "২৩",
+      "questionText": "কোনটি দীনবন্ধু মিত্রের রচনা?",
+      "options": [
+        "ক) কমলে কামিনী",
+        "খ) চক্ষুদ্যান",
+        "গ) বিধবা বিবাহ",
+        "ঘ) অদ্রার্জুন"
+      ],
+      "correctAnswer": "ক) কমলে কামিনী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কমলে কামিনী",
+      "examNameYear": "২৬তম বিসিএস"
+    },
+    {
+      "num": "২৪",
+      "questionText": "সামাজিক নাটক কোনটি?",
+      "options": [
+        "ক) ডাকঘর",
+        "খ) সধবার একাদশী",
+        "গ) নূরজাহান",
+        "ঘ) রাবণবধ"
+      ],
+      "correctAnswer": "খ) সধবার একাদশী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সধবার একাদশী",
+      "examNameYear": "বাংলাদেশ পরিসংখ্যান ব্যুরোর পরিসংখ্যান সহকারী-’২০"
+    },
+    {
+      "num": "২৫",
+      "questionText": "'সধবার একাদশী' কোন ধরনের রচনা?",
+      "options": [
+        "ক) প্রহসন",
+        "খ) ট্র্যাজেডি",
+        "গ) কমেডি",
+        "ঘ) নকশা"
+      ],
+      "correctAnswer": "ক) প্রহসন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সধবার একাদশী",
+      "examNameYear": "ব্যক্তিগত কর্মকর্তা (আইন, বিচার মন্ত্রণালয় ও জাতীয় সংসদ)-’১২"
+    },
+    {
+      "num": "২৬",
+      "questionText": "'লীলাবতী' গ্রন্থটি সংক্রান্ত নিম্নোক্ত কোন তথ্যটি সঠিক?",
+      "options": [
+        "ক) নাটক, দীনবন্ধু মিত্র",
+        "খ) নাটক, গিরিশচন্দ্র ঘোষ",
+        "গ) উপন্যাস, কালীপ্রসন্ন সিংহ",
+        "ঘ) রূপকথা সজার"
+      ],
+      "correctAnswer": "ক) নাটক, দীনবন্ধু মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দীনবন্ধু মিত্র",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "লীলাবতী",
+      "examNameYear": "উপজেলা/থানা সহকারী শিক্ষা অফিসার-’০৫"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

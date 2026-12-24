@@ -1,0 +1,122 @@
+{
+  "part": 2,
+  "pdfPage": 59,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৭৩",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. ক ২. ক ৩. ক | উত্তরপত্র: ১. ঘ ২. ঘ | উত্তরপত্র: ১. ঘ ২. ঘ | উত্তরপত্র: ১. ক",
+  "mcqs": [
+    {
+      "num": "৩.",
+      "questionText": "কোন কবি মুক্তিযুদ্ধে প্রত্যক্ষভাবে অংশগ্রহণ করেছিলেন?",
+      "options": [
+        "ক) রফিক আজাদ",
+        "খ) আব্দুল গনি হাজারী",
+        "গ) গোলাম মোস্তফা",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "ক) রফিক আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রফিক আজাদ",
+      "chapterName": "রফিক আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "চট্টগ্রাম বিশ্ববিদ্যালয় (৫ ইউনিট): '১৩-'১৪"
+    },
+    {
+      "num": "১.",
+      "questionText": "'এখন যৌবন যার যুদ্ধে যাওয়ার তার শ্রেষ্ঠ সময়' - এই স্মরণীয় পঙক্তিটি করেছেন -",
+      "options": [
+        "ক) শামসুর রাহমান",
+        "খ) রুদ্র মুহম্মদ শহীদুল্লাহ",
+        "গ) আল মাহমুদ",
+        "ঘ) হেলাল হাফিজ"
+      ],
+      "correctAnswer": "ঘ) হেলাল হাফিজ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হেলাল হাফিজ",
+      "chapterName": "হেলাল হাফিজ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "কবিতা ৭১",
+      "examNameYear": "রূপালী ব্যাংকে সি. সিনিয়র অফিসার-'১০"
+    },
+    {
+      "num": "২.",
+      "questionText": "'যে জলে আগুন জ্বলে' কাব্যগ্রন্থের কবি-",
+      "options": [
+        "ক) হুমায়ূন আজাদ",
+        "খ) হেলাল হাফিজ",
+        "গ) আবুল হাসান",
+        "ঘ) কামাল চৌধুরী"
+      ],
+      "correctAnswer": "ঘ) হেলাল হাফিজ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হেলাল হাফিজ",
+      "chapterName": "হেলাল হাফিজ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "যে জলে আগুন জ্বলে",
+      "examNameYear": "ট্রাস্ট ব্যাংক লি. অফিসার-'১৪"
+    },
+    {
+      "num": "১.",
+      "questionText": "'ভাত দে হারামজাদা, তা না হলে মানচিত্র খাব' পঙক্তিটির রচয়িতা কে?",
+      "options": [
+        "ক) আল মাহমুদ",
+        "খ) শামসুর রাহমান",
+        "গ) কায়কোবাদ",
+        "ঘ) রফিক আজাদ"
+      ],
+      "correctAnswer": "ঘ) রফিক আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রফিক আজাদ",
+      "chapterName": "রফিক আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "ভাত দে হারামজাদা",
+      "examNameYear": "সিভিল এভিয়েশন অথরিটি অব বাংলাদেশ: নিরাপত্তা অধিকর্তা-'২৪"
+    },
+    {
+      "num": "২.",
+      "questionText": "'চুনিয়া আমার আর্কেডিয়া' গ্রন্থের রচয়িতা-",
+      "options": [
+        "ক) আল মাহমুদ",
+        "খ) নির্মলেন্দু গুণ",
+        "গ) সৈয়দ শামসুল হক",
+        "ঘ) রফিক আজাদ"
+      ],
+      "correctAnswer": "ঘ) রফিক আজাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রফিক আজাদ",
+      "chapterName": "রফিক আজাদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চুনিয়া আমার আর্কেডিয়া",
+      "examNameYear": "জনপ্রশাসন মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-'১৬"
+    },
+    {
+      "num": "১.",
+      "questionText": "'জনমই আমার আজন্ম পাপ' উক্তিটি কার?",
+      "options": [
+        "ক) দাউদ হায়দার",
+        "খ) তসলিমা নাসরিন",
+        "গ) শামসুর রাহমান",
+        "ঘ) জিয়া হায়দার"
+      ],
+      "correctAnswer": "ক) দাউদ হায়দার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দাউদ হায়দার",
+      "chapterName": "দাউদ হায়দার",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": "শিল্প মন্ত্রণালয় জুনিয়র টেকনিশিয়ান-'১৭"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

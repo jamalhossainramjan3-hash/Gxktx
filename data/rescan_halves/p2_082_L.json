@@ -1,0 +1,284 @@
+{
+  "part": 2,
+  "pdfPage": 82,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩২৬",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ৬১. ক কৃষ্ণচন্দ্র মজুমদার ৬২. খ ১৮৬১ ৬৩. ঘ ক্রান্তি, ৬৪. ঘ লোকায়ত, ৬৫. ঘ পত্রিকা; ৬৬. গ সঞ্জয় ভট্টাচার্য ৬৭. গ শেখ আব্দুর রহিম, ৬৮. ক শনিবারের চিঠি ৬৯. খ ১৯২৭, ৭০. খ যতীন্দ্রমোহন বাগচী, ৭১. গ নূরজাহান বেগম ৭২. ঘ মোজাম্মেল হক ৭৩. খ ১৯১১ সালে, ৭৪. ঘ ১৮২৯ সালে, ৭৫. ক কোহিনূর ৭৬. ঘ নবনুর, ৭৭. ঘ সবকটি, ৭৮. ঙ এস ওয়াজেদ আলী, ৭৯. ঙ সুকুমার রায় ৮০. ক সমাচার সভারাজেন্দ্র; ৮১. ঘ রংপুর বার্তাবহ",
+  "mcqs": [
+    {
+      "num": "৬৭.",
+      "questionText": "‘সুধাকর’ সাপ্তাহিক পত্রিকার সম্পাদক হলেন —",
+      "options": [
+        "ক) মুন্সী মোহাম্মদ রিয়াজউদ্দিন আহমদ",
+        "খ) মুন্সী মোহাম্মদ মেহেরুল্লাহ",
+        "গ) শেখ আব্দুর রহিম",
+        "ঘ) ইসমাইল হোসেন সিরাজী"
+      ],
+      "correctAnswer": "গ) শেখ আব্দুর রহিম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সুধাকর",
+      "examNameYear": ""
+    },
+    {
+      "num": "৬৮.",
+      "questionText": "নিচের কোনটি বিশ শতকের পত্রিকা?",
+      "options": [
+        "ক) শনিবারের চিঠি",
+        "খ) বঙ্গদর্শন",
+        "গ) তত্ত্ববোধিনী",
+        "ঘ) সংবাদ প্রভাকর"
+      ],
+      "correctAnswer": "ক) শনিবারের চিঠি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৬৯.",
+      "questionText": "মাসিক মোহাম্মদী কোন সালে প্রকাশিত হয়?",
+      "options": [
+        "ক) ১৯২৬",
+        "খ) ১৯২৭",
+        "গ) ১৯২৮",
+        "ঘ) ১৯২৯"
+      ],
+      "correctAnswer": "খ) ১৯২৭",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "মাসিক মোহাম্মদী",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭০.",
+      "questionText": "‘মানসী পত্রিকা’ কে সম্পাদনা করতেন?",
+      "options": [
+        "ক) রামেন্দ্রসুন্দর ত্রিবেদী",
+        "খ) যতীন্দ্রমোহন বাগচী",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) ফররুখ আহমদ"
+      ],
+      "correctAnswer": "খ) যতীন্দ্রমোহন বাগচী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "যতীন্দ্রমোহন বাগচী",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "মানসী পত্রিকা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭১.",
+      "questionText": "‘বেগম’ পত্রিকার সম্পাদক কে?",
+      "options": [
+        "ক) নূরজাহান বেগম",
+        "খ) সুলতানা কামাল",
+        "গ) সুফিয়া কামাল",
+        "ঘ) হেনা দাস"
+      ],
+      "correctAnswer": "গ) নূরজাহান বেগম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "নূরজাহান বেগম",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "বেগম পত্রিকা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭২.",
+      "questionText": "‘মোসলেম ভারত’ নামক সাহিত্য পত্রিকার সম্পাদক কে ছিলেন?",
+      "options": [
+        "ক) অক্ষয় কুমার দত্ত",
+        "খ) আকরম খাঁ",
+        "গ) আবুল হোসেন",
+        "ঘ) মোজাম্মেল হক"
+      ],
+      "correctAnswer": "ঘ) মোজাম্মেল হক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মোজাম্মেল হক",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "মোসলেম ভারত",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭৩.",
+      "questionText": "বঙ্গীয় মুসলমান সাহিত্য সমিতি কত সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "ক) ১৮৯৬ সালে",
+        "খ) ১৯১১ সালে",
+        "গ) ১৯০৭ সালে",
+        "ঘ) ১৯১৩ সালে"
+      ],
+      "correctAnswer": "খ) ১৯১১ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭৪.",
+      "questionText": "‘বঙ্গদূত’ পত্রিকাটি কত সালে প্রকাশিত হয়?",
+      "options": [
+        "ক) ১৮৩৯ সালে",
+        "খ) ১৯৮০ সালে",
+        "গ) ১৮৩৩ সালে",
+        "ঘ) ১৮২৯ সালে"
+      ],
+      "correctAnswer": "ঘ) ১৮২৯ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "বঙ্গদূত",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭৫.",
+      "questionText": "কোন পত্রিকাটি পূর্ববঙ্গ (বাংলাদেশ) থেকে প্রকাশিত হতো?",
+      "options": [
+        "ক) কোহিনূর",
+        "খ) কল্লোল",
+        "গ) কালিকলম",
+        "ঘ) প্রচারক"
+      ],
+      "correctAnswer": "ক) কোহিনূর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭৬.",
+      "questionText": "কবি জসীম উদ্‌দীনের জন্ম সালে কোন পত্রিকাটি প্রকাশিত হয়?",
+      "options": [
+        "ক) লহরী",
+        "খ) বাসনা",
+        "গ) প্রচারক",
+        "ঘ) নবনুর"
+      ],
+      "correctAnswer": "ঘ) নবনুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জসীম উদ্‌দীন",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭৭.",
+      "questionText": "ব্রিটিশ আমলে মুসলমানদের মহিমা, তত্ত্ব, জ্ঞান-বিজ্ঞান প্রভৃতি বিষয় নিচের কোন সংবাদপত্রে আলোচনা হতো?",
+      "options": [
+        "ক) সুধাকর",
+        "খ) মিহির",
+        "গ) হাফেজ",
+        "ঘ) সবকটি"
+      ],
+      "correctAnswer": "ঘ) সবকটি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭৮.",
+      "questionText": "‘ছলিম্পা’ পত্রিকার সম্পাদক কে ছিলেন?",
+      "options": [
+        "ক) এস ওয়াজেদ আলী",
+        "খ) ফররুখ আহমদ",
+        "গ) সিকান্দার আবু জাফর",
+        "ঘ) মাওলানা আকরম খাঁ"
+      ],
+      "correctAnswer": "ক) এস ওয়াজেদ আলী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "এস ওয়াজেদ আলী",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "ছলিম্পা",
+      "examNameYear": ""
+    },
+    {
+      "num": "৭৯.",
+      "questionText": "‘সন্দেশ’ পত্রিকার সম্পাদক কে?",
+      "options": [
+        "ক) ড. মুহম্মদ শহীদুল্লাহ",
+        "খ) দ্বিজেন্দ্রনাথ ঠাকুর",
+        "গ) মীর মশাররফ হোসেন",
+        "ঘ) সুকুমার রায়"
+      ],
+      "correctAnswer": "ঘ) সুকুমার রায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সুকুমার রায়",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সন্দেশ",
+      "examNameYear": ""
+    },
+    {
+      "num": "৮০.",
+      "questionText": "মুসলমান সম্পাদিত প্রথম সাময়িক পত্রে কোনটি?",
+      "options": [
+        "ক) সমাচার সভারাজেন্দ্র",
+        "খ) জগদ্দীপক ভাস্কর",
+        "গ) আজীজুন নেহার",
+        "ঘ) সুধাকর"
+      ],
+      "correctAnswer": "ক) সমাচার সভারাজেন্দ্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "সমাচার সভারাজেন্দ্র",
+      "examNameYear": ""
+    },
+    {
+      "num": "৮১.",
+      "questionText": "বাংলাদেশ ভূখণ্ড থেকে প্রকাশিত প্রথম সংবাদপত্র কোনটি?",
+      "options": [
+        "ক) বরিশাল হিতৈষী",
+        "খ) সমাচার দর্পণ",
+        "গ) ঢাকা প্রকাশ",
+        "ঘ) রংপুর বার্তাবহ"
+      ],
+      "correctAnswer": "ঘ) রংপুর বার্তাবহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "রংপুর বার্তাবহ",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

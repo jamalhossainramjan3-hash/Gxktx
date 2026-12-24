@@ -1,0 +1,338 @@
+{
+  "part": 2,
+  "pdfPage": 84,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩৩৯",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "",
+  "mcqs": [
+    {
+      "num": "১.",
+      "questionText": "'আমি বাংলায় গান গাই, আমি বাংলায় গান গাই...' গানটির সুরকার ও গীতিকার কে?",
+      "options": [
+        "ক) নচিকেতা ঘোষ",
+        "খ) মাহমুদুর রহমান",
+        "গ) গৌরী প্রসন্ন মজুমদার",
+        "ঘ) প্রতুল মুখোপাধ্যায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "আমি বাংলায় গান গাই",
+      "examNameYear": "দুর্যোগ দমন কমিশনের সহকারী পরিচালক-২০২০"
+    },
+    {
+      "num": "২.",
+      "questionText": "'আমাদের দেশে হবে সেই ছেলে কবে, কথায় না বড় হয়ে কাজে বড় হবে।'- কোন কবির লেখা?",
+      "options": [
+        "ক) কামিনী রায়",
+        "খ) সুফিয়া কামাল",
+        "গ) কুসুমকুমারী দাশ",
+        "ঘ) স্বর্ণকুমারী দেবী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কুসুমকুমারী দাশ",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "আদর্শ ছেলে",
+      "examNameYear": "খাদ্য অধিদপ্তরের উপখাদ্য পরিদর্শক-১১"
+    },
+    {
+      "num": "৩.",
+      "questionText": "'আমরা সবাই রাজা আমাদের এই রাজার রাজত্ব' এ গানে কোন ভাব প্রকাশ পেয়েছে?",
+      "options": [
+        "ক) রাজা হওয়ার ইচ্ছা",
+        "খ) স্বৈরতন্ত্র",
+        "গ) রসবোধ",
+        "ঘ) দায়িত্ববোধ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "রাজা",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক (২য় ধাপ)-২৪"
+    },
+    {
+      "num": "৪.",
+      "questionText": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির রচয়িতা ও সুরকার হলেন যথাক্রমে-",
+      "options": [
+        "ক) গোবিন্দচন্দ্র ও আলতাফ মাহমুদ",
+        "খ) আলতাফ মাহমুদ ও আবদুল গাফফার চৌধুরী",
+        "গ) আবদুল গাফফার চৌধুরী ও আলতাফ মাহমুদ",
+        "ঘ) আল মাহমুদ ও আলতাফ মাহমুদ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবদুল গাফফার চৌধুরী",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫.",
+      "questionText": "এক সাগর রক্তের বিনিময়ে বাংলার স্বাধীনতা আনলে যারা গানটির সুরকার কে?",
+      "options": [
+        "ক) গোবিন্দ হালদার",
+        "খ) আব্দুল জব্বার",
+        "গ) আপেল মাহমুদ",
+        "ঘ) হাসান রাজা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আপেল মাহমুদ",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "এক সাগর রক্তের বিনিময়ে",
+      "examNameYear": "সিভিল সার্জন কার্যালয়, কুমিল্লা: স্বাস্থ্য সহকারী-২৪"
+    },
+    {
+      "num": "৬.",
+      "questionText": "'এমন দেশটি কোথাও খুঁজে পাবে নাকো তুমি' কার লেখা গানের লাইন -",
+      "options": [
+        "ক) অতুলপ্রসাদ সেন",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) রবীন্দ্রনাথ ঠাকুর",
+        "ঘ) দ্বিজেন্দ্রলাল রায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দ্বিজেন্দ্রলাল রায়",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গ আমার জননী আমার",
+      "examNameYear": "বিটিসিএল: উপ-সহকারী প্রকৌশলী-২৪"
+    },
+    {
+      "num": "৭.",
+      "questionText": "'ওরা আমার মুখের ভাষা কাইড়া নিতে চায়।' ও সুরকার হলেন শিল্পী",
+      "options": [
+        "ক) আব্দুল লতিফ",
+        "খ) আব্দুল করিম",
+        "গ) লুৎফর রহমান",
+        "ঘ) হাসান আলী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আব্দুল লতিফ",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "ওরা আমার মুখের ভাষা কাইড়া নিতে চায়",
+      "examNameYear": "সহকারী পরিচালক (প্রধানমন্ত্রীর কার্যালয়)-১৫"
+    },
+    {
+      "num": "৮.",
+      "questionText": "'কৃষার সৈকতে ক্ষুদ্র শ্যামল প্রান্তরে বসি বৃদ্ধ বাণানাথ কাঁদিছে নীরবে' -উদ্ধৃত চরণ দুটির কবি কে?",
+      "options": [
+        "ক) রঙ্গলাল বন্দ্যোপাধ্যায়",
+        "খ) ফররুখ আহমদ",
+        "গ) কায়কোবাদ",
+        "ঘ) মাইকেল মধুসূদন দত্ত"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাইকেল মধুসূদন দত্ত",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বীরাঙ্গনা কাব্য",
+      "examNameYear": ""
+    },
+    {
+      "num": "৯.",
+      "questionText": "'জন্মেছি মাগো তোমার কোলেতে মরি যেন এই দেশে।' কবিতাংশটুকুর রচয়িতা কে?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) সুফিয়া কামাল",
+        "গ) জসীমউদ্দীন",
+        "ঘ) জীবনানন্দ দাশ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সুফিয়া কামাল",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মমতাজউদ্দীন আহমদ",
+      "examNameYear": "প্রাথমিক প্রধান শিক্ষক (জবা)-১২"
+    },
+    {
+      "num": "১০.",
+      "questionText": "'জীবে প্রেম করে যেই জন, সেই জন সেবিছে ঈশ্বর' -উক্তিটির রচয়িতা কে?",
+      "options": [
+        "ক) রামমোহন রায়",
+        "খ) চণ্ডীদাস",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) স্বামী বিবেকানন্দ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "স্বামী বিবেকানন্দ",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "সমাজ ও দর্শন",
+      "examNameYear": ""
+    },
+    {
+      "num": "১১.",
+      "questionText": "'দণ্ডিতের সাথে দণ্ডদাতা কাঁদে যবে সমান আঘাতে সর্বশ্রেষ্ঠ সে বিচার'-কবিতাংশটির রচয়িতা কে?",
+      "options": [
+        "ক) ইসমাইল হোসেন সিরাজী",
+        "খ) গোলাম মোস্তফা",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) রবীন্দ্রনাথ ঠাকুর"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বিচার",
+      "examNameYear": ""
+    },
+    {
+      "num": "১২.",
+      "questionText": "'ধন ধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা তাহার মাঝে আছে দেশ এক- সকল দেশের সেরা' কবিতাংশটুকু কোন কবির রচনা?",
+      "options": [
+        "ক) দ্বিজেন্দ্রলাল রায়",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) শামসুর রাহমান",
+        "ঘ) কৃষ্ণচন্দ্র মজুমদার"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দ্বিজেন্দ্রলাল রায়",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গ আমার জননী আমার",
+      "examNameYear": "PGCB: সহকারী প্রকৌশলী/ব্যবস্থাপক-২৪; প্রাথমিক প্রধান শিক্ষক-১২"
+    },
+    {
+      "num": "১৩.",
+      "questionText": "'ধর্ম সাধারণ লোকের সংস্কৃতি, আর সংস্কৃতি শিক্ষিত মার্জিত লোকের ধর্ম'- কে বলেছেন?",
+      "options": [
+        "ক) মোতাহের হোসেন চৌধুরী",
+        "খ) প্রমথ চৌধুরী",
+        "গ) রামেন্দ্রসুন্দর ত্রিবেদী",
+        "ঘ) কাজী আব্দুল ওদুদ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মোতাহের হোসেন চৌধুরী",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "সংস্কৃতি কথা",
+      "examNameYear": "ডাক অধিদপ্তর উপজেলা পোস্টমাস্টার-২৪"
+    },
+    {
+      "num": "১৪.",
+      "questionText": "'নানা দেশের নানা ভাষা বিনে স্বদেশী ভাষা পুরে কি আশা?' -চরণগুলোর রচয়িতা কে?",
+      "options": [
+        "ক) ঈশ্বরচন্দ্র গুপ্ত",
+        "খ) মাইকেল মধুসূদন দত্ত",
+        "গ) রামনিধি গুপ্ত",
+        "ঘ) আব্দুল হাকিম"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রামনিধি গুপ্ত",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বঙ্গভাষায় কবিতা",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৫.",
+      "questionText": "'নিশি অবসান প্রায়, ওই পুরাতন বর্ষগত। বন্ধু হও, শত্রু হও, যেখানে যে কেহ রও, ক্ষমা করো আজকের মতো পুরাতন বরষের সাথে পুরাতন অপরাধ যত' -কবিতাংশটির রচয়িতা কে?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) অক্ষয়কুমার বড়াল",
+        "ঘ) বিষ্ণু দে"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "পুরাতন বরষ",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৬.",
+      "questionText": "'প্রীতি ও প্রেমের পুণ্য বাঁধনে যবে মিলি পরস্পরে স্বর্গ আসিয়া দাঁড়ায় তখন আমাদের কুঁড়ে ঘরে।' -কবিতাংশটির রচয়িতা কে?",
+      "options": [
+        "ক) রামনিধি গুপ্ত",
+        "খ) রজনীকান্ত সেন",
+        "গ) শেখ ফজলুল করিম",
+        "ঘ) বেগম রোকেয়া"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শেখ ফজলুল করিম",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "স্বদেশ",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৭.",
+      "questionText": "'ফুল ফুটুক আর না ফুটুক, আজ বসন্ত' -এ উক্তিটি কার?",
+      "options": [
+        "ক) সুভাস মুখোপাধ্যায়",
+        "খ) দ্বিজেন্দ্রলাল রায়",
+        "গ) শামসুর রাহমান",
+        "ঘ) কামিনী রায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সুভাস মুখোপাধ্যায়",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "ফুল ফুটুক",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক (৩য় ধাপ)-২৪"
+    },
+    {
+      "num": "১৮.",
+      "questionText": "'বড় পিরীতি বালির বাঁধ, ক্ষণে হাতে দড়ি ক্ষণেক চাঁদ' -চরণ দুটির রচনাকার কে?",
+      "options": [
+        "ক) ভারতচন্দ্র রায়গুণাকর",
+        "খ) কবিকঙ্কন মুকুন্দরাম",
+        "গ) ঈশ্বরচন্দ্র গুপ্ত",
+        "ঘ) ডিএল রায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

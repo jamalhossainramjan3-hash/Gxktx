@@ -1,0 +1,13 @@
+{
+  "part": 2,
+  "pdfPage": 7,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৬৭",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "",
+  "mcqs": [],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

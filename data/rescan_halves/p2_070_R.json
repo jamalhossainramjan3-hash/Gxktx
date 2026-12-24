@@ -1,0 +1,104 @@
+{
+  "part": 2,
+  "pdfPage": 70,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৩১",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ৭১. ঘ) ইবলিশ ৭২. খ) জনক ও জননীর গল্প, ৭৩. গ) কাঁদো নদী কাঁদো, ৭৪. ঙ) বিরহবিলাপ, ৭৫. ঘ) আর্তনাদ",
+  "mcqs": [
+    {
+      "num": "৭১.",
+      "questionText": "কোনটি মুক্তিযুদ্ধভিত্তিক নাটক নয়?",
+      "options": [
+        "ক) পায়ের আওয়াজ পাওয়া যায়",
+        "খ) নরকে লাল গোলাপ",
+        "গ) বর্ণচোরা",
+        "ঘ) ইবলিশ"
+      ],
+      "correctAnswer": "ঘ) ইবলিশ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "",
+      "examNameYear": "জনপ্রশাসন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা-১৬"
+    },
+    {
+      "num": "৭২.",
+      "questionText": "কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস নয়?",
+      "options": [
+        "ক) জোনাক ও জননীর গল্প",
+        "খ) জনক ও জননীর গল্প",
+        "গ) নেকড়ে অরণ্য",
+        "ঘ) যে অরণ্যে আলো নেই"
+      ],
+      "correctAnswer": "খ) জনক ও জননীর গল্প",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "",
+      "examNameYear": "এর ম্যাটেরিয়াল ম্যানেজমেন্ট অ্যাসিস্ট্যান্ট-২২"
+    },
+    {
+      "num": "৭৩.",
+      "questionText": "কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস নয়?",
+      "options": [
+        "ক) কাঁদো নদী কাঁদো",
+        "খ) দুই সৈনিক",
+        "গ) রাইফেল রোটি আওরাত",
+        "ঘ) যুদ্ধ"
+      ],
+      "correctAnswer": "গ) কাঁদো নদী কাঁদো",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "",
+      "examNameYear": "সিনিয়র স্টাফ নার্স-২০"
+    },
+    {
+      "num": "৭৪.",
+      "questionText": "নিচের কোনটি মুক্তিযুদ্ধভিত্তিক গ্রন্থ নয়?",
+      "options": [
+        "ক) বিরহবিলাপ",
+        "খ) আমি বীরাঙ্গনা বলছি",
+        "গ) বকুলপুরের স্বাধীনতা",
+        "ঘ) একাত্তরের দিনগুলি"
+      ],
+      "correctAnswer": "ক) বিরহবিলাপ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "",
+      "examNameYear": "অধ্যাপক-০৬"
+    },
+    {
+      "num": "৭৫.",
+      "questionText": "কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস নয়?",
+      "options": [
+        "ক) জীবন আমার বোন",
+        "খ) বৃষ্টি ও বিদ্রোহীগণ",
+        "গ) খাঁচায়",
+        "ঘ) আর্তনাদ"
+      ],
+      "correctAnswer": "ঘ) আর্তনাদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "",
+      "examNameYear": "সমন্বিত ৩ (তিন) ব্যাংক এর সহকারী ইঞ্জিনিয়ার-২০"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

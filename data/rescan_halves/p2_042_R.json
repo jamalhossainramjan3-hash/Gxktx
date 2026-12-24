@@ -1,0 +1,188 @@
+{
+  "part": 2,
+  "pdfPage": 42,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৩৯",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. ঙ দেশভাগ ২. খ জীবন আমার বোন ৩. গ উপন্যাস ৪. ঘ মাহমুদ হক; উত্তরপত্র: ১. গ ওঙ্কার, ২. গ যদপি আমার গুরু, ৩. ঘ আহমদ ছফা, ৪. গ যদপি আমার গুরু, ৫. ঘ গাভী বিত্তান্ত-আহমদ ছফা",
+  "mcqs": [
+    {
+      "num": "২",
+      "questionText": "'ওঙ্কার' ও 'রক্ত' মাহমুদ হক-এর কোন উপন্যাসের চরিত্র?",
+      "options": [
+        "ক) কালো বরফ",
+        "খ) খেলাঘর",
+        "গ) অবুঝ পাঠশালা",
+        "ঘ) জীবন আমার বোন"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাহমুদ হক",
+      "chapterName": "মাহমুদ হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "ওঙ্কার",
+      "examNameYear": "৪৪তম বিসিএস"
+    },
+    {
+      "num": "৩",
+      "questionText": "'জীবন আমার বোন' কোন ধরনের সাহিত্যকর্ম?",
+      "options": [
+        "ক) নাটক",
+        "খ) প্রবন্ধ",
+        "গ) উপন্যাস",
+        "ঘ) কবিতা"
+      ],
+      "correctAnswer": "গ) উপন্যাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাহমুদ হক",
+      "chapterName": "মাহমুদ হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "জীবন আমার বোন",
+      "examNameYear": "বিজ্ঞান ও প্রযুক্তিগত প্রশাসনিক কর্মকর্তা-'২২"
+    },
+    {
+      "num": "৪",
+      "questionText": "'জীবন আমার বোন' উপন্যাসটি লিখেছেন-",
+      "options": [
+        "ক) সরকারি ক্যাটাগরিয়ান/গবেষণা সহকারী-'২০",
+        "খ) মাহমুদ হক",
+        "গ) নির্মলেন্দু গুণ",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাহমুদ হক",
+      "chapterName": "মাহমুদ হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "জীবন আমার বোন",
+      "examNameYear": "সংস্কৃতি বিষয়ক"
+    },
+    {
+      "num": "৫",
+      "questionText": "'খেলাঘর' উপন্যাসের রচয়িতা কে?",
+      "options": [
+        "ক) কন্ট্রোলার জেনারেল ডিফেন্স",
+        "খ) মাহমুদ হক",
+        "গ) শামসুদ্দীন আবুল কালাম",
+        "ঘ) সৈয়দ শামসুল হক"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মাহমুদ হক",
+      "chapterName": "মাহমুদ হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "খেলাঘর",
+      "examNameYear": "অডিট অ্যান্ড একাউন্টস-'২২"
+    },
+    {
+      "num": "১",
+      "questionText": "সামরিক শাসন-বিরোধী দৃষ্টিভঙ্গি প্রকাশিত হয়েছে যে উপন্যাসে-",
+      "options": [
+        "ক) রাইফেল রোটি আওরাত",
+        "খ) ক্রাচের কর্নেল",
+        "গ) ওঙ্কার",
+        "ঘ) উপমহাদেশ"
+      ],
+      "correctAnswer": "গ) ওঙ্কার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আহমদ ছফা",
+      "chapterName": "আহমদ ছফা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "ওঙ্কার",
+      "examNameYear": "অগ্রণী ব্যাংক অফিসার-'১৭"
+    },
+    {
+      "num": "২",
+      "questionText": "আহমদ ছফা কোন গ্রন্থটি লিখেছেন?",
+      "options": [
+        "ক) আল্লা ও একটি করবী গাছ",
+        "খ) দক্ষিণায়নের দিন",
+        "গ) যদপি আমার গুরু",
+        "ঘ) রেখাচিত্র"
+      ],
+      "correctAnswer": "গ) যদপি আমার গুরু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আহমদ ছফা",
+      "chapterName": "আহমদ ছফা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "যদপি আমার গুরু",
+      "examNameYear": "পিএসসির সিনিয়র স্টাফ নার্স-'২০"
+    },
+    {
+      "num": "৩",
+      "questionText": "'যদপি আমার গুরু'- কার রচনা?",
+      "options": [
+        "ক) হুমায়ূন আহমেদ",
+        "খ) আলাউদ্দীন আল আজাদ",
+        "গ) আরশদ শাকুর",
+        "ঘ) আহমদ ছফা"
+      ],
+      "correctAnswer": "ঘ) আহমদ ছফা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আহমদ ছফা",
+      "chapterName": "আহমদ ছফা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "যদপি আমার গুরু",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪",
+      "questionText": "নিচের কোনটি সঠিক তা চিহ্নিত করুন।",
+      "options": [
+        "ক) নন্দিত নরকে- মুহম্মদ জাফর ইকবাল",
+        "খ) আরেক ফাল্গুন- সেলিনা হোসেন",
+        "গ) যদপি আমার গুরু- আহমদ ছফা",
+        "ঘ) কবি- মানিক বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "গ) যদপি আমার গুরু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আহমদ ছফা",
+      "chapterName": "আহমদ ছফা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "যদপি আমার গুরু",
+      "examNameYear": "প্রশাসনিক কর্মকর্তা-'১৭"
+    },
+    {
+      "num": "৫",
+      "questionText": "নিচের কোনটি সঠিক?",
+      "options": [
+        "ক) সত্যের মতো বদমাস- সেলিনা হোসেন",
+        "খ) সংশপ্তক-জহির রায়হান",
+        "গ) হাঙ্গর নদী গ্রেনেড-সুফিয়া কামাল",
+        "ঘ) গাভী বিত্তান্ত-আহমদ ছফা"
+      ],
+      "correctAnswer": "ঘ) গাভী বিত্তান্ত-আহমদ ছফা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আহমদ ছফা",
+      "chapterName": "আহমদ ছফা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "গাভী বিত্তান্ত",
+      "examNameYear": "উপজেলা মহিলা ও শিশু বিষয়ক কর্মকর্তা-'১৭"
+    }
+  ],
+  "written": [
+    {
+      "num": "১",
+      "questionText": "'বুদ্ধিবৃত্তির নতুন বিন্যাস' কী? এর লেখক কে?",
+      "printedAnswer": "'বুদ্ধিবৃত্তির নতুন বিন্যাস' (১৯৭২) প্রবন্ধ গ্রন্থটির লেখক আহমদ ছফা (১৯৪৩-২০০১)। দেশের জ্ঞানী-গুণী মানুষ যখন বিলাপে, স্মৃতিচারণে, কৃতিত্বের রোমন্থনে কিংবা চাটুকারিতায় নিরত, অথবা প্রাণভয়ে বিব্রত, তখন আহমদ ছফার 'বুদ্ধিবৃত্তির নতুন বিন্যাস' চিন্তার জগতে সত্যনিষ্ঠ প্রবন্ধ হিসেবে",
+      "writerName": "আহমদ ছফা",
+      "chapterName": "আহমদ ছফা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "প্রবন্ধ",
+      "literaryWork": "বুদ্ধিবৃত্তির নতুন বিন্যাস",
+      "examNameYear": "৩৫তম লিখিত"
+    }
+  ],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

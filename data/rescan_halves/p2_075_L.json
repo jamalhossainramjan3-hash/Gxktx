@@ -1,0 +1,446 @@
+{
+  "part": 2,
+  "pdfPage": 75,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩১২",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ১৫. ক, ১৮. গ, ২১. খ, ২৫. গ, ২৮. খ, ৩২. গ, ৩৫. ক, ৩৬. গ, ৩৮. খ, ৪২. খ, ৪৩. খ, ৪৪. ক, ৪৫. গ, ৪৬. খ",
+  "mcqs": [
+    {
+      "num": "২৩",
+      "questionText": "রচয়িতার মূল গ্রন্থ থেকে যারা প্রাচীন পাণ্ডুলিপি লিপিবন্ধ করতেন তাদের বলা হতো -",
+      "options": [
+        "ক) লিপিঙ্কর",
+        "খ) অনুবাদক",
+        "গ) নকলনবিশ",
+        "ঘ) লেখক"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সহকারী পরিচালক (শ্রম অধিদপ্তর) - '১৩"
+    },
+    {
+      "num": "২৪",
+      "questionText": "'বিচ্ছিন্ন প্রতিলিপি' কাব্যগ্রন্থটির রচয়িতা কে?",
+      "options": [
+        "ক) রফিক আজাদ",
+        "খ) মাযহারুল ইসলাম",
+        "গ) জাহানারা ইমাম",
+        "ঘ) হুমায়ূন কবির"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বিচ্ছিন্ন প্রতিলিপি",
+      "examNameYear": "বিদ্যালয় সহকারী শিক্ষক (পদ্ম) - '১৩"
+    },
+    {
+      "num": "২৫",
+      "questionText": "'জুলেখার মন' কাব্যগ্রন্থটির রচয়িতা কে?",
+      "options": [
+        "ক) সমর সেন",
+        "খ) মোহাম্মদ মাহফুজ উল্লাহ",
+        "গ) জাহানারা আরজু",
+        "ঘ) রজনীকান্ত সেন"
+      ],
+      "correctAnswer": "গ) জাহানারা আরজু",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জাহানারা আরজু",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "জুলেখার মন",
+      "examNameYear": "প্রাথমিক ও গণশিক্ষা (সহকারী শিক্ষক) - '১৩"
+    },
+    {
+      "num": "২৬",
+      "questionText": "'জিবরাইলের ডানা' গল্পের রচয়িতা কে?",
+      "options": [
+        "ক) শাহেদ আলী",
+        "খ) মিন্টু আলী",
+        "গ) বন্দে আলী মিঞা",
+        "ঘ) আবু রুশদ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শাহেদ আলী",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "জিবরাইলের ডানা",
+      "examNameYear": "শ্রম ও কর্মসংস্থান মন্ত্রণালয় - '০৮"
+    },
+    {
+      "num": "২৭",
+      "questionText": "'আয়নাবাজি' চলচ্চিত্রের পরিচালকের নাম কী?",
+      "options": [
+        "ক) গাজী রাফায়াত",
+        "খ) অমিতাভ রেজা",
+        "গ) তৌকির আহমদ",
+        "ঘ) আবু সাইয়ীদ"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "আয়নাবাজি",
+      "examNameYear": "সহকারী প্রকৌশলী (সিভিল) - '১৭"
+    },
+    {
+      "num": "২৮",
+      "questionText": "নিচের কোনটি মুক্তিযুদ্ধভিত্তিক গ্রন্থ নয়?",
+      "options": [
+        "ক) একাত্তরের দিনগুলি",
+        "খ) বিরহ বিলাপ",
+        "গ) আমি বীরাঙ্গনা বলছি",
+        "ঘ) বকুলপুরের স্বাধীনতা"
+      ],
+      "correctAnswer": "খ) বিরহ বিলাপ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "",
+      "examNameYear": "প্রজেক্ট ভিসিটি (মেট্রো-২) - '০৮"
+    },
+    {
+      "num": "২৯",
+      "questionText": "নিচের কোন জন শিশু সাহিত্যিক হিসেবে সমাদৃত?",
+      "options": [
+        "ক) মুনীর চৌধুরী",
+        "খ) জহির রায়হান",
+        "গ) শহীদউল্লাহ কায়সার",
+        "ঘ) হাবিবুর রহমান"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "সমাজসেবা (সমাজসেবা অধিদপ্তর) - '০৪"
+    },
+    {
+      "num": "৩০",
+      "questionText": "'সীমান্তের চিঠি' নামক ভ্রমণকাহিনীর লেখক কে?",
+      "options": [
+        "ক) সানাউল হক",
+        "খ) নুরুল মোমেন",
+        "গ) মোহাম্মদ জাফর ইকবাল",
+        "ঘ) ইব্রাহিম খলিল"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "সীমান্তের চিঠি",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩১",
+      "questionText": "'অযান্ত্রিক' এর রচয়িতা কে?",
+      "options": [
+        "ক) সুবোধ ঘোষ",
+        "খ) মানিক বন্দ্যোপাধ্যায়",
+        "গ) নরেন্দ্র মিত্র",
+        "ঘ) সমরেশ বসু"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মানিক বন্দ্যোপাধ্যায়",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "অযান্ত্রিক",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়ে সুপারিনটেনডেন্ট - '২৪"
+    },
+    {
+      "num": "৩২",
+      "questionText": "'১৯৭১ বক্সের মুখে শত্রুর ছড়া' বইটি কে লিখেছেন?",
+      "options": [
+        "ক) বদরউদ্দীন উমর",
+        "খ) আখতারুজ্জামান মুকুল",
+        "গ) হাসান ফেরদৌস",
+        "ঘ) সেলিনা হোসেন"
+      ],
+      "correctAnswer": "গ) হাসান ফেরদৌস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "হাসান ফেরদৌস",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "মুক্তিযুদ্ধ ও ভাষা আন্দোলন",
+      "literaryWork": "১৯৭১ বক্সের মুখে শত্রুর ছড়া",
+      "examNameYear": "শিল্প ও কারখানা মন্ত্রণালয় (বিদ্যুৎ ও খনিজ সম্পদ মন্ত্রণালয়) - '১১"
+    },
+    {
+      "num": "৩৩",
+      "questionText": "চারণ কবি কে?",
+      "options": [
+        "ক) মুকুন্দ দাস",
+        "খ) জসীম উদ্দীন",
+        "গ) প্রমথ চৌধুরী",
+        "ঘ) মোজাম্মেল হক"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মুকুন্দ দাস",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "বিআরটিএ সহকারী পল্লী উন্নয়ন কর্মকর্তা - '১৩"
+    },
+    {
+      "num": "৩৪",
+      "questionText": "'রিয়াজ আল সালাতিন' এটা কি ধরনের গ্রন্থ?",
+      "options": [
+        "ক) মহাকাব্য",
+        "খ) উপন্যাস",
+        "গ) প্রবন্ধ",
+        "ঘ) ঐতিহাসিক"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "রিয়াজ আল সালাতিন",
+      "examNameYear": "জুনিয়র অডিটর (সিভিল ডিফেন্স ফাইনাল) - '১৪"
+    },
+    {
+      "num": "৩৫",
+      "questionText": "কোন গ্রন্থটি সরকার কর্তৃক বাজেয়াপ্ত ঘোষিত হয়েছিল?",
+      "options": [
+        "ক) পূর্ববাংলার ভাষা আন্দোলন ও তৎকালীন রাজনীতি",
+        "খ) ...",
+        "গ) ...",
+        "ঘ) ..."
+      ],
+      "correctAnswer": "ক) পূর্ববাংলার ভাষা আন্দোলন ও তৎকালীন রাজনীতি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "পূর্ববাংলার ভাষা আন্দোলন ও তৎকালীন রাজনীতি",
+      "examNameYear": "টেলিভিশন প্রকৌশলী (গ্রেড-২) - '০৪"
+    },
+    {
+      "num": "৩৬",
+      "questionText": "'হেমন্তের অরণ্যে আমি পোস্টম্যান' কার লেখা?",
+      "options": [
+        "ক) শামসুর রাহমান",
+        "খ) সুনীল গঙ্গোপাধ্যায়",
+        "গ) জয় গোস্বামী",
+        "ঘ) শক্তি চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "গ) জয় গোস্বামী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জয় গোস্বামী",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "হেমন্তের অরণ্যে আমি পোস্টম্যান",
+      "examNameYear": "ডাক অধিদপ্তর - '২৪"
+    },
+    {
+      "num": "৩৭",
+      "questionText": "১৯ শতকের প্রথম মুসলিম লেখকের নাম -",
+      "options": [
+        "ক) হামিদুল্লাহ খান",
+        "খ) গোলাম হোসেন",
+        "গ) মীর মশাররফ হোসেন",
+        "ঘ) খোন্দকার শামসুদ্দিন সিদ্দিকী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "জনশক্তি কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো - '০১"
+    },
+    {
+      "num": "৩৮",
+      "questionText": "রুলুন চৌধুরী খ্যাত-",
+      "options": [
+        "ক) অভিনয়ের জন্য",
+        "খ) নৃত্যের জন্য",
+        "গ) ছবি আঁকার জন্য",
+        "ঘ) লেখক হিসেবে"
+      ],
+      "correctAnswer": "খ) নৃত্যের জন্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "সহকারী পরিচালক (জনশক্তি কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো) - '১২"
+    },
+    {
+      "num": "৩৯",
+      "questionText": "'ওরে বিহঙ্গ' নাটকটি কার রচনা?",
+      "options": [
+        "ক) মামুনুর রশীদ",
+        "খ) মমতাজ উদ্দিন আহমদ",
+        "গ) ইব্রাহিম খলিল",
+        "ঘ) জোবায়দা খানম"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "মমতাজ উদ্দিন আহমদ",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "ওরে বিহঙ্গ",
+      "examNameYear": "প্রাক-প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (মেঘনা) - '১৩"
+    },
+    {
+      "num": "৪০",
+      "questionText": "জেলে জীবনকেন্দ্রিক উপন্যাস কোনটি?",
+      "options": [
+        "ক) পুতুলনাচের ইতিকথা",
+        "খ) পদ্মা",
+        "গ) গৃহদাহ",
+        "ঘ) হাঁসুলী বাঁকের উপকথা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "",
+      "examNameYear": "প্রতিরাক্ষা মন্ত্রণালয় সহকারী পরিচালক - '২০"
+    },
+    {
+      "num": "৪১",
+      "questionText": "'ইদুর' কার বিখ্যাত ছোটগল্পের নাম?",
+      "options": [
+        "ক) শহীদূল জহির",
+        "খ) পাসপোর্ট অধিদপ্তর - '১১",
+        "গ) হুমায়ূন আহমেদ",
+        "ঘ) হাসান আজিজুল হক"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শহীদূল জহির",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "ইদুর",
+      "examNameYear": "সহকারী পরিচালক (বহিরাগমন ও পাসপোর্ট অধিদপ্তর) - '১১"
+    },
+    {
+      "num": "৪২",
+      "questionText": "মহাকাব্য 'শাহনামা'র রচয়িতা -",
+      "options": [
+        "ক) ফেরদৌসী",
+        "খ) ওমর খৈয়াম",
+        "গ) শেখ সাদী",
+        "ঘ) আবুল ফজল"
+      ],
+      "correctAnswer": "খ) ফেরদৌসী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ফেরদৌসী",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শাহনামা",
+      "examNameYear": "কারা তত্ত্বাবধায়ক (স্বরাষ্ট্র মন্ত্রণালয়) - '১৩; হিসাব সহকারী (মেঘনা) - '১৩"
+    },
+    {
+      "num": "৪৩",
+      "questionText": "'বৈকালিক' উপন্যাসটি কে রচনা করেছেন?",
+      "options": [
+        "ক) নারায়ণ গঙ্গোপাধ্যায়",
+        "খ) প্রেমেন্দ্র মিত্র",
+        "গ) আকবর হোসেন",
+        "ঘ) গোলাম কুদ্দুস"
+      ],
+      "correctAnswer": "খ) প্রেমেন্দ্র মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্রেমেন্দ্র মিত্র",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "বৈকালিক",
+      "examNameYear": "প্রাক-প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (মেঘনা) - '১৩"
+    },
+    {
+      "num": "৪৪",
+      "questionText": "'উত্তর প্রজন্ম' গ্রন্থের লেখক কে?",
+      "options": [
+        "ক) প্রথম নাথ বিশী",
+        "খ) আব্দুল মান্নান সৈয়দ",
+        "গ) আবদুল্লাহ আবু সায়ীদ",
+        "ঘ) বদরুদ্দিন উমর"
+      ],
+      "correctAnswer": "ক) প্রথম নাথ বিশী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "প্রথম নাথ বিশী",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "উত্তর প্রজন্ম",
+      "examNameYear": "বাংলাদেশ শিশু একাডেমি: জেলা শিশু বিষয়ক কর্মকর্তা - '১৫"
+    },
+    {
+      "num": "৪৫",
+      "questionText": "সাহিত্যের রূপ ও রীতির বিচারে কোন গ্রন্থটি ব্যতিক্রম?",
+      "options": [
+        "ক) দিবারাত্রির কাব্য",
+        "খ) বাংলা কাব্য",
+        "গ) নদী ও নারী",
+        "ঘ) শেষের কবিতা"
+      ],
+      "correctAnswer": "গ) নদী ও নারী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "৪৫তম বিসিএস"
+    },
+    {
+      "num": "৪৬",
+      "questionText": "'আত্মঘাতী বাঙালী' কার রচনা?",
+      "options": [
+        "ক) দেবীপ্রসাদ চট্টোপাধ্যায়",
+        "খ) অশোক মিত্র",
+        "গ) অতুল সুর",
+        "ঘ) নীরদচন্দ্র চৌধুরী"
+      ],
+      "correctAnswer": "খ) অশোক মিত্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "নীরদচন্দ্র চৌধুরী",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "আত্মঘাতী বাঙালী",
+      "examNameYear": "সামগ্রিক ভূমি ও ক্যান্টনমেন্ট অধিদপ্তর: জুনিয়র শিক্ষক - '২৪"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

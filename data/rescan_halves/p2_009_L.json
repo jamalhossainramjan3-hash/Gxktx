@@ -1,0 +1,392 @@
+{
+  "part": 2,
+  "pdfPage": 9,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৭২",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ২৪. ক) পথের দাবী ২৫. ক) পথের দাবী ২৬. ক) উপন্যাস ২৭. গ) পথের দাবী, ২৮. গ) শরৎচন্দ্র চট্টোপাধ্যায়, উত্তরপত্র: ২৯. গ) গৃহদাহ ৩০. ক) শরৎচন্দ্র চট্টোপাধ্যায় ৩১. গ) ১৯২০ ৩২. ক) অচলা ৩৩. গ) গৃহদাহ ৩৪. খ) গৃহদাহ ৩৫. খ) সুরেশ ও অচলা, উত্তরপত্র: ৩৬. ক) দেবদাস ৩৭. খ) ২৫ বছর ৩৮. গ) দেবদাস",
+  "mcqs": [
+    {
+      "num": "২৭.",
+      "questionText": "নিচের কোনটি রাজনৈতিক উপন্যাস?",
+      "options": [
+        "ক) পথের দাবী",
+        "খ) কবি",
+        "গ) পল্লীসমাজ",
+        "ঘ) বাধনহারা"
+      ],
+      "correctAnswer": "গ) পথের দাবী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "পথের দাবী",
+      "examNameYear": "গণপূর্ত মন্ত্রণালয় (সহকারী রাজস্ব কর্মকর্তা-’১৪); বিআইডব্লিউটিএ সহকারী এনফোর্সমেন্ট কো-অর্ডিনেটর-’১৪"
+    },
+    {
+      "num": "২৮.",
+      "questionText": "'পথের দাবী' উপন্যাসের রচয়িতা কে?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) কায়কোবাদ",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) শরৎচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "ঘ) শরৎচন্দ্র চট্টোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "পথের দাবী",
+      "examNameYear": "২২তম বিসিএস; কর মন্ত্রণালয়ের সহকারী সরাকার কর্মকর্তা-’২২"
+    },
+    {
+      "num": "২৯.",
+      "questionText": "নিচের কোনটি শরৎচন্দ্র চট্টোপাধ্যায় রচিত উপন্যাস?",
+      "options": [
+        "ক) কপাল কুণ্ডলা",
+        "খ) বিষাদ সিন্ধু",
+        "গ) কৃষ্ণকান্তের উইল",
+        "ঘ) গৃহদাহ"
+      ],
+      "correctAnswer": "ঘ) গৃহদাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গৃহদাহ",
+      "examNameYear": "সিভিল সার্জন সহকারী পরিচালক-’১৬; প্রকৌশল ও জনস্বাস্থ্য অধিদপ্তরের ড্রাফটসম্যান-’১৭"
+    },
+    {
+      "num": "৩০.",
+      "questionText": "'গৃহদাহ' উপন্যাসটির রচয়িতা কে?",
+      "options": [
+        "ক) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "খ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "গ) বুদ্ধদেব বসু",
+        "ঘ) শহীদুল্লাহ কায়সার"
+      ],
+      "correctAnswer": "ক) শরৎচন্দ্র চট্টোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গৃহদাহ",
+      "examNameYear": "প্রাথমিক প্রধান শিক্ষক (ভোলা)-’১২"
+    },
+    {
+      "num": "৩১.",
+      "questionText": "'গৃহদাহ' উপন্যাসের রচনাকাল -",
+      "options": [
+        "ক) ১৯১৭",
+        "খ) ১৯১৯",
+        "গ) ১৯২০",
+        "ঘ) ১৯২৩"
+      ],
+      "correctAnswer": "গ) ১৯২০",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গৃহদাহ",
+      "examNameYear": "সহকারী তথ্য অফিসার (তথ্য মন্ত্রণালয়)-’১০"
+    },
+    {
+      "num": "৩২.",
+      "questionText": "'গৃহদাহ' উপন্যাসের নায়িকার নাম কী?",
+      "options": [
+        "ক) অচলা",
+        "খ) বিমলা",
+        "গ) মৃণাল",
+        "ঘ) ইলিয়া"
+      ],
+      "correctAnswer": "ক) অচলা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গৃহদাহ",
+      "examNameYear": "সহকারী পরিবার পরিকল্পনা অফিসার-’১৮"
+    },
+    {
+      "num": "৩৩.",
+      "questionText": "'অচলা' শরৎচন্দ্রের কোন উপন্যাসের নায়িকা?",
+      "options": [
+        "ক) দত্তা",
+        "খ) দেনা পাওনা",
+        "গ) গৃহদাহ",
+        "ঘ) চরিত্রহীন"
+      ],
+      "correctAnswer": "গ) গৃহদাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গৃহদাহ",
+      "examNameYear": "জনশক্তি, কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো-র অধীন দপ্তসমূহের ইন্সপেক্টর-’২২"
+    },
+    {
+      "num": "৩৪.",
+      "questionText": "শরৎচন্দ্র চট্টোপাধ্যায়-এর কোন উপন্যাসে ত্রিভুজ প্রেমের চিত্র অঙ্কিত হয়েছে?",
+      "options": [
+        "ক) শ্রীকান্ত",
+        "খ) গৃহদাহ",
+        "গ) শেষপ্রশ্ন",
+        "ঘ) পল্লী সমাজ"
+      ],
+      "correctAnswer": "খ) গৃহদাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গৃহদাহ",
+      "examNameYear": "উপজেলা মহিলা ও শিশু বিষয়ক কর্মকর্তা-’১৭"
+    },
+    {
+      "num": "৩৫.",
+      "questionText": "'গৃহদাহ' উপন্যাসের প্রধান দুটি চরিত্রের নাম কী?",
+      "options": [
+        "ক) নগেন্দ্রনাথ ও কুন্দনন্দিনী",
+        "খ) সুরেশ ও অচলা",
+        "গ) মধুসূদন ও কুমুদিনী",
+        "ঘ) গোবিন্দলাল ও রোহিণী"
+      ],
+      "correctAnswer": "খ) সুরেশ ও অচলা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "গৃহদাহ",
+      "examNameYear": "সহকারী অফিসার (জাতীয় সঞ্চয় পরিদপ্তর)-’১০; প্রবোজক বিটিভি (গ্রেড-২)-’০৬"
+    },
+    {
+      "num": "৩৬.",
+      "questionText": "শরৎচন্দ্রের রচনা কোনটি?",
+      "options": [
+        "ক) দেবদাস",
+        "খ) পদ্মরাগ",
+        "গ) পালা মৗ",
+        "ঘ) নবযুগ"
+      ],
+      "correctAnswer": "ক) দেবদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দেবদাস",
+      "examNameYear": "উপসহকারী কৃষি কর্মকর্তা-’১৪"
+    },
+    {
+      "num": "৩৭.",
+      "questionText": "কথাশিল্পী শরৎচন্দ্র চট্টোপাধ্যায় কত বছর বয়সে 'দেবদাস' রচনা করেন?",
+      "options": [
+        "ক) ১৬ বছর",
+        "খ) ২০ বছর",
+        "গ) ২২ বছর",
+        "ঘ) ২৫ বছর"
+      ],
+      "correctAnswer": "ঘ) ২৫ বছর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দেবদাস",
+      "examNameYear": "স্থানীয় সরকার মন্ত্রণালয় সহকারী প্রকৌশলী (সিভিল)-’১৭"
+    },
+    {
+      "num": "৩৮.",
+      "questionText": "'পার্বতী' শরৎচন্দ্রের কোন উপন্যাসের চরিত্র?",
+      "options": [
+        "ক) পল্লীসমাজ",
+        "খ) দেনাপাওনা",
+        "গ) দেবদাস",
+        "ঘ) গৃহদাহ"
+      ],
+      "correctAnswer": "গ) দেবদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দেবদাস",
+      "examNameYear": "Explanation not available"
+    },
+    {
+      "num": "৩৯.",
+      "questionText": "'বিরাজ বৌ' উপন্যাসের রচয়িতা-",
+      "options": [
+        "ক) মানিক বন্দ্যোপাধ্যায়",
+        "খ) সত্যেন সেন",
+        "গ) সুকান্ত ভট্টাচার্য",
+        "ঘ) শরৎচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "বিরাজ বৌ",
+      "examNameYear": "বিজেএস-’১১"
+    },
+    {
+      "num": "৪০.",
+      "questionText": "শরৎচন্দ্র চট্টোপাধ্যায় কোন বইটি লিখেছেন?",
+      "options": [
+        "ক) পদ্মাবতী",
+        "খ) উন্নতজীবন",
+        "গ) ব্যথার দান",
+        "ঘ) চরিত্রহীন"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "চরিত্রহীন",
+      "examNameYear": "মিউচুয়াল লাইফ-’১৭"
+    },
+    {
+      "num": "৪১.",
+      "questionText": "'দত্তা' উপন্যাসটি কার লেখা?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) রবীন্দ্রনাথ দত্ত",
+        "গ) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "ঘ) সুরেন্দ্র পাল"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দত্তা",
+      "examNameYear": "জনশক্তি, কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো ইন্সপেক্টর-’১৮"
+    },
+    {
+      "num": "৪২.",
+      "questionText": "কোন গ্রন্থটি শরৎচন্দ্র রচিত নয়?",
+      "options": [
+        "ক) দেবদাস",
+        "খ) শ্রীকান্ত",
+        "গ) মৃত্যুক্ষুধা",
+        "ঘ) বড়দিদি"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "মৃত্যুক্ষুধা",
+      "examNameYear": "প্রধানমন্ত্রীর কার্যালয়ে প্রশাসনিক কর্মকর্তা-’০৪"
+    },
+    {
+      "num": "৪৩.",
+      "questionText": "'বৈকুণ্ঠের উইল' গ্রন্থটির রচয়িতা কে?",
+      "options": [
+        "ক) বঙ্কিমচন্দ্র",
+        "খ) রবীন্দ্রনাথ",
+        "গ) নজরুল ইসলাম",
+        "ঘ) শরৎচন্দ্র"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "বৈকুণ্ঠের উইল",
+      "examNameYear": "বাংলাদেশ ডাক বিভাগ (মেট্রোপলিটন সার্কেল)-’১৬; জনতা ব্যাংক সহকারী এক্সিকিউটিভ অফিসার-’১৫"
+    },
+    {
+      "num": "৪৪.",
+      "questionText": "নিচের কোনটি শরৎ সাহিত্যের চরিত্র নয়?",
+      "options": [
+        "ক) অভয়া",
+        "খ) সুরবালা",
+        "গ) ষোড়শী",
+        "ঘ) সাবিত্রী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "সাহিত্যকর্ম",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক (২য় ধাপ)-’২৪; উপজেলা মহিলা ও শিশু বিষয়ক কর্মকর্তা-’০৭"
+    },
+    {
+      "num": "৪৫.",
+      "questionText": "'দেনা পাওনা' উপন্যাসটি রচনা করেছেন",
+      "options": [
+        "ক) কাজী এমদাদুল হক",
+        "খ) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "গ) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "ঘ) বেগম রোকেয়া"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "দেনা পাওনা",
+      "examNameYear": "কারা অধিদপ্তর: কারা রক্ষী-’২৪; প্রাথমিক সহকারী শিক্ষক-’১০"
+    },
+    {
+      "num": "৪৬.",
+      "questionText": "'শেষপ্রশ্ন' উপন্যাস কে লিখেছিলেন?",
+      "options": [
+        "ক) বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "খ) হুমায়ূন আজাদ",
+        "গ) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "ঘ) সজীবচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "শেষপ্রশ্ন",
+      "examNameYear": "দিনাজপুর পল্লী বিদ্যুৎ সমিতি মিটার রিডার কাম মেসেঞ্জার-’২৪; প্রাণিসম্পদ অধিদপ্তর: ল্যাবরেটরি টেকনিশিয়ান-’২৩"
+    },
+    {
+      "num": "৪৭.",
+      "questionText": "'পল্লীসমাজ' উপন্যাসের রচয়িতা কে?",
+      "options": [
+        "ক) রবীন্দ্রনাথ ঠাকুর",
+        "খ) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "গ) প্রমথ চৌধুরী",
+        "ঘ) মানিক বন্দ্যোপাধ্যায়"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "chapterName": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "পল্লীসমাজ",
+      "examNameYear": "প্রেসিডেন্ট এর কার্যালয় সহকারী প্রটোকল অফিসার-’২৪; খাদ্য পরিদর্শক-’০৯"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

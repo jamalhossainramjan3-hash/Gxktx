@@ -1,0 +1,235 @@
+{
+  "part": 1,
+  "pdfPage": 16,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৯",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "১. খ ২. ঘ ৩. গ ৪. ক ৫. ক ৬. ঘ ৭. ক ৮. খ ৯. ঘ ১০. খ ১১. ক",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "চণ্ডীদাস কোন কাব্যরচনাকারী কবি?",
+      "options": [
+        "ক) শ্রীকৃষ্ণকীর্তন",
+        "খ) পদাবলি",
+        "গ) মঙ্গলকাব্য",
+        "ঘ) বৈষ্ণব পদাবলি"
+      ],
+      "correctAnswer": "খ) পদাবলি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "৩৩তম বিসিএস"
+    },
+    {
+      "num": "২",
+      "questionText": "চণ্ডীদাসের কাব্য রচনার ক্ষেত্র ছিল কোনটি?",
+      "options": [
+        "ক) রামায়ণ",
+        "খ) মহাভারত",
+        "গ) শ্রীকৃষ্ণকীর্তন",
+        "ঘ) পদাবলি"
+      ],
+      "correctAnswer": "ঘ) পদাবলি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "৪৫তম বিসিএস"
+    },
+    {
+      "num": "৩",
+      "questionText": "চণ্ডীদাসের পদাবলি কি বিষয়ক?",
+      "options": [
+        "ক) ভক্তিমূলক",
+        "খ) আধ্যাত্মিক",
+        "গ) রাধা-কৃষ্ণের প্রেম",
+        "ঘ) সমাজ সচেতনতা"
+      ],
+      "correctAnswer": "গ) রাধা-কৃষ্ণের প্রেম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪",
+      "questionText": "চণ্ডীদাসের পদাবলিতে কোন রসের আধিক্য দেখা যায়?",
+      "options": [
+        "ক) মধুর",
+        "খ) শান্ত",
+        "গ) দাস্ত",
+        "ঘ) বাৎসল্য"
+      ],
+      "correctAnswer": "ক) মধুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫",
+      "questionText": "চণ্ডীদাস পদাবলিতে কোন তথ্যের আধিক্য নেই?",
+      "options": [
+        "ক) ঐতিহাসিক",
+        "খ) ভক্তিমূলক",
+        "গ) দার্শনিক",
+        "ঘ) অলৌকিক"
+      ],
+      "correctAnswer": "ক) ঐতিহাসিক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "৬",
+      "questionText": "চণ্ডীদাস কোন যুগের কবি?",
+      "options": [
+        "ক) প্রাচীন যুগ",
+        "খ) আধুনিক যুগ",
+        "গ) মধ্যযুগ",
+        "ঘ) কোনোটিই সঠিক?"
+      ],
+      "correctAnswer": "ঘ) কোনোটিই সঠিক?",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "তথ্য মুনশীসহ ১ম বিসিএস-৩৮"
+    },
+    {
+      "num": "৭",
+      "questionText": "প্রবাদ আছে চণ্ডীদাস কার ভক্ত ছিলেন?",
+      "options": [
+        "ক) বাসুলী দেবী",
+        "খ) রাধা",
+        "গ) শ্রীকৃষ্ণ",
+        "ঘ) মহুয়া বন"
+      ],
+      "correctAnswer": "ক) বাসুলী দেবী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "৩৫তম বিসিএস"
+    },
+    {
+      "num": "৮",
+      "questionText": "চণ্ডীদাস পদাবলি ছাড়াও আরও কি কি কাব্য রচনার অভিজ্ঞান রাখেন?",
+      "options": [
+        "ক) রামায়ণ-মহাভারত",
+        "খ) রাধা, কৃষ্ণ, দাতা, দামা, রাজরানা ও মথুর",
+        "গ) মঙ্গলকাব্য",
+        "ঘ) কোনোটিই সঠিক"
+      ],
+      "correctAnswer": "খ) রাধা, কৃষ্ণ, দাতা, দামা, রাজরানা ও মথুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "৯",
+      "questionText": "চণ্ডীদাস কাব্যে কোন কোন কবির নাম পাওয়া যায়?",
+      "options": [
+        "ক) বিদ্যাপতি",
+        "খ) চণ্ডীদাস ও জ্ঞানদাস",
+        "গ) কোনোটিই সঠিক",
+        "ঘ) বিদ্যাপতি, চণ্ডীদাস ও জ্ঞানদাস"
+      ],
+      "correctAnswer": "ঘ) বিদ্যাপতি, চণ্ডীদাস ও জ্ঞানদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "১০",
+      "questionText": "শ্রীকৃষ্ণকীর্তন-এর রচয়িতা কে?",
+      "options": [
+        "ক) বিদ্যাপতি",
+        "খ) বড়ু চণ্ডীদাস",
+        "গ) চণ্ডীদাস",
+        "ঘ) দ্বিজচণ্ডীদাস"
+      ],
+      "correctAnswer": "খ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বড়ু চণ্ডীদাস",
+      "chapterName": "বড়ু চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "প্রাথমিক সহ. শিক্ষক (ইত্তেফাক)-২১"
+    },
+    {
+      "num": "১১",
+      "questionText": "যে রচনায় রাধা ও কৃষ্ণকে কখনো শতিকারূপে আবার কখনো বা ভক্তের পদপ্রান্তের দাসী ও ভগবান এবং কখনো কখনো বা যে ভাষান্তর ও কতগুলো রাধা-কৃষ্ণের জীবন ও লীলাতত্ত্বের কথা বর্ণিত হয় তা কি?",
+      "options": [
+        "ক) শ্রীকৃষ্ণকীর্তন",
+        "খ) ছদ্মনাম",
+        "গ) মহাপ্রকাশ",
+        "ঘ) চণ্ডীদাস"
+      ],
+      "correctAnswer": "ক) শ্রীকৃষ্ণকীর্তন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বড়ু চণ্ডীদাস",
+      "chapterName": "বড়ু চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "অধিদপ্ত ১০ ব্যাংকের সিনিয়র অফিসার-২০"
+    }
+  ],
+  "written": [
+    {
+      "num": "১",
+      "questionText": "চণ্ডীদাস কী? একত্রে কোন কাব্যটির রচনা?",
+      "printedAnswer": "চণ্ডীদাস পদাবলি রচনার জনক। মধ্যযুগের বাংলা সাহিত্যের অমর কবি চণ্ডীদাস। শ্রীকৃষ্ণকীর্তন কাব্যের রচয়িতা হিসেবে চণ্ডীদাস এক অনন্য পরিচিতি লাভ করেছেন।",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "২১তম বিসিএস"
+    },
+    {
+      "num": "২",
+      "questionText": "মহাপ্রভু শ্রীচৈতন্য মহাপ্রভুর চণ্ডীদাস কবি কে?",
+      "printedAnswer": "মহাপ্রভু শ্রীচৈতন্য মহাপ্রভুর সাহিত্যকর্মের দ্বারা প্রভাবিত ছিলেন চণ্ডীদাস ও বিদ্যাপতি। পদাবলী সাহিত্যের দ্বারা চণ্ডীদাস বিশেষভাবে পরিচিত।",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "২১তম বিসিএস"
+    }
+  ],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

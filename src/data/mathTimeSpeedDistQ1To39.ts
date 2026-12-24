@@ -1,0 +1,746 @@
+import { RawMathQuestionInput } from '../types/math';
+
+export const MATH_TIME_SPEED_DIST_Q1_TO_39: RawMathQuestionInput[] = [
+  {
+    id: 'tsd-q-1',
+    originalNumber: '1',
+    numericOrder: 1,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Relative Speed: Same Direction (Overtaking)',
+    questionEn:
+      'Pavel was cycling at 30 km/h and was passed by Ratan who was cycling at 40 km/h. If Ratan cycles for c minutes at his speed and then stops, how long in minutes will it take for Pavel to reach him?',
+    questionBn:
+      'পাভেল 30 কি.মি./ঘণ্টা বেগে সাইকেল চালিয়ে যাচ্ছে এবং রতন 40 কি.মি./ঘণ্টা বেগে পাভেলকে অতিক্রম করে গেল। যদি রতন c মিনিটের জন্য সাইকেল চালিয়ে যায় তবে পাভেলকে ঐ দূরত্ব অতিক্রম করতে কত সময় লাগবে?',
+    options: ['2c', 'c', 'c/2', 'c/3', '4c/3'],
+    correctIndex: 4,
+    correctAnswerNote: '(e) 4c/3',
+    explanation:
+      'পাভেলের বেগ = 30/60 = 1/2 কি.মি./মিনিট এবং রতনের বেগ = 40/60 = 2/3 কি.মি./মিনিট। রতন c মিনিটে অতিক্রম করে = (2/3)c কি.মি.। অতিক্রমের স্থান থেকে পাভেলের ঐ দূরত্ব যেতে মোট সময় = (2c/3) ÷ (1/2) = 4c/3 মিনিট।',
+    examReference: 'জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) এর AD ২০২৫',
+    difficulty: 'medium',
+    sourceAuditNote:
+      'Source English prints "Pael" for "Pavel". Measuring total time from when Ratan passed Pavel (matching the Bangla wording and official solution) yields (e) 4c/3; additional time after Ratan stops would be c/3.',
+  },
+  {
+    id: 'tsd-q-2',
+    originalNumber: '2',
+    numericOrder: 2,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Walk & Ride / Ratios of Speed & Time',
+    questionEn:
+      'A man takes 5 hr 15 minutes to walk a distance and return back by riding a bicycle. It takes 8 hours to walk both ways. How long will he take to ride both ways by the bicycle?',
+    questionBn:
+      'একজন ব্যক্তি হেঁটে গিয়ে এবং সাইকেল চালিয়ে ফিরে আসতে মোট সময় নেয় 5 ঘণ্টা 15 মিনিট। হেঁটে যেতে ও ফিরে আসতে 8 ঘণ্টা লাগে। তাহলে সাইকেল চালিয়ে যেতে ও আসতে কত সময় লাগবে?',
+    options: ['1 hr 15 min', '2 hr 20 min', '3 hr', '4 hr', 'None of these'],
+    correctIndex: 4,
+    correctAnswerNote: '(e) None of these',
+    explanation:
+      'একপাশে হেঁটে যেতে লাগে = 8 ÷ 2 = 4 ঘণ্টা। একপাশে সাইকেলে = 5 ঘণ্টা 15 মিনিট − 4 ঘণ্টা = 1 ঘণ্টা 15 মিনিট। ∴ সাইকেলে যেতে ও আসতে = 2 × (1 ঘণ্টা 15 মিনিট) = 2 ঘণ্টা 30 মিনিট।',
+    examReference: 'Dutch Bangla Bank Ltd. Recruitment Test for Sales Manager 2024',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-3',
+    originalNumber: '3',
+    numericOrder: 3,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn: null,
+    questionBn:
+      'কামাল ঢাকা থেকে কুমিল্লার অর্ধেক পথ ঘণ্টা প্রতি 30 মাইল বেগে এবং বাকি অর্ধেক পথ ঘণ্টা প্রতি 50 মাইল বেগে যায়। সব মিলিয়ে তার 4 ঘণ্টা সময় লাগলে ঢাকা থেকে কুমিল্লার দূরত্ব কত মাইল?',
+    options: ['140', '150', '180', '220', '250'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 150',
+    explanation:
+      'গড় বেগ = (2 × 30 × 50)/(30 + 50) = 37.5 মাইল/ঘণ্টা। ∴ মোট দূরত্ব = 37.5 × 4 = 150 মাইল।',
+    examReference: 'সাধারণ বিমা কর্পোরেশনের জুনিয়র অফিসার ২০২৪',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-4',
+    originalNumber: '4',
+    numericOrder: 4,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn:
+      "Arib's Toyota Cross averages 25 km/liter inside city and 40 km/liter on highway. Yesterday, he drove to his Gulshan office from the factory which is 105 km away. If the Google Maps showed that he drove 25 km of this distance inside Dhaka, What was his average mileage?",
+    questionBn:
+      'আবিরের টয়োটা ক্রস শহরের ভিতরে গড়ে 25 কি.মি./লি. এবং হাইওয়েতে 40 কি.মি./লি. যায়। গতকাল সে তার ফ্যাক্টরী থেকে গুলশান অফিস পর্যন্ত 105 কি.মি. পথ গাড়ি চালিয়েছেন। গুগল ম্যাপ দেখায় যে সে যত পথ গাড়ি চালিয়েছেন তার মধ্যে 25 কি.মি. পথ ঢাকার ভিতরে। তাহলে তার গড় লিটারে কত দূরত্ব অতিক্রম করেছিল?',
+    options: ['25', '28', '30', '33', '35'],
+    correctIndex: 4,
+    correctAnswerNote: '(e) 35',
+    explanation:
+      'ঢাকার ভিতরে তেল = 25/25 = 1 লিটার। হাইওয়েতে 80 কি.মি.-এ তেল = 80/40 = 2 লিটার। মোট তেল = 3 লিটার। ∴ গড় মাইলেজ = 105 ÷ 3 = 35 কি.মি./লিটার।',
+    examReference: 'জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) এর AD ২০২৫',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-5',
+    originalNumber: '5',
+    numericOrder: 5,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn: null,
+    questionBn:
+      'জসিম 6 কি.মি./ঘণ্টা গতিতে অফিসে যায় এবং 4 কি.মি./ঘণ্টা বেগে বাড়িতে ফিরে আসে। যদি সব মিলিয়ে 10 ঘণ্টা লাগে, তার অফিস এবং বাড়ির মধ্যকার দূরত্ব কত?',
+    options: ['12 কি.মি.', '16 কি.মি.', '20 কি.মি.', '24 কি.মি.', 'কোনোটিই নয়'],
+    correctIndex: 3,
+    correctAnswerNote: '(d) 24 কি.মি.',
+    explanation:
+      'ধরি, দূরত্ব x কি.মি.। x/6 + x/4 = 10 ⇒ (2x + 3x)/12 = 10 ⇒ 5x = 120 ⇒ x = 24 কি.মি.।',
+    examReference: 'রাজধানী উন্নয়ন কর্তৃপক্ষ (রাজউক)-এর সহকারী পরিচালক ২০২২',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-6',
+    originalNumber: '6',
+    numericOrder: 6,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn:
+      'A man travelled a distance of 61 km in 9 hours. He travelled partly on foot at 4 km/hr and partly on bicycle at 9 km/hr. What is the distance (in km) travelled on foot?',
+    questionBn: null,
+    options: ['10', '12', '14', '16'],
+    correctIndex: 3,
+    correctAnswerNote: '(d) 16',
+    explanation:
+      'ধরি, পায়ে হাঁটে x ঘণ্টা এবং সাইকেলে (9 − x) ঘণ্টা। 4x + 9(9 − x) = 61 ⇒ 81 − 5x = 61 ⇒ x = 4 ঘণ্টা। ∴ পায়ে হেঁটে দূরত্ব = 4 × 4 = 16 কি.মি.।',
+    examReference:
+      'তিতাস গ্যাস ট্রান্সমিশন অ্যান্ড ডিস্ট্রিবিউশন কোম্পানি লিমিটেড-এর সহকারী ব্যবস্থাপক (সাধারণ) ২০২১',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-7',
+    originalNumber: '7',
+    numericOrder: 7,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn:
+      'A boat has a crack in its hull which is leaking water into the boat and could sink the boat in 6 hours. The boat has a pump which can pump the water out in 8 hours. If the boat is 168 km away from the shore and the pump is running what is the minimum speed the boat should run at so that it can reach the shore before sinking?',
+    questionBn:
+      'একটি নৌকার কাঠামোতে ফাটল ধরেছে। ফাটলে পানি ঢুকছে যাতে নৌকা 6 ঘণ্টায় ডুবে যাবে। নৌকার পাম্প সে পানিকে 8 ঘণ্টায় সেঁচতে পারে। যদি নৌকা তীর থেকে 168 কি.মি. দূরে থাকে তবে সর্বনিম্ন কত বেগে নৌকা চালালে নৌকাটি পাম্প চালিয়ে ডুবে যাওয়ার আগে তীরে পৌঁছাতে পারবে?',
+    options: ['5 km/hr', '6 km/hr', '7 km/hr', '8 km/hr', 'None of these'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 7 km/hr',
+    explanation:
+      '1 ঘণ্টায় নিট পানি বাড়ে = 1/6 − 1/8 = 1/24 অংশ ⇒ নৌকা ডুববে 24 ঘণ্টায়। ∴ সর্বনিম্ন বেগ = 168 ÷ 24 = 7 কি.মি./ঘণ্টা।',
+    examReference: 'গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেড-এর সহকারী ব্যবস্থাপক (সাধারণ) ২০২১',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-8',
+    originalNumber: '8',
+    numericOrder: 8,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn: null,
+    questionBn:
+      'জোবায়ের ক মাইল/ঘণ্টা বেগে নোয়াখালী থেকে কুমিল্লা পৌঁছাল। এরপর সে 1.5ক মাইল/ঘণ্টা বেগে কুমিল্লা থেকে ঢাকা গেল। যদি নোয়াখালী থেকে কুমিল্লার দূরত্ব, কুমিল্লা থেকে ঢাকার দূরত্বের দ্বিগুণ হয়, তাহলে সম্পূর্ণ ভ্রমণের জন্য জোবায়েদের গড় গতি কত ছিল?',
+    options: ['9ক/8 মাইল', '6ক/5 মাইল', '5ক/4 মাইল', '9ক/4 মাইল', 'কোনোটিই নয়'],
+    correctIndex: 0,
+    correctAnswerNote: '(a) 9ক/8 মাইল',
+    explanation:
+      'ধরি, কুমিল্লা–ঢাকা = d এবং নোয়াখালী–কুমিল্লা = 2d। মোট দূরত্ব = 3d। মোট সময় = 2d/ক + d/(3ক/2) = 2d/ক + 2d/(3ক) = 8d/(3ক)। ∴ গড় গতি = 3d ÷ (8d/3ক) = 9ক/8 মাইল/ঘণ্টা।',
+    examReference: 'পেট্রোবাংলার সহকারী অফিসার (প্রশাসন) ২০২৪',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-9',
+    originalNumber: '9',
+    numericOrder: 9,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn: null,
+    questionBn:
+      'তামিম তার ভ্রমণের প্রথম অংশে 180 মাইল এবং দ্বিতীয় অংশে 300 মাইল অতিক্রম করে। উভয় অংশে তার গড় গতি একই ছিল। যদি দ্বিতীয় অংশে তামিমের প্রথম অংশের থেকে 2 ঘণ্টা বেশি গাড়ি চালাতে হয়, তবে তার গাড়ির গড় গতি কত ছিল?',
+    options: ['40', '45', '50', '55', '60'],
+    correctIndex: 4,
+    correctAnswerNote: '(e) 60',
+    explanation:
+      'ধরি, গতিবেগ v মাইল/ঘণ্টা। 300/v − 180/v = 2 ⇒ 120/v = 2 ⇒ v = 60 মাইল/ঘণ্টা।',
+    examReference: 'উপানুষ্ঠানিক শিক্ষা ব্যুরোর অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক ২০২৫',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-10',
+    originalNumber: '10',
+    numericOrder: 10,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Walk & Ride / Ratios of Speed & Time',
+    questionEn: null,
+    questionBn:
+      'কামাল গড়ে ঘণ্টা প্রতি 2m মাইল গতিবেগে একটি ট্রিপ শেষ করতে h ঘণ্টা সময় নেয়। যদি রোমেল একই ট্রিপ (2/3)h ঘণ্টায় শেষ করে, তাহলে রোমেলের ঘণ্টা প্রতি গড় গতিবেগ কত মাইল ছিল?',
+    options: ['(1/3)mh', '(2/3)mh', 'm', '2m/h', '3m'],
+    correctIndex: 4,
+    correctAnswerNote: '(e) 3m',
+    explanation:
+      'মোট দূরত্ব = 2mh। রোমেলের গতি = 2mh ÷ ((2/3)h) = 3m মাইল/ঘণ্টা।',
+    examReference: 'সাধারণ বিমা কর্পোরেশনের জুনিয়র অফিসার ২০২৪',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-11',
+    originalNumber: '11',
+    numericOrder: 11,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn: null,
+    questionBn:
+      'বাইকে বসা একজন যাত্রী দেখল যে সে প্রতি 2 মিনিটে 41টি খুঁটি গুনতে পারে। যদি বৈদ্যুতিক খুঁটি একটি থেকে অপরটির দূরত্ব 100 মিটার হয়ে থাকে তাহলে প্রতি ঘণ্টায় গতিবেগ কত?',
+    options: ['60 কি.মি.', '61.5 কি.মি.', '120 কি.মি.', '123 কি.মি.', 'কোনোটিই নয়'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 120 কি.মি.',
+    explanation:
+      '41টি খুঁটির মধ্যে ব্যবধান = 41 − 1 = 40টি। 2 মিনিটে দূরত্ব = 40 × 100 = 4000 মিটার = 4 কি.মি.। ∴ 60 মিনিটে = (4/2) × 60 = 120 কি.মি./ঘণ্টা।',
+    examReference: 'পেট্রোবাংলার সহকারী অফিসার (প্রশাসন) ২০২৪',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-12',
+    originalNumber: '12',
+    numericOrder: 12,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Speed Change & Time Difference',
+    questionEn: null,
+    questionBn:
+      'পারবত নামে একটি ট্রেন কমলাপুর থেকে 50 কিমি/ঘণ্টা বেগে কুমিল্লার দিকে যাত্রা শুরু করে। 40 মিনিট পর মহানগর নামে আরেকটি ট্রেন কমলাপুর থেকে কুমিল্লার দিকে যাত্রা শুরু করে এবং পারবতের চেয়ে 50 মিনিট আগে কুমিল্লায় পৌঁছায়। যদি পারবতের কুমিল্লায় পৌঁছাতে 4 ঘণ্টা সময় লাগে, তাহলে মহানগরের গতি ঘণ্টায় কত কিলোমিটার?',
+    options: ['72', '80', '85', '96', 'কোনটিই নয়'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 80',
+    explanation:
+      'দূরত্ব = 50 × 4 = 200 কি.মি.। মহানগরের সময় কম লাগে = 40 + 50 = 90 মিনিট = 1.5 ঘণ্টা ⇒ সময় = 4 − 1.5 = 2.5 ঘণ্টা। ∴ মহানগরের গতি = 200 ÷ 2.5 = 80 কি.মি./ঘণ্টা।',
+    examReference: 'উপানুষ্ঠানিক শিক্ষা ব্যুরোর অফিস সহায়ক ২০২৫',
+    difficulty: 'medium',
+    sourceAuditNote:
+      'Source answer circle misprints (a), while its own printed solution correctly calculates 80 km/h = (b).',
+  },
+  {
+    id: 'tsd-q-13',
+    originalNumber: '13',
+    numericOrder: 13,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn:
+      'A train traveled p kms in 40 minutes and completed the remaining 200 kms of the trip in q minutes. What was its average speed, in km per hour for the entire trip?',
+    questionBn:
+      'একটি ট্রেন p km যায় 40 মিনিটে এবং বাকী যাত্রার 200 km যায় q মিনিটে। তাহলে, পুরো যাত্রার গড় গতিবেগ কত?',
+    options: ['60(p + 200)/(40 + q)', '240/(p + q)', '4/(p + q)', 'None'],
+    correctIndex: 0,
+    correctAnswerNote: '(a) 60(p + 200)/(40 + q)',
+    explanation:
+      'মোট দূরত্ব = (p + 200) km এবং মোট সময় = (40 + q)/60 ঘণ্টা। ∴ গড় গতিবেগ = 60(p + 200)/(40 + q) কি.মি./ঘণ্টা।',
+    examReference: 'BAPEX এর সহকারী ব্যবস্থাপক ২০২৩',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-14',
+    originalNumber: '14',
+    numericOrder: 14,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn:
+      'Jamal covered a distance of 340 miles between city A and City B taking a total of 5 hours. If part of the distance was covered at 60 miles per hour speed and the balance at 80 miles per hour speed, how many hours did he travel at 60 miles per hour?',
+    questionBn: null,
+    options: ['2', '2.5', '3', 'None'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 3',
+    explanation:
+      'ধরি, 60 মাইল/ঘণ্টা বেগে যায় x ঘণ্টা। 60x + 80(5 − x) = 340 ⇒ 400 − 20x = 340 ⇒ x = 3 ঘণ্টা।',
+    examReference:
+      'তিতাস গ্যাস ট্রান্সমিশন অ্যান্ড ডিস্ট্রিবিউশন কোম্পানি লিমিটেড-এর সহকারী ব্যবস্থাপক (সাধারণ) ২০২১',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-15',
+    originalNumber: '15',
+    numericOrder: 15,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Relative Speed: Opposite Direction & Meeting',
+    questionEn:
+      'Jashim and Imran start walking from A to B at 5 and 3 km per hour respectively. Jashim reaches B and starts back for A. How far from B will he meet Imran if the distance between A and B is 32 km?',
+    questionBn:
+      'জসিম এবং ইমরান A হতে B তে যথাক্রমে 5 ও 3 কি.মি./ঘণ্টা বেগে হাটা শুরু করল। জসিম B তে পৌঁছানোর পর আবার A তে যাচ্ছে। তাহলে B হতে কত দূরত্বে তার ইমরানের সাথে দেখা হবে যদি A হতে B এর দূরত্ব 32 km হয়?',
+    options: ['6', '8', '9', '12'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 8',
+    explanation:
+      'ধরি, B হতে x কি.মি. দূরে দেখা হবে। জসিম যায় (32 + x) এবং ইমরান যায় (32 − x)। (32 + x)/5 = (32 − x)/3 ⇒ 96 + 3x = 160 − 5x ⇒ 8x = 64 ⇒ x = 8 কি.মি.।',
+    examReference: 'BAPEX এর সহকারী ব্যবস্থাপক ২০২৩',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-16',
+    originalNumber: '16',
+    numericOrder: 16,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Relative Speed: Opposite Direction & Meeting',
+    questionEn: null,
+    questionBn:
+      'ঢাকা থেকে টাঙ্গাইলের দূরত্ব 45 মাইল। করিম ঘণ্টায় 3 মাইল বেগে হাঁটে এবং রহিম ঘণ্টায় 4 মাইল বেগে হাঁটে। করিম ঢাকা থেকে রওনা হওয়ার 1 ঘণ্টা পর রহিম টাঙ্গাইল থেকে ঢাকা রওনা হয়েছে। রহিম কত মাইল হাঁটার পর করিমের সাথে দেখা হবে?',
+    options: ['21', '22', '23', '24', 'কোনটিই নয়'],
+    correctIndex: 3,
+    correctAnswerNote: '(d) 24',
+    explanation:
+      '1 ঘণ্টায় করিম যায় 3 মাইল; বাকি দূরত্ব = 42 মাইল। ধরি, রহিম x মাইল হাঁটে। (42 − x)/3 = x/4 ⇒ 168 − 4x = 3x ⇒ 7x = 168 ⇒ x = 24 মাইল।',
+    examReference:
+      'উপানুষ্ঠানিক শিক্ষা ব্যুরোর অফিস সহায়ক ২০২৫; কর্ণফুলী গ্যাস ডিস্ট্রিবিউশন কোম্পানি লিমিটেড এর টেকনিশিয়ান ২০২৪',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-17',
+    originalNumber: '17',
+    numericOrder: 17,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Relative Speed: Opposite Direction & Meeting',
+    questionEn:
+      'Mr. Farhan and Mr. Rafiq start walking in the park along a circular track from opposite directions at 6:30 am. If they walk at speeds of 2 rounds per hour and 3 rounds per hour respectively, how many times will they cross each other by 8:00 am?',
+    questionBn:
+      'মি. ফারহান এবং মি. রফিক 6:30 am হতে পরস্পর বিপরীত দিকে পার্কের মধ্যে বৃত্তাকার পথে হাটা শুরু করেছিল। যদি তারা 2 রাউন্ড পার ঘণ্টা ও 3 রাউন্ড পার ঘণ্টা বেগে হাঁটে, তাহলে 8 am হতে তারা পরস্পর পরস্পরকে কতবার অতিক্রম করবে?',
+    options: ['5', '6', '7', '8', '9'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 7',
+    explanation:
+      'বিপরীত দিকে আপেক্ষিক বেগ = 2 + 3 = 5 রাউন্ড/ঘণ্টা। 6:30 am থেকে 8:00 am = 1.5 ঘণ্টায় অতিক্রম করবে = 5 × 1.5 = 7.5 অর্থাৎ পূর্ণ 7 বার।',
+    examReference: 'জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) এর AD ২০২৫',
+    difficulty: 'medium',
+    sourceAuditNote: 'Source English prints "talk" for "walk" and "8:000 am" for "8:00 am".',
+  },
+  {
+    id: 'tsd-q-18',
+    originalNumber: '18',
+    numericOrder: 18,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn:
+      'A car go 33 miles per gallon using gasoline that cost $2.995 per gallon. Approximately what was the cost, in dollars, of the gasoline used in driving the car 350 miles?',
+    questionBn:
+      'একটি গাড়ি এক গ্যালন গ্যাসোলিন ব্যবহার করে 33 মাইল যায়। প্রতি গ্যালন গ্যাসোলিনের দাম 2.995 ডলার। 350 মাইল গাড়ি চললে ব্যবহৃত গ্যাসোলিনের দাম ডলারে কত?',
+    options: ['$10', '$31', '$40', '$50'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) $31',
+    explanation: 'গ্যাসোলিনের খরচ = (350/33) × 2.995 ≈ $31.76 ≈ $31।',
+    examReference: 'Dhaka Bank Ltd. Recruitment Test for Trainee Officer 2021',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-19',
+    originalNumber: '19',
+    numericOrder: 19,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn:
+      'The perimeter of a rectangular field is 104 meters. If the length of the field is 10 meters more than twice the width, what is the area of that field in square meters?',
+    questionBn:
+      'একটি আয়তাকার ক্ষেত্রের পরিধি 104 মিটার। যদি ক্ষেত্রের দৈর্ঘ্য প্রস্থের দ্বিগুণেরও বেশি 10 মিটার হয়, তাহলে বর্গমিটারে সেই ক্ষেত্রের ক্ষেত্রফল কত?',
+    options: ['530', '532', '580', '588', 'None'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 532',
+    explanation:
+      'ধরি, প্রস্থ x ও দৈর্ঘ্য 2x + 10। 2(x + 2x + 10) = 104 ⇒ 3x = 42 ⇒ x = 14। দৈর্ঘ্য = 38। ∴ ক্ষেত্রফল = 14 × 38 = 532 বর্গমিটার।',
+    examReference: 'সাধারণ বিমা কর্পোরেশনের সহকারী ব্যবস্থাপক ২০২৪',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-20',
+    originalNumber: '20',
+    numericOrder: 20,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn:
+      'A car covered p percentage of distance in 20 kmph and remaining distance in 30 kmph, what is average speed in regards to p?',
+    questionBn:
+      'একটি গাড়ি একটি দূরত্বে p শতাংশ 20 কি.মি./ঘণ্টা বেগে এবং বাকি দূরত্ব 30 কি.মি./ঘণ্টা বেগে অতিক্রম করলো। p এর সাপেক্ষে গড় গতি কত?',
+    options: ['90p', '45p', '30p', '6000/(200 + p)', 'None of these'],
+    correctIndex: 3,
+    correctAnswerNote: '(d) 6000/(200 + p)',
+    explanation:
+      'মোট দূরত্ব 100 ধরলে মোট সময় = p/20 + (100 − p)/30 = (3p + 200 − 2p)/60 = (200 + p)/60। ∴ গড় গতি = 100 ÷ ((200 + p)/60) = 6000/(200 + p)।',
+    examReference: "IBA (MBA)-Dec'19",
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-21',
+    originalNumber: '21',
+    numericOrder: 21,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn: null,
+    questionBn:
+      '10 মিটার/মিনিট বেগে 40 মিটার দীর্ঘ ও 30 মিটার প্রস্থ একটি আয়তাকার বাগানের এককোণ থেকে কর্ণ বরাবর হেঁটে অপর প্রান্তে পৌঁছে বাগানের কিনার দিয়ে হেঁটে আগের জায়গায় ফেরত আসতে কত মিনিট সময় লাগবে?',
+    options: ['10', '12', '13', '14', 'কোনোটিই নয়'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 12',
+    explanation:
+      'কর্ণ = √(40² + 30²) = 50 মিটার। মোট দূরত্ব = 50 + 30 + 40 = 120 মিটার। ∴ সময় = 120 ÷ 10 = 12 মিনিট।',
+    examReference: 'কন্ট্রোলার জেনারেল ডিফেন্স ফাইন্যান্স (CGDF)-এর কার্যালয়ের অধীন অডিটর ২০১৯',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-22',
+    originalNumber: '22',
+    numericOrder: 22,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn:
+      'Arooz walked diagonally to cross a square field. How much less she walked (approximately) by not walking along the boundary?',
+    questionBn:
+      'আরুজ কর্ণ বরাবর একটি বর্গাকার মাঠে হাঁটে। সে বাউন্ডারি বরাবর পথ হাঁটা হতে সে কত পথ কম হাঁটবে?',
+    options: ['35%', '30%', '25%', '20%'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 30%',
+    explanation:
+      'বাউন্ডারি বরাবর = 2a, কর্ণ বরাবর = a√2। শতকরা কম = ((2a − a√2)/(2a)) × 100% = (1 − 1/√2) × 100% ≈ 29.3% ≈ 30%।',
+    examReference: 'বিসিআইসি-এর সহকারী ব্যবস্থাপক (প্রশাসন) ২০২২',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-23',
+    originalNumber: '23',
+    numericOrder: 23,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn:
+      'A barge, when empty, travels twice as fast as when it is full. If it travel 20 miles north with a cargo, spends 30 minutes for unloading and returns to its original port empty to complete the entire trip taking 8 hours, what is the speeds of the barge when it is empty?',
+    questionBn:
+      'একটি মালবাহী জলযান পূর্ণ অবস্থায় যে বেগে চলে, খালি অবস্থায় তার দ্বিগুণ বেগে চলে। যদি এটি পণ্য নিয়ে উত্তর দিকে 20 মাইল চলে, পণ্য নামাতে 30 মিনিট সময় ব্যয় করার পর খালি অবস্থায় পূর্বের অবস্থানে ফিরে আসে এবং পুরো ভ্রমণে 8 ঘণ্টা ব্যয় হয়। তবে খালি অবস্থায় যানটির বেগ কত?',
+    options: ['12 mph', '8 mph', '10 mph', '15 mph'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 8 mph',
+    explanation:
+      'ধরি, পূর্ণ অবস্থায় বেগ x এবং খালি অবস্থায় 2x মাইল/ঘণ্টা। 20/x + 20/(2x) + 0.5 = 8 ⇒ 30/x = 7.5 ⇒ x = 4। ∴ খালি অবস্থায় বেগ = 2 × 4 = 8 mph।',
+    examReference: 'বাংলাদেশ গ্যাস ফিল্ডস কোম্পানি লিমিটেড-এর সহকারী ব্যবস্থাপক ২০১৭',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-24',
+    originalNumber: '24',
+    numericOrder: 24,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Speed Change & Time Difference',
+    questionEn:
+      'Anik travels 35 kilometers (km) partly at 4 km/h and partly at 5 km/h. If he covers the distance at 5 km/h he could cover 2 km more in the same time. The time taken to cover the distance is–',
+    questionBn:
+      'অনিক 35 km রাস্তার কিছুটা 4 kmh⁻¹ এবং কিছুটা 5 kmh⁻¹ বেগে যায়। সে যদি পুরো রাস্তা 5 kmh⁻¹ বেগে যেত তাহলে এই সময়ে সে আরো 2 km বেশী যেতে পারতো। পুরো দূরত্ব অতিক্রম করতে তার কত সময় লাগে?',
+    options: ['4 hr 30 min', '5 hr 24 min', '7 hr 24 min', '9 hr 24 min', 'None'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 7 hr 24 min',
+    explanation:
+      '5 km/h বেগে একই সময়ে যেত = 35 + 2 = 37 কি.মি.। ∴ সময় = 37/5 = 7.4 ঘণ্টা = 7 ঘণ্টা 24 মিনিট।',
+    examReference:
+      'বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB)-এর সহকারী সচিব/সহকারী পরিচালক (প্রশাসন) ২০১৯',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-25',
+    originalNumber: '25',
+    numericOrder: 25,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Relative Speed: Opposite Direction & Meeting',
+    questionEn:
+      'Arif starting from X goes to Y. At the same time Boby starts from Y and goes towards X. Once Arif reaches Y, he changes his direction and returns to X. Once Boby reaches X, he changes his direction and returns to Y. Throughout the journey, Arif travels at 54 kmph and Boby travels at 72 kmph. By the time they meet for the second time, Boby covers 36 km more than Arif. Find the distance (in km) between X and Y.',
+    questionBn:
+      'আরিফ X থেকে শুরু করে Y এ যায়। একই সময়ে ববি Y থেকে শুরু করে X এর দিকে যাওয়া শুরু করে। আরিফ Y এ পৌঁছে আবার X এর দিকে রওনা করে এবং ববি X এ পৌঁছে আবার Y এর দিকে যাত্রা করে। এই ভ্রমণে আরিফ 54 kmph এবং ববি 72 kmph বেগে চলে। তাদের যখন দ্বিতীয়বার দেখা হয় ততক্ষণে ববি আরিফের চেয়ে 36 km বেশি চলে। X এবং Y এর দূরত্ব কত?',
+    options: ['72', '84', '96', 'None'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 84',
+    explanation:
+      'ববি ঘণ্টায় (72 − 54) = 18 কি.মি. বেশি যায় ⇒ 36 কি.মি. বেশি যেতে সময় = 2 ঘণ্টা। দ্বিতীয়বার সাক্ষাতে উভয়ের মোট দূরত্ব = 3x। 3x = 2 × (54 + 72) = 252 ⇒ x = 84 কি.মি.।',
+    examReference: 'শিল্প মন্ত্রণালয়ের অধীন বিসিআইসি-এর সহকারী ব্যবস্থাপক (প্রশাসন) ২০১৮',
+    difficulty: 'hard',
+  },
+  {
+    id: 'tsd-q-26',
+    originalNumber: '26',
+    numericOrder: 26,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn:
+      'Two pipes can fill the cistern in 10 hour and 12 hour respectively, while the third empty it in 20 hour. If all pipes are opened simultaneously, then the cistern will be filled in',
+    questionBn:
+      'দুটি নল দ্বারা চৌবাচ্চাটি যথাক্রমে 10 ও 12 ঘণ্টায় পূর্ণ হয় যেখানে তৃতীয় নল দ্বারা 20 ঘণ্টায় পূর্ণ চৌবাচ্চা খালি হয়। তিনটি নল একত্রে খুলে দিলে কতক্ষণে পূর্ণ হবে?',
+    options: ['7.5 hour', '8 hour', '8.5 hour', '10 hour'],
+    correctIndex: 0,
+    correctAnswerNote: '(a) 7.5 hour',
+    explanation:
+      '1 ঘণ্টায় পূর্ণ হয় = 1/10 + 1/12 − 1/20 = (6 + 5 − 3)/60 = 8/60 = 2/15 অংশ। ∴ সম্পূর্ণ পূর্ণ হবে 15/2 = 7.5 ঘণ্টায়।',
+    examReference: 'Premier Bank Ltd. (TJO)-2020',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-27',
+    originalNumber: '27',
+    numericOrder: 27,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn: null,
+    questionBn:
+      'আসিফ অফিসে যাবার সময় অর্ধেক দূরত্ব ঘণ্টায় 5 কি.মি. বেগে অতিক্রম করলো এবং বাকি অর্ধেক দূরত্ব ঘণ্টায় 3 কি.মি. বেগে অতিক্রম করলো। তার গড় বেগ ঘণ্টায় কত কি.মি.?',
+    options: ['4', '15/8', '15/4', 'কোনোটিই নয়'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 15/4',
+    explanation: 'গড় বেগ = (2 × 5 × 3)/(5 + 3) = 30/8 = 15/4 কি.মি./ঘণ্টা।',
+    examReference:
+      'মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের উচ্চমান সহকারী ২০১৭; কন্ট্রোলার জেনারেল ডিফেন্স ফাইন্যান্স কার্যালয়ের অধীন অডিটর ২০১৭',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-28',
+    originalNumber: '28',
+    numericOrder: 28,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn: null,
+    questionBn:
+      'তুহিন অফিসে যাবার সময় অর্ধেক দূরত্ব ঘণ্টায় 5 কিমি বেগে অতিক্রম করলো এবং বাকি অর্ধেক দূরত্ব ঘণ্টায় 3 কিমি বেগে অতিক্রম করলো। তার গড় বেগ ঘণ্টায় কত কিমি?',
+    options: ['4', '15/8', '15/4', '17/5', 'কোনটিই নয়'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 15/4',
+    explanation: 'গড় বেগ = (2 × 5 × 3)/(5 + 3) = 30/8 = 15/4 কি.মি./ঘণ্টা।',
+    examReference: 'উপানুষ্ঠানিক শিক্ষা ব্যুরোর অফিস সহায়ক ২০২৫',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-29',
+    originalNumber: '29',
+    numericOrder: 29,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn: null,
+    questionBn:
+      'রুবেল ঘণ্টায় 40 মাইল বেগে ঢাকা থেকে কুমিল্লা গিয়ে ঘণ্টায় 60 মাইল বেগে আবার ঢাকা ফিরে আসলে ঘণ্টায় তার গড় গতিবেগ কত মাইল?',
+    options: ['45 মাইল', '48 মাইল', '50 মাইল', '52 মাইল', 'কোনটিই নয়'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 48 মাইল',
+    explanation: 'গড় বেগ = (2 × 40 × 60)/(40 + 60) = 4800/100 = 48 মাইল/ঘণ্টা।',
+    examReference:
+      'বাংলাদেশ সেতু কর্তৃপক্ষের এস্টিমেটর-সাব-অ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার (সিভিল) পরীক্ষা-২০২০',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-30',
+    originalNumber: '30',
+    numericOrder: 30,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Walk & Ride / Ratios of Speed & Time',
+    questionEn:
+      "Jamil can run 1 km in 4 minutes. He has a car that has a top speed of 75 km/hr. Jamil's speed is what percentage of his car's speed?",
+    questionBn:
+      'জামিল 4 মিনিটে 1 কি.মি. দৌড়াতে পারে। তার গাড়ির সর্বোচ্চ বেগ ঘণ্টায় 75 কি.মি.। জামিলের বেগ গাড়ির বেগের কত শতাংশ?',
+    options: ['10%', '20%', '25%', '30%', 'None of these'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 20%',
+    explanation:
+      'জামিলের বেগ = (1/4) × 60 = 15 কি.মি./ঘণ্টা। শতকরা হার = (15/75) × 100% = 20%।',
+    examReference: 'গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেড-এর সহকারী ব্যবস্থাপক (সাধারণ) ২০২১',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-31',
+    originalNumber: '31',
+    numericOrder: 31,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Speed Change & Time Difference',
+    questionEn:
+      'Karim traveled 60 miles from Dhaka to Gazipur at a certain speed. If his speed per hour were 2 miles faster, he would need 1 hour less to reach Gazipur. What was his initial speed?',
+    questionBn:
+      'করিম একটি নির্দিষ্ট সময় ব্যবধানে 60 মাইল পাড়ি দিয়ে ঢাকা থেকে গাজীপুর যায়। তার বেগ 2 মাইল/ঘণ্টা বেশি হলে সময় 1 ঘণ্টা কম লাগত। তার প্রকৃত বেগ কত ছিল?',
+    options: [
+      '8 mile per hour',
+      '10 miles per hour',
+      '12 miles per hour',
+      '15 miles per hour',
+      'None',
+    ],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 10 miles per hour',
+    explanation:
+      'ধরি, প্রকৃত বেগ v। 60/v − 60/(v + 2) = 1 ⇒ v² + 2v − 120 = 0 ⇒ (v + 12)(v − 10) = 0 ⇒ v = 10 মাইল/ঘণ্টা।',
+    examReference: 'বাংলাদেশ সেতু কর্তৃপক্ষের সহকারী পরিচালক ২০২০',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-32',
+    originalNumber: '32',
+    numericOrder: 32,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Speed Change & Time Difference',
+    questionEn:
+      'If a vehicle increases its speed by 25% it reaches its destination 5 minutes earlier. If it travels the same distance (1 km) what was its initial speed in meter per minute?',
+    questionBn:
+      'একটি গাড়ি তার গতি 25% বৃদ্ধি করলে গন্তব্যে 5 মিনিট আগে পৌঁছায়। যদি এটি একই দূরত্ব অতিক্রম করে থাকে, তবে এর প্রাথমিক গতি কত ছিল?',
+    options: ['35', '50', '40', '45', 'None of these'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 40',
+    explanation:
+      'ধরি, প্রাথমিক সময় t মিনিট। vt = 1.25v(t − 5) ⇒ 0.25t = 6.25 ⇒ t = 25 মিনিট। ∴ প্রাথমিক গতি = 1000 ÷ 25 = 40 মিটার/মিনিট।',
+    examReference: 'BSTI এর বিভিন্ন পদ ২০২৫',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-33',
+    originalNumber: '33',
+    numericOrder: 33,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Average Speed & Multi-Part Journeys',
+    questionEn: null,
+    questionBn:
+      'এক ব্যক্তি গাড়িযোগে ঘণ্টায় 60 কিলোমিটার বেগে কিছুদূর অতিক্রম করে ঘণ্টায় 40 কিলোমিটার বেগে অবশিষ্ট পথ অতিক্রম করলো। সে মোট 5 ঘণ্টায় মোট 240 কিলোমিটার অতিক্রম করে। সে 60 কি.মি./ঘণ্টা বেগে কত কিলোমিটার গিয়েছিল?',
+    options: ['100', '120', '150', '180', 'কোনোটিই নয়'],
+    correctIndex: 1,
+    correctAnswerNote: '(b) 120',
+    explanation:
+      'ধরি, 60 কি.মি./ঘণ্টা বেগে যায় t ঘণ্টা। 60t + 40(5 − t) = 240 ⇒ 20t = 40 ⇒ t = 2 ঘণ্টা। ∴ দূরত্ব = 60 × 2 = 120 কি.মি.।',
+    examReference: 'ডাক অধিদপ্তরের উপজেলা পোস্ট মাস্টার ২০১০',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-34',
+    originalNumber: '34',
+    numericOrder: 34,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn: null,
+    questionBn:
+      'মামুন বাড়ি থেকে 10 মাইল পূর্বে গিয়ে ডান দিকে ফিরে সোজা 20 মাইল দক্ষিণ হেঁটে আবার ডান দিকে ফিরে সোজা 25 মাইল পশ্চিম দিকে হেঁটে সবুজের বাড়ি পৌঁছায়। মামুনের বাড়ি থেকে সবুজের বাড়ির সোজাসুজি দূরত্ব কত মাইল?',
+    options: ['15', '18', '20', '25', 'কোনোটিই নয়'],
+    correctIndex: 3,
+    correctAnswerNote: '(d) 25',
+    explanation:
+      'নিট পশ্চিম = 25 − 10 = 15 মাইল এবং দক্ষিণ = 20 মাইল। ∴ সোজাসুজি দূরত্ব = √(15² + 20²) = √625 = 25 মাইল।',
+    examReference: 'কন্ট্রোলার জেনারেল ডিফেন্স ফাইন্যান্স (CGDF) (Junior Auditor-২০১৯)',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-35',
+    originalNumber: '35',
+    numericOrder: 35,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn: null,
+    questionBn:
+      'একটি মোটর সাইকেলের পিছনের চাকা প্রতি মিনিটে 60 বার ঘোরে এবং প্রতিবার ঘুরলে 120 সেন্টিমিটার পথ অতিক্রম করে। এক ঘণ্টায় চাকাটি কত মিটার পথ অতিক্রম করবে?',
+    options: ['432000 মিটার', '43200 মিটার', '4320 মিটার', '832 মিটার', 'কোনোটিই নয়'],
+    correctIndex: 2,
+    correctAnswerNote: '(c) 4320 মিটার',
+    explanation:
+      '1 ঘণ্টায় ঘোরে = 60 × 60 = 3600 বার। মোট দূরত্ব = 3600 × 120 = 432000 সে.মি. = 4320 মিটার।',
+    examReference: 'NSI (Junior Field Officer-2019)',
+    difficulty: 'easy',
+  },
+  {
+    id: 'tsd-q-36',
+    originalNumber: '36',
+    numericOrder: 36,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Basic Speed, Time & Distance',
+    questionEn: null,
+    questionBn:
+      'একটি বন্দুকের গুলি প্রতি সেকেন্ডে 1,540 ফুট গতিবেগে লক্ষ্যভেদ করে। এক ব্যক্তি বন্দুক ছুড়বার 3 সেকেন্ড পরে লক্ষ্যভেদের শব্দ শুনতে পায়। শব্দের গতি প্রতি সেকেন্ডে 1100 ফুট। লক্ষ্যবস্তুর দূরত্ব কত ফুট?',
+    options: ['1925', '1975', '2225', '1850', '2150'],
+    correctIndex: 0,
+    correctAnswerNote: '(a) 1925',
+    explanation:
+      'ধরি, দূরত্ব x ফুট। x/1540 + x/1100 = 3 ⇒ (5x + 7x)/7700 = 3 ⇒ 12x = 23100 ⇒ x = 1925 ফুট।',
+    examReference: 'বাংলাদেশ পরিসংখ্যান ব্যুরোর পরিসংখ্যান অ্যাসিস্টেন্ট অফিসার ২০১৪',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-37',
+    originalNumber: '37',
+    numericOrder: 37,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Speed Change & Time Difference',
+    questionEn: null,
+    questionBn:
+      'একটি বাস প্রতিদিন একটি নির্দিষ্ট গতিতে 60 মাইল পথ অতিক্রম করে। একদিন যান্ত্রিক ত্রুটির কারণে বাসের গতি 10 মাইল/ঘণ্টা কমে যায় এবং ঐ পথ অতিক্রম করতে 3 ঘণ্টা বেশি লাগে। বাসটির স্বাভাবিক গতি কত?',
+    options: [
+      '20 মাইল/ঘণ্টা',
+      '25 মাইল/ঘণ্টা',
+      '32 মাইল/ঘণ্টা',
+      '45 মাইল/ঘণ্টা',
+      'কোনোটিই নয়',
+    ],
+    correctIndex: 0,
+    correctAnswerNote: '(a) 20 মাইল/ঘণ্টা',
+    explanation:
+      'ধরি, স্বাভাবিক গতি x। 60/(x − 10) − 60/x = 3 ⇒ x² − 10x − 200 = 0 ⇒ (x − 20)(x + 10) = 0 ⇒ x = 20 মাইল/ঘণ্টা।',
+    examReference: 'বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশনের স্টোর কিপার ২০১৭',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-38',
+    originalNumber: '38',
+    numericOrder: 38,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Speed Change & Time Difference',
+    questionEn:
+      'A train can travel 50% faster than a car. Both start from point A at the same time and reach point B, 75 km away from A at the same time. On the way however, the train had lost about 12.5 minutes while stopping at the stations. What is the speed of the car?',
+    questionBn:
+      'একটি ট্রেন একটি গাড়ির চেয়ে 50% দ্রুত ভ্রমণ করতে পারে। উভয়ই একই সময়ে A বিন্দু থেকে শুরু করে B বিন্দুতে পৌঁছায়। একই সময়ে A থেকে 75 কি.মি. দূরে। কিন্তু ট্রেনটি স্টেশনে থামার সময় প্রায় 12.5 মিনিট হারিয়েছিল। গাড়ির গতি কত?',
+    options: ['120 km/hour', '110 km/hour', '100 km/hour', '80 km/hour', 'None'],
+    correctIndex: 0,
+    correctAnswerNote: '(a) 120 km/hour',
+    explanation:
+      'ধরি, গাড়ির গতি x এবং ট্রেনের গতি 3x/2 কি.মি./ঘণ্টা। 75/x − 75/(3x/2) = 12.5/60 ⇒ 25/x = 5/24 ⇒ x = 120 কি.মি./ঘণ্টা।',
+    examReference:
+      'বাখরাবাদ গ্যাস ডিস্ট্রিবিউশন কোম্পানি লি. এর সহকারী ব্যবস্থাপক (একাউন্টস/রাজস্ব/অডিট) ২০১৭',
+    difficulty: 'medium',
+  },
+  {
+    id: 'tsd-q-39',
+    originalNumber: '39',
+    numericOrder: 39,
+    collection: 'main',
+    chapter: 'Time, Speed and Distance',
+    questionType: 'Speed Change & Time Difference',
+    questionEn:
+      'If a person walks at 14 km/hr instead of 10 km/hr, he would have walked 20 km more. The actual distance travelled by him is :',
+    questionBn:
+      'একজন ব্যক্তি 10 km/hr বেগে না চলে 14 km/hr বেগে চললে ঐ একই সময়ে 20 km পথ বেশি ভ্রমণ করতে পারত। তার অতিক্রান্ত প্রকৃত দূরত্ব কত?',
+    options: ['50 km', '56 km', '70 km', '80 km', 'None of these'],
+    correctIndex: 0,
+    correctAnswerNote: '(a) 50 km',
+    explanation:
+      'ঘণ্টায় বেশি যায় = 14 − 10 = 4 কি.মি. ⇒ 20 কি.মি. বেশি যেতে সময় = 20 ÷ 4 = 5 ঘণ্টা। ∴ প্রকৃত দূরত্ব = 10 × 5 = 50 কি.মি.।',
+    examReference: 'দুর্নীতি দমন কমিশন (দুদক) সহকারী পরিচালক ২০১৩',
+    difficulty: 'easy',
+  },
+];

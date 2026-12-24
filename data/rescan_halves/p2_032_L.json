@@ -1,0 +1,68 @@
+{
+  "part": 2,
+  "pdfPage": 32,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৯৮",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. (ঘ) আবুল মনসুর আহমদ ২. (গ) ফুড-কনফারেন্স ৩. (গ) আবুল মনসুর আহমদ ৪. (ঙ) আয়না ৫. (গ) রম্যরচনা ৬. (ক) আবুল মনসুর আহমদ ৭. (গ) আবুল মনসুর আহমদ ৮. (গ) আবুল মনসুর আহমদ ৯. (ঙ) আবুল মনসুর আহমদ ১০. (গ) আবুল মনসুর আহমদ।",
+  "mcqs": [
+    {
+      "num": "৮",
+      "questionText": "'সত্য মিথ্যা' ভাবানুবাদ উপন্যাসের লেখক কে?",
+      "options": [
+        "ক) আলাউদ্দীন আল আজাদ",
+        "খ) আবু রুশদ",
+        "গ) আবুল ফজল",
+        "ঘ) আবুল মনসুর আহমদ"
+      ],
+      "correctAnswer": "গ) আবুল মনসুর আহমদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল মনসুর আহমদ",
+      "chapterName": "আবুল মনসুর আহমদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "সত্য মিথ্যা",
+      "examNameYear": "টেলিভিশন প্রকৌশলী '০৪"
+    },
+    {
+      "num": "৯",
+      "questionText": "'গালিভারের সফরনামা' শিশুসাহিত্যের রচয়িতা কে?",
+      "options": [
+        "ক) আবুল মনসুর আহমদ",
+        "খ) সৈয়দ মুজতবা আলী",
+        "গ) প্রমথ চৌধুরী",
+        "ঘ) সৈয়দ ওয়ালীউল্লাহ"
+      ],
+      "correctAnswer": "গ) আবুল মনসুর আহমদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল মনসুর আহমদ",
+      "chapterName": "আবুল মনসুর আহমদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "গালিভারের সফরনামা",
+      "examNameYear": ""
+    },
+    {
+      "num": "১০",
+      "questionText": "'কম-দামে' কেনা বেশী দামে বেচা 'আমাদের স্বাধীনতা' বইটির লেখক কে?",
+      "options": [
+        "ক) আবুল কালাম শামসুদ্দীন",
+        "খ) আবুল মনসুর আহমদ",
+        "গ) শামসুদ্দিন আবুল কালাম",
+        "ঘ) এস ওয়াজেদ আলী"
+      ],
+      "correctAnswer": "গ) আবুল মনসুর আহমদ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল মনসুর আহমদ",
+      "chapterName": "আবুল মনসুর আহমদ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কম-দামে কেনা বেশী দামে বেচা আমাদের স্বাধীনতা",
+      "examNameYear": "৪৪তম বিসিএস"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,122 @@
+{
+  "part": 2,
+  "pdfPage": 45,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৪৫",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. গ) অমিয় চক্রবর্তী ২. খ) অমিয় চক্রবর্তী ৩. ঘ) বাংলাদেশ; উত্তরপত্র: ১. ক) বন্দে আলী মিয়া; উত্তরপত্র: ১. ঘ) সমর সেন ২. ক) কয়েকটি কবিতা",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "রবীন্দ্রোত্তর যুগের অন্যতম প্রধান আধুনিক কবি যিনি রবীন্দ্রনাথের ব্যক্তিগত সচিব ছিলেন, তিনি হলেন-",
+      "options": [
+        "ক) জীবনানন্দ দাশ",
+        "খ) অমিয় চক্রবর্তী",
+        "গ) বিষ্ণু দে",
+        "ঘ) বুদ্ধদেব বসু"
+      ],
+      "correctAnswer": "গ) অমিয় চক্রবর্তী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "অমিয় চক্রবর্তী",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক - ০৮"
+    },
+    {
+      "num": "২",
+      "questionText": "'বাংলাদেশ' কবিতাটির রচয়িতা কে?",
+      "options": [
+        "ক) কায়কোবাদ",
+        "খ) অমিয় চক্রবর্তী",
+        "গ) সুফিয়া কামাল",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "খ) অমিয় চক্রবর্তী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "অমিয় চক্রবর্তী",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "বাংলাদেশ",
+      "examNameYear": "২৬তম বিসিএস এবং উপ-সহকারী প্রকৌশলী (সিভিল) - ১২"
+    },
+    {
+      "num": "৩",
+      "questionText": "'লক্ষ লক্ষ হা-ঘরে দূর্গত ঘৃণ্য যম-দূত সেনা সীমান্ত পারে ছোটে' পঙক্তিটি কোন কবিতার?",
+      "options": [
+        "ক) হিন্দু ও মুসলিম সম্প্রীতি",
+        "খ) জীবন বন্দনা",
+        "গ) বঙ্গভাষা",
+        "ঘ) বাংলাদেশ"
+      ],
+      "correctAnswer": "ঘ) বাংলাদেশ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "অমিয় চক্রবর্তী",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বাংলাদেশ",
+      "examNameYear": "অভিসার ও কারখানা তত্ত্বাবধায়ক; বিসিএস"
+    },
+    {
+      "num": "১",
+      "questionText": "'ময়মনসিংহের চর' কাব্যগ্রন্থটি কে রচনা করেছেন?",
+      "options": [
+        "ক) বন্দে আলী মিয়া",
+        "খ) সিকান্দার আবু জাফর",
+        "গ) আব্দুল কাদির",
+        "ঘ) গোলাম মোস্তফা"
+      ],
+      "correctAnswer": "ক) বন্দে আলী মিয়া",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বন্দে আলী মিয়া",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ময়মনসিংহের চর",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক / ইউনিসিল - ১২; সোনালী ব্যাংক - ১০"
+    },
+    {
+      "num": "১",
+      "questionText": "'নাগরিক কবি' কার উপাধি?",
+      "options": [
+        "ক) বিষ্ণু দে",
+        "খ) সুবাস দত্ত",
+        "গ) অমিয় চক্রবর্তী",
+        "ঘ) সমর সেন"
+      ],
+      "correctAnswer": "ঘ) সমর সেন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সমর সেন",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছদ্মনাম ও উপাধি",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "কোনটি কাব্যগ্রন্থ?",
+      "options": [
+        "ক) কবিতা",
+        "খ) কাব্য পরিণাম",
+        "গ) কয়েকটি কবিতা",
+        "ঘ) বাংলার কাব্য"
+      ],
+      "correctAnswer": "ক) কয়েকটি কবিতা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সমর সেন",
+      "chapterName": "আধুনিক যুগ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "কয়েকটি কবিতা",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

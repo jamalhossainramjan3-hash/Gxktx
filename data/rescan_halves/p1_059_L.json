@@ -1,0 +1,50 @@
+{
+  "part": 1,
+  "pdfPage": 59,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১১২",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. ক) কালীপ্রসন্ন ঘোষ। উত্তরপত্র: ১. খ) রজনীকান্ত সেন",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "\"পারিব না এ কথাটি বলিও না আর, কেন পারিব না তাহা ভাব একবার\" উক্তিটি কার?",
+      "options": [
+        "ক) কালীপ্রসন্ন ঘোষ",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) সত্যেন্দ্রনাথ দত্ত",
+        "ঘ) কামিনী রায়"
+      ],
+      "correctAnswer": "ক) কালীপ্রসন্ন ঘোষ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কালীপ্রসন্ন ঘোষ",
+      "chapterName": "কালীপ্রসন্ন ঘোষ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": "ফায়ার সার্ভিস ও সিভিল ডিফেন্স; ফায়ার ফাইটার-২০"
+    },
+    {
+      "num": "১",
+      "questionText": "\"বাবুই পাখিরে ডাকি, বলিছে চড়াই, কুঁড়ে ঘরে থেকে কর শিল্পের বড়াই, আমি থাকি মহাসুখে অট্টালিকা পরে তুমি কত কষ্ট পাও রোদ বৃষ্টি ঝড়ে।\" - কবিতাংশটুকুর রচয়িতা কে?",
+      "options": [
+        "ক) কৃষ্ণচন্দ্র মজুমদার",
+        "খ) রজনীকান্ত সেন",
+        "গ) শেখ ফজলল করিম",
+        "ঘ) কামিনী রায়"
+      ],
+      "correctAnswer": "খ) রজনীকান্ত সেন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রজনীকান্ত সেন",
+      "chapterName": "রজনীকান্ত সেন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "স্বাধীনতার সুখ",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

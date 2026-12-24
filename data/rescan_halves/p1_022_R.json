@@ -1,0 +1,302 @@
+{
+  "part": 1,
+  "pdfPage": 22,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩৮",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. ক ভারতচন্দ্র রায়, ২. ক ভারতচন্দ্র রায় গুণাকর, ৩. গ অন্নদামঙ্গল, ৪. খ ভারতচন্দ্র রায় গুণাকর, ৫. খ মধ্যযুগ, ৬. খ রায়গুণাকর, ৭. খ রাজা কৃষ্ণচন্দ্র, ৮. খ কৃষ্ণনগর রাজসভা, ৯. ক ভারতচন্দ্র রায়গুণাকর, ১০. গ ঈশ্বরী পাটনী, ১১. ঘ ভারতচন্দ্র রায়গুণাকর, ১২. ঘ অন্নদামঙ্গল, ১৩. খ ভারতচন্দ্র রায়, ১৪. ঘ ধর্মমঙ্গল, ১৫. ঘ ভারতচন্দ্র রায় গুণাকর, ১৬. গ ভারতচন্দ্র, ১৭. গ ভারতচন্দ্র, ১৮. ক ভারতচন্দ্র রায়, ১৯. খ মঙ্গল কাব্য, ২০. খ ১৭৬০, ২১. ক ভারতচন্দ্র রায়গুণাকর ।",
+  "mcqs": [
+    {
+      "num": "৬.",
+      "questionText": "কোনটি কবি ভারতচন্দ্রের উপাধি?",
+      "options": [
+        "ক) রায়গুণাকর",
+        "খ) কবিকঙ্কণ",
+        "গ) কবিকঙ্কণ",
+        "ঘ) কবিরঞ্জন"
+      ],
+      "correctAnswer": "ক) রায়গুণাকর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "ছদ্মনাম ও উপাধি",
+      "literaryWork": "",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক (জেলে), '১৮"
+    },
+    {
+      "num": "৭.",
+      "questionText": "কবি ভারতচন্দ্রকে 'রায় গুণাকর' উপাধি দিয়েছিলেন কে?",
+      "options": [
+        "ক) রঘুনাথ জমিদার",
+        "খ) রাজা কৃষ্ণচন্দ্র",
+        "গ) দ্বিজচণ্ডীদাস",
+        "ঘ) ময়ূর ভট্ট"
+      ],
+      "correctAnswer": "খ) রাজা কৃষ্ণচন্দ্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "বাংলাদেশ রেলওয়ে সার এসিট্যান্ট ইঞ্জিনিয়ার (নন ক্যাডার)-'২৪; বিভিন্ন মন্ত্রণালয় উপসহকারী প্রকৌশলী (সিভিল)-'১৭"
+    },
+    {
+      "num": "৮.",
+      "questionText": "ভারতচন্দ্র রায় গুণাকর কোন রাজসভার কবি?",
+      "options": [
+        "ক) আরাকান রাজসভা",
+        "খ) কৃষ্ণনগর রাজসভা",
+        "গ) রাজা গণেশের রাজসভা",
+        "ঘ) লক্ষণসেনের রাজসভা"
+      ],
+      "correctAnswer": "খ) কৃষ্ণনগর রাজসভা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "২৮তম বিসিএস"
+    },
+    {
+      "num": "৯.",
+      "questionText": "ভুরসুট পরগণার পাণ্ডুয়া গ্রামের জন্মগ্রহণ করেন-",
+      "options": [
+        "ক) মুকুন্দম চক্রবর্তী",
+        "খ) ভারতচন্দ্র রায় গুণাকর",
+        "গ) ময়ূর ভট্ট",
+        "ঘ) কানা হরিদত্ত"
+      ],
+      "correctAnswer": "ক) ভারতচন্দ্র রায়গুণাকর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক-'১৪"
+    },
+    {
+      "num": "১০.",
+      "questionText": "'আমার সন্তান যেন থাকে দুধে ভাতে'- এই মনোবাঞ্ছাটি কার?",
+      "options": [
+        "ক) ভাদু দত্ত",
+        "খ) চাঁদ সওদাগর",
+        "গ) ঈশ্বরী পাটনী",
+        "ঘ) কুবের"
+      ],
+      "correctAnswer": "গ) ঈশ্বরী পাটনী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "অন্নদামঙ্গল",
+      "examNameYear": "৪৪তম ও ২৩তম বিসিএস, বাংলাদেশ পল্লী বিদ্যুৎতায়ন বোর্ড সহকারী পরিচালক-'২৪"
+    },
+    {
+      "num": "১১.",
+      "questionText": "'আমার সন্তান যেন থাকে দুধে ভাতে'- এ কবিতাংশটি কোন কবির?",
+      "options": [
+        "ক) ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "খ) মুকুন্দরাম দত্ত",
+        "গ) ভারতচন্দ্র রায়গুণাকর",
+        "ঘ) কাজী নজরুল ইসলাম"
+      ],
+      "correctAnswer": "ঘ) ভারতচন্দ্র রায়গুণাকর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "অন্নদামঙ্গল",
+      "examNameYear": "১৭তম বিসিএস, বিপিএসসি (পুলিশ হাসপাতাল) সিনিয়র স্টাফ নার্স-'২৪"
+    },
+    {
+      "num": "১২.",
+      "questionText": "'আমার সন্তান যেন থাকে দুধে ভাতে'- বাংলা সাহিত্যের কোন কাব্যে বাঙালির এ প্রার্থনা ধ্বনিত হয়েছে?",
+      "options": [
+        "ক) অশ্বমালা",
+        "খ) পদ্মাবতী",
+        "গ) লাইলী মজনু",
+        "ঘ) অন্নদামঙ্গল"
+      ],
+      "correctAnswer": "ঘ) অন্নদামঙ্গল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "অন্নদামঙ্গল",
+      "examNameYear": "বিজিবি: স্টেশন অ্যাটেনডেন্ট-'২৪; তথ্য ও সম্প্রচার মন্ত্রণালয়ের সহকারী তথ্য অফিসার-'২১"
+    },
+    {
+      "num": "১৩.",
+      "questionText": "'বড়ুর পীরিতি বালির বাঁধ! ক্ষণেক হাতে দড়ি, ক্ষণেক চাঁদ'- চরণ দুটি কার রচনা?",
+      "options": [
+        "ক) আলাওল",
+        "খ) ভারতচন্দ্র রায়",
+        "গ) রবীন্দ্রনাথ ঠাকুর",
+        "ঘ) শেখ ফজলল করিম"
+      ],
+      "correctAnswer": "খ) ভারতচন্দ্র রায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": "সহকারী আবহাওয়াবিদ-'০৪"
+    },
+    {
+      "num": "১৪.",
+      "questionText": "কোন মঙ্গলকাব্যে ঐতিহাসিক চরিত্র আছে?",
+      "options": [
+        "ক) মনসামঙ্গল",
+        "খ) চণ্ডীমঙ্গল",
+        "গ) অন্নদামঙ্গল",
+        "ঘ) ধর্মমঙ্গল"
+      ],
+      "correctAnswer": "ঘ) ধর্মমঙ্গল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "ধর্মমঙ্গল",
+      "examNameYear": "৪৭তম বিসিএস"
+    },
+    {
+      "num": "১৫.",
+      "questionText": "'মানসিংহ ভবানন্দ উপাখ্যান' কার রচনা?",
+      "options": [
+        "ক) কানাহরি দত্ত",
+        "খ) বিজয় গুপ্ত",
+        "গ) মুকুন্দ রাম",
+        "ঘ) ভারতচন্দ্র রায় গুণাকর"
+      ],
+      "correctAnswer": "ঘ) ভারতচন্দ্র রায় গুণাকর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "অন্নদামঙ্গল",
+      "examNameYear": "কারা তত্ত্বাবধায়ক (স্বরাষ্ট্র মন্ত্রণালয়)-'১০"
+    },
+    {
+      "num": "১৬.",
+      "questionText": "'নগর পুড়িলে দেবালয় কি এড়ায়' বিখ্যাত এই ভাবদ্যোতক প্রবচন এর কবি কে?",
+      "options": [
+        "ক) বিজয় গুপ্ত",
+        "খ) ভারত চন্দ্র",
+        "গ) বিপ্রদাস পিপলাই",
+        "ঘ) দ্বিজ বংশীদাস"
+      ],
+      "correctAnswer": "গ) ভারতচন্দ্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": "১৫তম বিসিএস সহকারী জজ-'২২"
+    },
+    {
+      "num": "১৭.",
+      "questionText": "মধ্যযুগের শেষ কবি কে?",
+      "options": [
+        "ক) আলাওল",
+        "খ) চণ্ডীদাস",
+        "গ) ভারতচন্দ্র",
+        "ঘ) মুকুন্দ রাম"
+      ],
+      "correctAnswer": "গ) ভারতচন্দ্র",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "খাদ্য অধিদপ্তরের রিজিওনাল মেইনটেনডেন্স ইঞ্জিনিয়ার-'২৪"
+    },
+    {
+      "num": "১৮.",
+      "questionText": "বাংলা সাহিত্যের প্রথম নাগরিক কবি কে?",
+      "options": [
+        "ক) ভারতচন্দ্র রায়",
+        "খ) নরহরি চক্রবর্তী",
+        "গ) বিজয় গুপ্ত",
+        "ঘ) মুকুন্দরাম"
+      ],
+      "correctAnswer": "ক) ভারতচন্দ্র রায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "NSI ফিল্ড অফিসার-'২৪; এডিসিটির লিপিয়ার কাম কম্পিউটার অপারেটর/ড্রাফটসম্যান-'২৩"
+    },
+    {
+      "num": "১৯.",
+      "questionText": "'নগর পুড়িলে দেবালয় কি এড়ায়'? কোন কাব্যের পঙ্‌ক্তি?",
+      "options": [
+        "ক) পদ্মাবতী কাব্যের",
+        "খ) শ্রীকৃষ্ণকীর্তন কাব্যের",
+        "গ) চর্যপদের",
+        "ঘ) মঙ্গল কাব্যের"
+      ],
+      "correctAnswer": "খ) মঙ্গল কাব্য",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "মঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "অন্নদামঙ্গল",
+      "examNameYear": "বিপিএসসি: ড্রাফটসম্যান-'২৪"
+    },
+    {
+      "num": "২০.",
+      "questionText": "মধ্যযুগের শেষ কবি ভারতচন্দ্র রায় গুণাকর কত সালে মৃত্যুবরণ করেন?",
+      "options": [
+        "ক) ১৭৫২",
+        "খ) ১৭৬০",
+        "গ) ১৭৩০",
+        "ঘ) ১৭৬২"
+      ],
+      "correctAnswer": "খ) ১৭৬০",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "৩৮তম বিসিএস"
+    },
+    {
+      "num": "২১.",
+      "questionText": "কোন কবির মৃত্যুর মাধ্যমে বাংলা সাহিত্যের মধ্যযুগের সমাপ্তি ঘটে?",
+      "options": [
+        "ক) ভারতচন্দ্র চক্রবর্তী",
+        "খ) ভারতচন্দ্র রায়গুণাকর",
+        "গ) নারায়ণ দেব",
+        "ঘ) মানিক দত্ত"
+      ],
+      "correctAnswer": "ক) ভারতচন্দ্র রায়গুণাকর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ভারতচন্দ্র",
+      "chapterName": "ভারতচন্দ্র",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": "বাংলাদেশ ব্যাংক অফিসার-'২২"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

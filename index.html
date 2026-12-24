@@ -1,26 +1,44 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>বর্ণসাথী — বাংলা সাহিত্য প্রশ্নব্যাংক</title>
-    <meta name="description" content="Bengali Literature Question Bank & Study App — extracted exam questions, writer chapters, practice, mock exams, weak questions revision, progress tracking, and offline PWA." />
-    <meta property="og:title" content="বর্ণসাথী — বাংলা সাহিত্য প্রশ্নব্যাংক" />
-    <meta property="og:description" content="Bengali Literature Question Bank & Study App with writer chapters, practice, mock exams, and offline PWA." />
+    <title>IBA</title>
+    <meta name="description" content="IBA — Unified offline-first learning app for Vocabulary, Mathematics, TOEFL Grammar, and Bangla Literature (বর্ণসাথী) with spaced repetition, adaptive practice, and timed mock exams." />
+    <meta property="og:title" content="IBA" />
+    <meta property="og:description" content="IBA — Unified offline-first learning app for Vocabulary, Mathematics, TOEFL Grammar, and Bangla Literature (বর্ণসাথী)." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0F5C6E" />
+    <meta name="theme-color" content="#0f172a" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="বর্ণসাথী" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="IBA" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('iba_app_prefs_v1');
+          var prefs = raw ? JSON.parse(raw) : null;
+          var theme = prefs && prefs.theme ? prefs.theme : 'system';
+          var scale = prefs && prefs.textSize ? prefs.textSize : 'standard';
+          var dark =
+            theme === 'dark' ||
+            (theme === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+          document.documentElement.setAttribute('data-font-scale', scale);
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="bg-[#F7F8FA] text-[#0F172A] dark:bg-[#0B1117] dark:text-[#E6EDF3] antialiased">
+  <body class="min-h-screen antialiased bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 selection:bg-indigo-600 selection:text-white transition-colors duration-150">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

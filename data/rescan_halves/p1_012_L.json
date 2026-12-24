@@ -1,0 +1,51 @@
+{
+  "part": 1,
+  "pdfPage": 12,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১২",
+  "heading": "মধ্যযুগের বাংলা সাহিত্য",
+  "answerKeyRaw": "১. গ) ৪টি, ২. ঘ) ধর্ম নির্ভর",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "মধ্যযুগের কাব্যধারার প্রধান ধারা কয়টি?",
+      "options": [
+        "ক) ৪টি",
+        "খ) ৫টি",
+        "গ) ৪টি",
+        "ঘ) ৭টি"
+      ],
+      "correctAnswer": "গ) ৪টি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "মধ্যযুগের বাংলা সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "মধ্যযুগের সাহিত্যধারা কেমন ছিল?",
+      "options": [
+        "ক) গদ্য নির্ভর",
+        "খ) রূপকথা নির্ভর",
+        "গ) ধর্ম নির্ভর",
+        "ঘ) কল্পনা নির্ভর"
+      ],
+      "correctAnswer": "ঘ) ধর্ম নির্ভর",
+      "originalExplanation": "পররাষ্ট্র মন্ত্রণালয়ে ব্যক্তিগত কর্মকর্তা- '২৪",
+      "writerName": "",
+      "chapterName": "মধ্যযুগের বাংলা সাহিত্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়ে ব্যক্তিগত কর্মকর্তা- '২৪"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview",
+  "_rotatedFix": true
+}

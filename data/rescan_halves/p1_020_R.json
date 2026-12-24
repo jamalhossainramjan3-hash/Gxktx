@@ -1,0 +1,194 @@
+{
+  "part": 1,
+  "pdfPage": 20,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৫৬",
+  "heading": "চণ্ডীমঙ্গল কাব্য",
+  "answerKeyRaw": "১. ক) মনসা মঙ্গল, ২. খ) মনসা দেবী, ৩. ক) কানা হরিদত্ত, ৪. ক) বিজয়গুপ্ত, ৫. খ) বিজয়গুপ্ত, ৬. ক) বিজয়গুপ্ত, ৭. ঘ) মনসা বিজয়, ৮. ক) 'মনসামঙ্গল', ৯. গ) চাঁদ সদাগর, ১০. ক) চণ্ডীমঙ্গল, ১১. ক) মনসামঙ্গল, ১২. গ) চণ্ডীমঙ্গল, ১৩. ঘ) বেহুলা লখিন্দর।",
+  "mcqs": [
+    {
+      "num": "৪.",
+      "questionText": "\"মূর্খ রচিত গীত না জানে বৃত্তান্ত। প্রথমে রচিত গীত কানাহরি দত্ত\"। কে বলেছেন?",
+      "options": [
+        "ক) বিজয় গুপ্ত",
+        "খ) ভারতচন্দ্র রায়গুণাকর",
+        "গ) চণ্ডীদাস",
+        "ঘ) রামাই পণ্ডিত"
+      ],
+      "correctAnswer": "ক) বিজয়গুপ্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চণ্ডীমঙ্গল কাব্য",
+      "examNameYear": "জাহাঙ্গীর বিশ্ববিদ্যালয় ভর্তি (ই ইউনিট)-'১৯-২০"
+    },
+    {
+      "num": "৫.",
+      "questionText": "মনসামঙ্গল কাব্যের সবচেয়ে জনপ্রিয় কবি কে?",
+      "options": [
+        "ক) দ্বিজ বংশীদাস",
+        "খ) বিজয়গুপ্ত",
+        "গ) নারায়ণদেব",
+        "ঘ) বিপ্রদাস পিপিলআই"
+      ],
+      "correctAnswer": "খ) বিজয়গুপ্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বিজয়গুপ্ত",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মনসামঙ্গল",
+      "examNameYear": "শিক্ষা মন্ত্রণালয়ের জুনিয়র ইন্সট্রাক্টর (সিভিল)-'১৬"
+    },
+    {
+      "num": "৬.",
+      "questionText": "'মনসামঙ্গল' কাব্যের রচয়িতা কোন কবি?",
+      "options": [
+        "ক) বিজয় গুপ্ত",
+        "খ) লোচন দাস",
+        "গ) রায় বিনোদ",
+        "ঘ) রামাই পণ্ডিত"
+      ],
+      "correctAnswer": "ক) বিজয়গুপ্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বিজয়গুপ্ত",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মনসামঙ্গল",
+      "examNameYear": "বিভিন্ন মন্ত্রণালয় ও অধিদপ্তরের প্রশাসনিক কর্মকর্তা (মুক্তিযোদ্ধা)-'১৮"
+    },
+    {
+      "num": "৭.",
+      "questionText": "বিপ্রদাস পিপিলআই রচিত কাব্যের নাম কী?",
+      "options": [
+        "ক) মনসা বিজয়",
+        "খ) মনসা বিজয়",
+        "গ) চাঁদ সদাগর কাহিনী",
+        "ঘ) মনসা প্রশস্তি"
+      ],
+      "correctAnswer": "ঘ) মনসা বিজয়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বিপ্রদাস পিপিলআই",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মনসা বিজয়",
+      "examNameYear": "সার্ভে এন্ডেক্টেক্ট (বন মন্ত্রণালয়)-'১০"
+    },
+    {
+      "num": "৮.",
+      "questionText": "মনসা দেবীকে নিয়ে লেখা বিজয়গুপ্তের মঙ্গলকাব্যের নাম কী?",
+      "options": [
+        "ক) 'মনসামঙ্গল'",
+        "খ) 'মনসাবিজয়'",
+        "গ) 'পদ্মাপুরাণ'",
+        "ঘ) 'পদ্মাবর্তী'"
+      ],
+      "correctAnswer": "ক) 'মনসামঙ্গল'",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বিজয়গুপ্ত",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মনসামঙ্গল",
+      "examNameYear": "৪৩তম বিসিএস"
+    },
+    {
+      "num": "৯.",
+      "questionText": "মঙ্গলকাব্যের কোন চরিত্রটি 'দেবতা-বিরোধী' বলে পরিচিত?",
+      "options": [
+        "ক) ধনপতি সদাগর",
+        "খ) লাউ সেন",
+        "গ) চাঁদ সদাগর",
+        "ঘ) চাঁদ সদাগর"
+      ],
+      "correctAnswer": "গ) চাঁদ সদাগর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চণ্ডীমঙ্গল কাব্য",
+      "examNameYear": "স্থানীয় সরকার মন্ত্রণালয় সহকারী প্রকৌশলী (সিভিল)-'১৭"
+    },
+    {
+      "num": "১০.",
+      "questionText": "চাঁদ সদাগর বাংলা কোন কাব্যধারার চরিত্র?",
+      "options": [
+        "ক) চণ্ডীমঙ্গল",
+        "খ) মনসামঙ্গল",
+        "গ) ধর্মমঙ্গল",
+        "ঘ) অন্নদামঙ্গল"
+      ],
+      "correctAnswer": "ক) চণ্ডীমঙ্গল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চণ্ডীমঙ্গল",
+      "examNameYear": "৪৩তম বিসিএস; সমাজসেবা অধিদপ্তরের প্রবেশন অফিসার-'১০"
+    },
+    {
+      "num": "১১.",
+      "questionText": "'বেহুলা-লখিন্দরের' কাহিনী পাওয়া যায় কোন মঙ্গলকাব্যে?",
+      "options": [
+        "ক) মনসামঙ্গল",
+        "খ) অন্নদামঙ্গল",
+        "গ) শীতলামঙ্গল",
+        "ঘ) সারদামঙ্গল"
+      ],
+      "correctAnswer": "ক) মনসামঙ্গল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মনসামঙ্গল",
+      "examNameYear": "ডাক অধিদপ্তরের এস্টিমেটার-'১৮"
+    },
+    {
+      "num": "১২.",
+      "questionText": "'বেহুলা' চরিত্রটি কোন মঙ্গলকাব্যের সম্পদ?",
+      "options": [
+        "ক) অন্নদামঙ্গল",
+        "খ) ধর্মমঙ্গল",
+        "গ) চণ্ডীমঙ্গল",
+        "ঘ) মনসামঙ্গল"
+      ],
+      "correctAnswer": "গ) চণ্ডীমঙ্গল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চণ্ডীমঙ্গল",
+      "examNameYear": "উপজেলা/থানা সহকারী শিক্ষা অফিসার-'১২"
+    },
+    {
+      "num": "১৩.",
+      "questionText": "'মনসামঙ্গল' কাব্যের চরিত্র-",
+      "options": [
+        "ক) ফুল্লরা",
+        "খ) কালকেতু",
+        "গ) বেহুলা লখিন্দর",
+        "ঘ) রাজা হরিশচন্দ্র"
+      ],
+      "correctAnswer": "ঘ) বেহুলা লখিন্দর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "চণ্ডীমঙ্গল কাব্য",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "মনসামঙ্গল",
+      "examNameYear": "বিসিএসআইআর এর অফিস সহকারী-'২০"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

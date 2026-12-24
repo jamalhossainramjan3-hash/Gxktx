@@ -1,0 +1,140 @@
+{
+  "part": 2,
+  "pdfPage": 29,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২১৩",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১৬. (ঘ) উপন্যাস ১৭. (ক) অস্তিত্ববাদ ১৮. (খ) চাঁদের অমাবস্যা ১৯. (গ) মানিক বন্দ্যোপাধ্যায় ২০. (গ) সৈয়দ ওয়ালীউল্লাহ ২১. (ঙ) আরেক আলী ২২. (ক) আরেক আলী ২৩. (ঘ) চাঁদের অমাবস্যা, উত্তরপত্র: ২৭. (গ) গল্প ২৮. (ক) সৈয়দ ওয়ালীউল্লাহ ২৯. (ঘ) সৈয়দ মঞ্জুর ইসলাম ৩০. (খ) বহিপীর ৩১. (ঘ) মানিক সুজন শমসের ৩২. (ঙ) শিম কীভাবে রান্না করতে হয়",
+  "mcqs": [
+    {
+      "num": "২৬",
+      "questionText": "নিচের কোনটি রাজনৈতিক উপন্যাস নয়?",
+      "options": [
+        "ক) ঘরে বাইরে",
+        "খ) পথের দাবী",
+        "গ) চাঁদের অমাবস্যা",
+        "ঘ) চিলেকোঠার সেপাই"
+      ],
+      "correctAnswer": "গ) চাঁদের অমাবস্যা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "",
+      "examNameYear": "প্রতিরক্ষা মন্ত্রণালয়ের"
+    },
+    {
+      "num": "২৭",
+      "questionText": "'নননতারা' কোন শ্রেণির রচনা?",
+      "options": [
+        "ক) উপন্যাস",
+        "খ) কাব্য",
+        "গ) গল্প",
+        "ঘ) নাটক"
+      ],
+      "correctAnswer": "গ) গল্প",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "নননতারা",
+      "examNameYear": "সাব রেজিস্টার-১৬"
+    },
+    {
+      "num": "২৮",
+      "questionText": "'নননতারা' গল্পের রচয়িতা -",
+      "options": [
+        "ক) সৈয়দ ওয়ালীউল্লাহ",
+        "খ) আখতারুজ্জামান ইলিয়াস",
+        "গ) মানিক বন্দ্যোপাধ্যায়",
+        "ঘ) কাজী নজরুল ইসলাম"
+      ],
+      "correctAnswer": "ক) সৈয়দ ওয়ালীউল্লাহ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "নননতারা",
+      "examNameYear": "প্রাসি'র সিনিয়র স্টাফ নার্স-১৩"
+    },
+    {
+      "num": "২৯",
+      "questionText": "'তরঙ্গভঙ্গ' নাটকটির রচয়িতা কে?",
+      "options": [
+        "ক) সৈয়দ শামসুল হক",
+        "খ) সৈয়দ ওয়ালীউল্লাহ",
+        "গ) সৈয়দ মুজতবা আলী",
+        "ঘ) সৈয়দ মঞ্জুর ইসলাম"
+      ],
+      "correctAnswer": "ঘ) সৈয়দ মঞ্জুর ইসলাম",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ মঞ্জুর ইসলাম",
+      "chapterName": "সৈয়দ মঞ্জুর ইসলাম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "তরঙ্গভঙ্গ",
+      "examNameYear": "ডিজিটার সহকারী প্রকৌশলী (সিভিল)-১৭"
+    },
+    {
+      "num": "৩০",
+      "questionText": "সৈয়দ ওয়ালীউল্লাহর লেখা নাটক কোনটি?",
+      "options": [
+        "ক) কবর",
+        "খ) বহিপীর",
+        "গ) পায়ের আওয়াজ পাওয়া যায়",
+        "ঘ) ওরা কদম আলী"
+      ],
+      "correctAnswer": "খ) বহিপীর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "নাটক",
+      "literaryWork": "বহিপীর",
+      "examNameYear": "৪৪তম বিসিএস; প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়: ATEO-২২"
+    },
+    {
+      "num": "৩১",
+      "questionText": "কোনটি সৈয়দ ওয়ালীউল্লাহর রচনা নয়?",
+      "options": [
+        "ক) লালসালু",
+        "খ) অন্য সূর্যের আশা",
+        "গ) কাঁদো নদী কাঁদো",
+        "ঘ) চাঁদের অমাবস্যা"
+      ],
+      "correctAnswer": "ঘ) মানিক সুজন শমসের",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": "সহকারী পরিচালক (মৎস্য ও প্রাণিসম্পদ অধিদপ্তর)-১২; খাদ্য সহকারী-০৯"
+    },
+    {
+      "num": "৩২",
+      "questionText": "সৈয়দ ওয়ালীউল্লাহ রচিত উপন্যাসিকা কোনটি?",
+      "options": [
+        "ক) নননতারা",
+        "খ) তরঙ্গভঙ্গ",
+        "গ) সুড়ঙ্গ",
+        "ঘ) শিম কীভাবে রান্না করতে হয়"
+      ],
+      "correctAnswer": "ঙ) শিম কীভাবে রান্না করতে হয়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সৈয়দ ওয়ালীউল্লাহ",
+      "chapterName": "সৈয়দ ওয়ালীউল্লাহ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "",
+      "examNameYear": "সমষ্ঠি ও অডিট এন্ড একাউন্টস অফিসার (সাধারণ)-২২"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

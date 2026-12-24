@@ -1,0 +1,267 @@
+{
+  "part": 1,
+  "pdfPage": 16,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৮",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ৮. খ) শ্রীকৃষ্ণকীর্তন কাব্য ৯. ক) খ্রিষ্টীয় চতুর্দশ শতাব্দী ১০. খ) বড়ু চণ্ডীদাস ১১. ক) শ্রীকৃষ্ণকীর্তন ১২. গ) মধ্যযুগ ১৩. ক) রাধাকৃষ্ণ ১৩ (ক) খ) বড়ু চণ্ডীদাস ১৪. খ) নাথগীতি ১৫. খ) বড়ু চণ্ডীদাস ১৬. খ) বড়ু চণ্ডীদাস ১৭. ঘ) বড়ু চণ্ডীদাস ১৮. খ) বড়ু চণ্ডীদাস ১৯. ক) বড়ু চণ্ডীদাস ২০. খ) বড়ু চণ্ডীদাস",
+  "mcqs": [
+    {
+      "num": "৮",
+      "questionText": "শ্রীকৃষ্ণকীর্তন কোন যুগের সৃষ্টি?",
+      "options": [
+        "ক) প্রাচীন যুগ",
+        "খ) মধ্যযুগ",
+        "গ) আধুনিক যুগ",
+        "ঘ) অন্ধকার যুগ"
+      ],
+      "correctAnswer": "খ) মধ্যযুগ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "বলি. ৩য়; ব্যাংক অফিসার -১৪"
+    },
+    {
+      "num": "৯",
+      "questionText": "শ্রীকৃষ্ণকীর্তন কাব্য কোন সময়ের?",
+      "options": [
+        "ক) খ্রিষ্টীয় চতুর্দশ শতাব্দী",
+        "খ) খ্রিষ্টীয় পঞ্চদশ শতাব্দী",
+        "গ) খ্রিষ্টীয় ষোড়শ শতাব্দী",
+        "ঘ) খ্রিষ্টীয় সপ্তদশ শতাব্দী"
+      ],
+      "correctAnswer": "ক) খ্রিষ্টীয় চতুর্দশ শতাব্দী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "২৪তম বিসিএস -০২"
+    },
+    {
+      "num": "১০",
+      "questionText": "শ্রীকৃষ্ণকীর্তন কাব্য এর রচয়িতা কে?",
+      "options": [
+        "ক) জয়দেব",
+        "খ) বড়ু চণ্ডীদাস",
+        "গ) দ্বিজ চণ্ডীদাস",
+        "ঘ) চণ্ডীদাস"
+      ],
+      "correctAnswer": "খ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বড়ু চণ্ডীদাস",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "২৬তম বিসিএস -০৬"
+    },
+    {
+      "num": "১১",
+      "questionText": "শ্রীকৃষ্ণকীর্তন ও পুঁথি বাংলা সাহিত্যের কোন ধারার কাব্য?",
+      "options": [
+        "ক) শ্রীকৃষ্ণকীর্তন",
+        "খ) শ্রীকৃষ্ণকীর্তন",
+        "গ) নথবাণী",
+        "ঘ) শ্রীকৃষ্ণকীর্তন"
+      ],
+      "correctAnswer": "ক) শ্রীকৃষ্ণকীর্তন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "সরকারি Assistant Manager -২০"
+    },
+    {
+      "num": "১২",
+      "questionText": "‘শ্রীকৃষ্ণকীর্তন’ কাব্য রচনা যুগ বা সময়কাল কোনটি?",
+      "options": [
+        "ক) প্রাচীন যুগ",
+        "খ) মধ্যযুগ",
+        "গ) আধুনিক যুগ",
+        "ঘ) সন্ধি যুগ"
+      ],
+      "correctAnswer": "গ) মধ্যযুগ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "৩৪তম বিসিএস -১৪"
+    },
+    {
+      "num": "১৩",
+      "questionText": "‘শ্রীকৃষ্ণকীর্তন’ কাব্যের প্রধান চরিত্র?",
+      "options": [
+        "ক) রাধাকৃষ্ণ",
+        "খ) বড়ু চণ্ডীদাস",
+        "গ) রাধা কৃষ্ণ",
+        "ঘ) বড়ু চণ্ডীদাস"
+      ],
+      "correctAnswer": "ক) রাধাকৃষ্ণ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বড়ু চণ্ডীদাস",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "২৪তম বিসিএস -০৪"
+    },
+    {
+      "num": "১৩ (ক)",
+      "questionText": "‘বড়ু চণ্ডীদাস’ কোন কাব্যের রচয়িতা?",
+      "options": [
+        "ক) শ্রীকৃষ্ণকীর্তন",
+        "খ) বড়ু চণ্ডীদাস",
+        "গ) বড়ু চণ্ডীদাস",
+        "ঘ) বড়ু চণ্ডীদাস"
+      ],
+      "correctAnswer": "খ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বড়ু চণ্ডীদাস",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "১৪তম বিসিএস -৯৪"
+    },
+    {
+      "num": "১৪",
+      "questionText": "‘শ্রীকৃষ্ণকীর্তন’ কাব্যের প্রথম খণ্ডের নাম কী?",
+      "options": [
+        "ক) জন্মখণ্ড",
+        "খ) নাথগীতি",
+        "গ) রাধা খণ্ড",
+        "ঘ) লোকা খণ্ড"
+      ],
+      "correctAnswer": "খ) নাথগীতি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "১৪তম বিসিএস -৯৪"
+    },
+    {
+      "num": "১৫",
+      "questionText": "‘শ্রীকৃষ্ণকীর্তন’ কাব্যের খণ্ড সংখ্যা?",
+      "options": [
+        "ক) ১০",
+        "খ) ১৩",
+        "গ) ১২",
+        "ঘ) ১৬"
+      ],
+      "correctAnswer": "খ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "১৪তম বিসিএস -৯৪"
+    },
+    {
+      "num": "১৬",
+      "questionText": "কোনিটি ‘শ্রীকৃষ্ণকীর্তন’ কাব্যের অন্তর্ভুক্ত নয়?",
+      "options": [
+        "ক) ছড়া খণ্ড",
+        "খ) রাধা খণ্ড",
+        "গ) বংশী খণ্ড",
+        "ঘ) লোকা খণ্ড"
+      ],
+      "correctAnswer": "খ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "সরকারি অফিসার -০১"
+    },
+    {
+      "num": "১৭",
+      "questionText": "‘বড়ু চণ্ডীদাস’ কাব্যের সম্পাদক?",
+      "options": [
+        "ক) কালিদাস রায়",
+        "খ) তরুণ খণ্ড",
+        "গ) লোকা খণ্ড",
+        "ঘ) বড়ু চণ্ডীদাস"
+      ],
+      "correctAnswer": "ঘ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বড়ু চণ্ডীদাস",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": "সরকারি প্রকৌশলী -২১"
+    },
+    {
+      "num": "১৮",
+      "questionText": "‘শ্রীকৃষ্ণকীর্তন’ কাব্য ও আরশাদ শরীফ?",
+      "options": [
+        "ক) সুরেন্দ্রনাথ মজুমদার",
+        "খ) বড়ু চণ্ডীদাস",
+        "গ) সুরেন্দ্রনাথ মজুমদার",
+        "ঘ) সুরেন্দ্রনাথ মজুমদার"
+      ],
+      "correctAnswer": "খ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "১৯",
+      "questionText": "‘শ্রীকৃষ্ণকীর্তন’ কাব্য ও কৈলাস আরশাদ?",
+      "options": [
+        "ক) বড়ু চণ্ডীদাস",
+        "খ) সুরেন্দ্রনাথ মজুমদার",
+        "গ) সুরেন্দ্রনাথ মজুমদার",
+        "ঘ) সুরেন্দ্রনাথ মজুমদার"
+      ],
+      "correctAnswer": "ক) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    },
+    {
+      "num": "২০",
+      "questionText": "‘শ্রীকৃষ্ণকীর্তন’ কাব্য ও আরশাদ ভাষা?",
+      "options": [
+        "ক) সুরেন্দ্রনাথ মজুমদার",
+        "খ) বড়ু চণ্ডীদাস",
+        "গ) সুরেন্দ্রনাথ মজুমদার",
+        "ঘ) সুরেন্দ্রনাথ মজুমদার"
+      ],
+      "correctAnswer": "খ) বড়ু চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "শ্রীকৃষ্ণকীর্তন",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শ্রীকৃষ্ণকীর্তন",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview",
+  "_rotatedFix": true
+}

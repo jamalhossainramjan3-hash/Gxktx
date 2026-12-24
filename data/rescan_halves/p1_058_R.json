@@ -1,0 +1,158 @@
+{
+  "part": 1,
+  "pdfPage": 58,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১১১",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ১. গ ২. খ উত্তরপত্র: ১. ক ২. খ ৩. ঘ ৪. ক ৫. খ উত্তরপত্র: ১. ক",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "স্বভাব কবি কে?",
+      "options": [
+        "ক) কায়কোবাদ",
+        "খ) সত্যেন্দ্রনাথ দত্ত",
+        "গ) ঈশ্বরচন্দ্র গুপ্ত",
+        "ঘ) গোবিন্দচন্দ্র দাস"
+      ],
+      "correctAnswer": "গ) ঈশ্বরচন্দ্র গুপ্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ঈশ্বরচন্দ্র গুপ্ত",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "'প্রেম ও ফুল, কস্তুরী, ফুলরেণু' কাব্যগুলো কে রচনা করেন?",
+      "options": [
+        "ক) মোজাম্মেল হক",
+        "খ) কামিনী রায়",
+        "গ) গোবিন্দচন্দ্র দাস",
+        "ঘ) বিহারীলাল চক্রবর্তী"
+      ],
+      "correctAnswer": "খ) কামিনী রায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কামিনী রায়",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "প্রেম ও ফুল, কস্তুরী, ফুলরেণু",
+      "examNameYear": ""
+    },
+    {
+      "num": "১",
+      "questionText": "'ঢাকা প্রকাশ' সাপ্তাহিক পত্রিকার সম্পাদক কে?",
+      "options": [
+        "ক) কৃষ্ণচন্দ্র মজুমদার",
+        "খ) রমণী চট্রোপাধ্যায়",
+        "গ) শামসুর রহমান",
+        "ঘ) সিকদার আবু জাফর"
+      ],
+      "correctAnswer": "ক) কৃষ্ণচন্দ্র মজুমদার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কৃষ্ণচন্দ্র মজুমদার",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "পত্রপত্রিকা ও সংগঠন",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "'কেঁদ না, কেঁদ না, কেঁদ না আর' কার লেখা?",
+      "options": [
+        "ক) কৃষ্ণচন্দ্র মজুমদার",
+        "খ) ঈশ্বরচন্দ্র গুপ্ত",
+        "গ) কামিনী রায়",
+        "ঘ) যতীন্দ্রমোহন বাগচী"
+      ],
+      "correctAnswer": "খ) ঈশ্বরচন্দ্র গুপ্ত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ঈশ্বরচন্দ্র গুপ্ত",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৩",
+      "questionText": "'কাটা হেরি ক্ষান্ত কেন কমল তুলিতে/দুঃখ বিনা সুখ লাভ হয় কি মহীতে?'-উক্তিটি কার?",
+      "options": [
+        "ক) বিহারীলাল চক্রবর্তী",
+        "খ) মোজাম্মেল হক",
+        "গ) কৃষ্ণচন্দ্র মজুমদার",
+        "ঘ) সুরেন্দ্রনাথ মজুমদার"
+      ],
+      "correctAnswer": "ঘ) সুরেন্দ্রনাথ মজুমদার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "সুরেন্দ্রনাথ মজুমদার",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৪",
+      "questionText": "'যে জন দিবসে মনের হরষে জ্বালায় মোমের বাতি'- এ পঙ্‌ক্তিটি কোন কবির কবিতা থেকে নেয়া হয়েছে?",
+      "options": [
+        "ক) কৃষ্ণচন্দ্র মজুমদার",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) ঈশ্বরচন্দ্র গুপ্ত",
+        "ঘ) কামিনী রায়"
+      ],
+      "correctAnswer": "ক) কৃষ্ণচন্দ্র মজুমদার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কৃষ্ণচন্দ্র মজুমদার",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "৫",
+      "questionText": "'যে জন দিবসে মনের হরষে জ্বালায় মোমের বাতি/অন্ধকারে তার দেখিবে না আর নিশীথ প্রদীপ ভাতি' এ অংশের তাৎপর্য কোন তথ্যটি সঠিক?",
+      "options": [
+        "ক) সঞ্চয় করো, অন্যথায় বিপদে পড়বে",
+        "খ) সঞ্চয় করো, বিপদকালে উপকারে আসবে",
+        "গ) সঞ্চয় করো, প্রদীপ জ্বালালে অমঙ্গল হয়",
+        "ঘ) অপচয়েই পরম অশুভ দুঃজনক"
+      ],
+      "correctAnswer": "খ) সঞ্চয় করো, বিপদকালে উপকারে আসবে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "কৃষ্ণচন্দ্র মজুমদার",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "",
+      "examNameYear": ""
+    },
+    {
+      "num": "১",
+      "questionText": "'এমা' কাব্যগ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) অক্ষয়কুমার বড়াল",
+        "খ) কামিনী রায়",
+        "গ) গোবিন্দচন্দ্র দাস",
+        "ঘ) সুরেন্দ্রনাথ মজুমদার"
+      ],
+      "correctAnswer": "ক) অক্ষয়কুমার বড়াল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "অক্ষয়কুমার বড়াল",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "এমা",
+      "examNameYear": ""
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

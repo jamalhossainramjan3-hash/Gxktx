@@ -1,0 +1,86 @@
+{
+  "part": 2,
+  "pdfPage": 37,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২২৭",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "১. ক) শওকত আলী, ২. ক) শওকত আলী, ৩. গ) নাড়াই ৪. ঙ) মুক্তিযুদ্ধ, ৫. ঙ) শওকত আলী, ৬. গ) তেভাগা আন্দোলন,",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "তেভাগা আন্দোলনকেন্দ্রিক উপন্যাস কোনটি?",
+      "options": [
+        "ক) অষ্টাশ",
+        "খ) কালো বরফ",
+        "গ) ক্রীতদাসের হাসি",
+        "ঘ) নাড়াই"
+      ],
+      "correctAnswer": "ক) শওকত আলী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শওকত আলী",
+      "chapterName": "শওকত আলী",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "তেভাগা আন্দোলনকেন্দ্রিক উপন্যাস",
+      "examNameYear": "৪১তম বিসিএস"
+    },
+    {
+      "num": "২",
+      "questionText": "শওকত আলীর 'যাত্রা' উপন্যাসের কাহিনী হলো-",
+      "options": [
+        "ক) গণ-অভ্যুত্থান",
+        "খ) ভাষা-আন্দোলন",
+        "গ) যুদ্ধবিজয়ের উল্লাস",
+        "ঘ) মুক্তিযুদ্ধ"
+      ],
+      "correctAnswer": "ক) শওকত আলী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শওকত আলী",
+      "chapterName": "শওকত আলী",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "যাত্রা",
+      "examNameYear": "সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তরের স্টেশন অফিসার-'২২"
+    },
+    {
+      "num": "৩",
+      "questionText": "'প্রদোষে প্রাকৃতজন' উপন্যাসের লেখক",
+      "options": [
+        "ক) শওকত আলী",
+        "খ) শওকত ওসমান",
+        "গ) শহীদুল জহির",
+        "ঘ) শহীদুল্লাহ কায়সার"
+      ],
+      "correctAnswer": "গ) নাড়াই",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শওকত আলী",
+      "chapterName": "শওকত আলী",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "প্রদোষে প্রাকৃতজন",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয়: ও ক ইউনিটি ভর্তি: '২০"
+    },
+    {
+      "num": "৪",
+      "questionText": "'নাড়াই' গ্রন্থটি কোন পটভূমিতে রচিত?",
+      "options": [
+        "ক) মুক্তিযুদ্ধ",
+        "খ) ভাষা আন্দোলন",
+        "গ) তেভাগা আন্দোলন",
+        "ঘ) কোনটি নয়"
+      ],
+      "correctAnswer": "ঙ) মুক্তিযুদ্ধ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শওকত আলী",
+      "chapterName": "শওকত আলী",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "নাড়াই",
+      "examNameYear": "বাংলাদেশ পর্যটন করপোরেশন: সহকারী বাণিজ্যিক কর্মকর্তা-'২৫"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,86 @@
+{
+  "part": 2,
+  "pdfPage": 41,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৩৬",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ১. (ক) রাজিয়া রহমান, ২. (গ) বং থেকে বাংলা, উত্তরপত্র: ১. (ক) রশীদ করিম, উত্তরপত্র: ১. (ঘ) রাজিয়া খান,",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "‘উত্তর পুরুষ’ উপন্যাসের রচয়িতা -",
+      "options": [
+        "ক) সেলিনা হোসেন",
+        "খ) দিলারা হাশেম",
+        "গ) রাজিয়া রহমান",
+        "ঘ) জাহেদা রহমান"
+      ],
+      "correctAnswer": "ক) রাজিয়া রহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাজিয়া রহমান",
+      "chapterName": "রাজিয়া রহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "উত্তর পুরুষ",
+      "examNameYear": ""
+    },
+    {
+      "num": "২",
+      "questionText": "রাজিয়া রহমান রচিত উপন্যাস কোনটি?",
+      "options": [
+        "ক) বং থেকে বাংলা",
+        "খ) মধুমতী",
+        "গ) পিঙ্গল আকাশ",
+        "ঘ) বনি আদম"
+      ],
+      "correctAnswer": "গ) বং থেকে বাংলা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাজিয়া রহমান",
+      "chapterName": "রাজিয়া রহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "বং থেকে বাংলা",
+      "examNameYear": ""
+    },
+    {
+      "num": "১",
+      "questionText": "‘উত্তম পুরুষ’ উপন্যাসের রচয়িতা -",
+      "options": [
+        "ক) রশীদ করিম",
+        "খ) শওকত ওসমান",
+        "গ) শওকত আলী",
+        "ঘ) আলাউদ্দিন আল আজাদ"
+      ],
+      "correctAnswer": "ক) রশীদ করিম",
+      "originalExplanation": "উত্তম পুরুষ’ রশীদ করিমের শ্রেষ্ঠ উপন্যাস। ভারত ভাগের প্রেক্ষাপট নিয়ে ১৯৬১ সালে প্রকাশিত হয়। নগরজীবনের বৈশিষ্ট্য অবলম্বনে উপন্যাসটি রচিত।",
+      "writerName": "রশীদ করিম",
+      "chapterName": "রশীদ করিম",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "উত্তম পুরুষ",
+      "examNameYear": "১৩তম বিসিএস; পোস্টমাস্টার জেনারেল কার্যালয় (চট্টগ্রাম); পোস্টাল অপারেটর-'২০"
+    },
+    {
+      "num": "১",
+      "questionText": "‘বটতলার উপন্যাস’ গ্রন্থের লেখকের নাম কী?",
+      "options": [
+        "ক) দিলারা হাশেম",
+        "খ) রাজিয়া খান",
+        "গ) রিজিয়া রহমান",
+        "ঘ) সেলিনা হোসেন"
+      ],
+      "correctAnswer": "ঘ) রাজিয়া খান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রাজিয়া খান",
+      "chapterName": "রাজিয়া খান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "বটতলার উপন্যাস",
+      "examNameYear": "৩১তম বিসিএস; স্থানীয় সরকার প্রকৌশল অধিদপ্তর; কমিউনিটি অর্গানাইজার পরীক্ষা-'২০"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

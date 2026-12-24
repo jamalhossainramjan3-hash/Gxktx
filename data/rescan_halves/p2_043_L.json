@@ -1,0 +1,140 @@
+{
+  "part": 2,
+  "pdfPage": 43,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৮০",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "১. ঘ) ইমবাদুল হক মিলন। ১. গ) শহীদুল জহির। ১. ঘ) আবুল ফজল, ২. ঘ) আত্ম-জীবনীমূলক রচনা, ৩. ঙ) ১৯৬২ সালে, ৪. খ) আবুল ফজল। ১. গ) মা।",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "'নুরজাহান' উপন্যাসটি কে লিখেছেন?",
+      "options": [
+        "ক) হুমায়ূন আহমেদ",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) কাজী নজরুল ইসলাম",
+        "ঘ) ইমদাদুল হক মিলন"
+      ],
+      "correctAnswer": "ঘ) ইমদাদুল হক মিলন",
+      "originalExplanation": "Explanation not available",
+      "writerName": "ইমদাদুল হক মিলন",
+      "chapterName": "ইমদাদুল হক মিলন",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "নুরজাহান",
+      "examNameYear": "কর্পোরেশনের সহকারী প্রশাসনিক কর্মকর্তা-২০"
+    },
+    {
+      "num": "১",
+      "questionText": "কোন গল্পকারের গল্পে ম্যাজিক রিয়েলিজনমের প্রতিফলন ঘটেছে?",
+      "options": [
+        "ক) জ্যোতিপ্রকাশ দত্ত",
+        "খ) রিজিয়া রহমান",
+        "গ) শহীদুল জহির",
+        "ঘ) দিলারা হাশেম"
+      ],
+      "correctAnswer": "গ) শহীদুল জহির",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শহীদুল জহির",
+      "chapterName": "শহীদুল জহির",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "শহীদুল জহির",
+      "examNameYear": "৪৬তম বিসিএস"
+    },
+    {
+      "num": "১",
+      "questionText": "'দুর্দিনের দিনলিপি' স্মৃতিগ্রন্থটি কার লেখা?",
+      "options": [
+        "ক) আবুল ফজল",
+        "খ) আবদুল কাদির",
+        "গ) জাহানারা ইমাম",
+        "ঘ) মুশতারী শফী"
+      ],
+      "correctAnswer": "ক) আবুল ফজল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল ফজল",
+      "chapterName": "আবুল ফজল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "দুর্দিনের দিনলিপি",
+      "examNameYear": "৪৫তম বিসিএস"
+    },
+    {
+      "num": "২",
+      "questionText": "'রেখাচিত্র' আবুল ফজলের কোন ধরনের রচনা?",
+      "options": [
+        "ক) ভ্রমণ কাহিনী",
+        "খ) উপন্যাস",
+        "গ) আত্ম-জীবনীমূলক রচনা",
+        "ঘ) চলচ্চিত্র বিষয়ক গ্রন্থ"
+      ],
+      "correctAnswer": "গ) আত্ম-জীবনীমূলক রচনা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল ফজল",
+      "chapterName": "আবুল ফজল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "রেখাচিত্র",
+      "examNameYear": "সরকারি মাধ্যমিক সহকারী শিক্ষক - '১১"
+    },
+    {
+      "num": "৩",
+      "questionText": "আবুল ফজল বাংলা একাডেমি পুরস্কার পান কোন সালে?",
+      "options": [
+        "ক) ১৯৬২ সালে",
+        "খ) ১৯৬৮ সালে",
+        "গ) ১৯৬৯ সালে",
+        "ঘ) ১৯৭০ সালে"
+      ],
+      "correctAnswer": "ক) ১৯৬২ সালে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল ফজল",
+      "chapterName": "আবুল ফজল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "আবুল ফজল",
+      "examNameYear": "সরকারি মাধ্যমিক সহকারী শিক্ষক - '১১"
+    },
+    {
+      "num": "৪",
+      "questionText": "\"একুশ মানে মাথা নত না করা\"- এই অমর পংক্তির রচয়িতা -",
+      "options": [
+        "ক) আবদুল গাফফার চৌধুরী",
+        "খ) আবুল ফজল",
+        "গ) মুনীর চৌধুরী",
+        "ঘ) সিরাজুল ইসলাম চৌধুরী"
+      ],
+      "correctAnswer": "খ) আবুল ফজল",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আবুল ফজল",
+      "chapterName": "আবুল ফজল",
+      "period": "আধুনিক যুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "আবুল ফজল",
+      "examNameYear": "৪৬তম বিসিএস"
+    },
+    {
+      "num": "১",
+      "questionText": "একজন বীর মুক্তিযোদ্ধার জীবনভিত্তিক উপন্যাস -",
+      "options": [
+        "ক) জননী",
+        "খ) দেয়াল",
+        "গ) মা",
+        "ঘ) রাইফেল রোটি আওরাত"
+      ],
+      "correctAnswer": "গ) মা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আনিসুল হক",
+      "chapterName": "আনিসুল হক",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "মা",
+      "examNameYear": "বিটিভি: উপ-সহকারী প্রকৌশলী-'২৪"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

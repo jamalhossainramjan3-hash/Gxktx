@@ -1,0 +1,122 @@
+{
+  "part": 1,
+  "pdfPage": 60,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৯৯",
+  "heading": "ওরাকল বিসিএস বাংলা সাহিত্য",
+  "answerKeyRaw": "",
+  "mcqs": [
+    {
+      "num": "১.",
+      "questionText": "সংলাপ কী?",
+      "options": [
+        "ক) বর্ণনা উপস্থাপন",
+        "খ) পাত্র-পাত্রীর ভাব বিনিময়",
+        "গ) বক্তৃতা করা",
+        "ঘ) কথা বলা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বেগম রোকেয়া বিশ্ববিদ্যালয় (ক ইউনিট) ১৬-১৭"
+    },
+    {
+      "num": "২.",
+      "questionText": "সাহিত্যের কোন শাখাটি সংলাপ নির্ভর?",
+      "options": [
+        "ক) গল্প",
+        "খ) মহাকাব্য",
+        "গ) নাটক",
+        "ঘ) আত্মজীবনী"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয় অধিভুক্ত ৭ কলেজ ২১-২২"
+    },
+    {
+      "num": "৩.",
+      "questionText": "নাটক কি?",
+      "options": [
+        "ক) দৃশ্যকাব্য",
+        "খ) কাব্যনাট্য",
+        "গ) গীতিনাট্য",
+        "ঘ) নৃত্যনাট্য"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "প্রতিরক্ষা মন্ত্রণালয়ের সহকারী পরিচালক ২০"
+    },
+    {
+      "num": "৪.",
+      "questionText": "‘দি ডিসগাইস’ নাটকের বাংলা অনুবাদক কে?",
+      "options": [
+        "ক) হেরাসিম লেবেদেফ",
+        "খ) গোলক দাস",
+        "গ) উইলিয়াম কেরি",
+        "ঘ) জে সি মার্শম্যান"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "দি ডিসগাইস",
+      "examNameYear": "থানা সহকারী শিক্ষা অফিসার ৯৯"
+    },
+    {
+      "num": "৫.",
+      "questionText": "বাংলা ভাষায় রচিত প্রথম নাটক কোনটি?",
+      "options": [
+        "ক) কীর্তিবিলাস",
+        "খ) ভদ্রার্জুন",
+        "গ) পদ্মাবতী",
+        "ঘ) সিরাজউদ্দৌলা"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "একটি খামার প্রকল্পের জেন সমন্বয়কারী ১৭; মিডওয়াইফ ১৭"
+    },
+    {
+      "num": "৬.",
+      "questionText": "প্রথম বিয়োগান্তক নাটক-",
+      "options": [
+        "ক) ভদ্রার্জুন",
+        "খ) কীর্তিবিলাস",
+        "গ) ছদ্মবেশ",
+        "ঘ) হরিশচন্দ্র"
+      ],
+      "correctAnswer": "",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "বাংলা সাহিত্য",
+      "period": "আধুনিক যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "উপসহকারী পরিচালক ০১; জনশক্তি ও কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

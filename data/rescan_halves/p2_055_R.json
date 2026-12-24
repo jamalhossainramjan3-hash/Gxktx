@@ -1,0 +1,356 @@
+{
+  "part": 2,
+  "pdfPage": 55,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "২৬৫",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "উত্তরপত্র: ৩০. ক শামসুর রাহমান ৩১. খ প্রতিদিন ঘরহীন ঘরে, ৩২. গ শামসুর রাহমান, ৩৩. ঙ শামসুর রাহমান, ৩৪. খ শামসুর রাহমান, ৩৫. খ শামসুর রাহমান, ৩৬. ঘ বাংলাদেশ স্বপ্ন দ্যাখে, ৩৭. ঘ শামসুর রাহমান ৩৮. ক রৌদ্র করোটিতে, ৪০. ঘ শামসুর রাহমান, ৪১. খ গোলাপ ফুটে ঝুঁকির হাতে, ৪২. গ ঢাকা জেলায়, ৪৩. খ শামসুর রাহমান, ৪৪. খ স্মৃতির শহর ৪৫. খ বন্দীর বন্দনা, ৪৬. গ পারাপার, ৪৭. ঘ শামসুর রাহমান ৪৮. ঘ অদ্ভুত আঁধার এক",
+  "mcqs": [
+    {
+      "num": "৩০.",
+      "questionText": "'প্রতিদিন ঘরহীন ঘরে' কাব্যগ্রন্থের রচয়িতা-",
+      "options": [
+        "ক) আহসান হাবিব",
+        "খ) মহাদেব সাহা",
+        "গ) আলাউদ্দীন আল আজাদ",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "ক) আহসান হাবিব",
+      "originalExplanation": "Explanation not available",
+      "writerName": "আহসান হাবিব",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "প্রতিদিন ঘরহীন ঘরে",
+      "examNameYear": "প্রাক-প্রাথমিক; '১৪"
+    },
+    {
+      "num": "৩১.",
+      "questionText": "শামসুর রাহমানের কবিতার বইয়ের নাম-",
+      "options": [
+        "ক) লোক লোকান্তর",
+        "খ) প্রতিদিন ঘরহীন ঘরে",
+        "গ) ভোরের নদীর মোহনায় জাগরণ",
+        "ঘ) আশার বসতি"
+      ],
+      "correctAnswer": "খ) প্রতিদিন ঘরহীন ঘরে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "প্রতিদিন ঘরহীন ঘরে",
+      "examNameYear": "যুব উন্নয়ন অধিদপ্তর; '৯৯"
+    },
+    {
+      "num": "৩২.",
+      "questionText": "'প্রিয় স্বাধীনতা' কবিতার কবি কে?",
+      "options": [
+        "ক) কাজী নজরুল ইসলাম",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) বেগম সুফিয়া কামাল",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "গ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "প্রিয় স্বাধীনতা",
+      "examNameYear": "বাংলাদেশ পল্লী উন্নয়ন বোর্ড (বিআরডিবি) সহকারী পল্লী উন্নয়ন কর্মকর্তা- '২০"
+    },
+    {
+      "num": "৩৩.",
+      "questionText": "মেঘনা নদী দেবো পাড়ি\nকল-আলা এক নায়ে\nআবার আমি যাবো আমার\nপড়াতলী গাঁয়ে - উপরোক্ত পঙ্ক্তিটি কোন কবির রচনা?",
+      "options": [
+        "ক) সুফিয়া কামাল",
+        "খ) জসীমউদ্দীন",
+        "গ) আহসান হাবিব",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "ঙ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "মেঘনা নদী",
+      "examNameYear": "প্রাথমিক প্রধান শিক্ষক (সিউলি)- '১২"
+    },
+    {
+      "num": "৩৪.",
+      "questionText": "'দূরসময়ের মুখোমুখি' কার লেখা?",
+      "options": [
+        "ক) সানাউল হক",
+        "খ) শামসুর রাহমান",
+        "গ) আহসান হাবিব",
+        "ঘ) সৈয়দ শামসুল হক"
+      ],
+      "correctAnswer": "খ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "দূরসময়ের মুখোমুখি",
+      "examNameYear": "ফাস্ট সিকিউরিটি ইসলামী ব্যাংক- '১৪; সহকারী পরিচালক (মাদক দ্রব্য নিয়ন্ত্রণ অধিদপ্তর)- '১৩"
+    },
+    {
+      "num": "৩৫.",
+      "questionText": "'এলাটিং বেলাটিং' ও 'ধান ভানলে কুড়ো দেব' শিশুতোষ গ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) রোকনুজ্জামান খান",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) মুহম্মদ জাফর ইকবাল",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "খ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "এলাটিং বেলাটিং",
+      "examNameYear": "সহকারী পরিচালক (প্রাথমিক ও গণশিক্ষা)- '০১"
+    },
+    {
+      "num": "৩৬.",
+      "questionText": "শামসুর রাহমান রচিত কাব্যগ্রন্থ কোনটি?",
+      "options": [
+        "ক) অনেক আকাশ",
+        "খ) বাংলাদেশ স্বপ্ন দ্যাখে",
+        "গ) স্বর্ণ গর্দভ",
+        "ঘ) আশার বসতি"
+      ],
+      "correctAnswer": "ঘ) বাংলাদেশ স্বপ্ন দ্যাখে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বাংলাদেশ স্বপ্ন দ্যাখে",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক- '১০"
+    },
+    {
+      "num": "৩৭.",
+      "questionText": "রৌদ্র করোটিতে, প্রথম গান দ্বিতীয় মৃত্যুর আগে, বিধ্বস্ত নীলিমা- রচনা করেছেন -",
+      "options": [
+        "ক) নির্মলেন্দু গুণ",
+        "খ) রফিক আজাদ",
+        "গ) আবদুল মান্নান সৈয়দ",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "ঘ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "রৌদ্র করোটিতে",
+      "examNameYear": "পিএসসি'র সহকারী সচিব- '০৫"
+    },
+    {
+      "num": "৩৮.",
+      "questionText": "\"স্মৃতিস্তম্ভ সুনীল মাঠের কাছে.... আমার অনেক কথা আছে\" - গানটি কার রচনা?",
+      "options": [
+        "ক) শামসুর রাহমান",
+        "খ) গাজী মাজহারুল আনোয়ার",
+        "গ) মোহাম্মদ মনিরুজ্জামান",
+        "ঘ) আজিজুর রহমান"
+      ],
+      "correctAnswer": "ক) রৌদ্র করোটিতে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "স্মৃতিস্তম্ভ",
+      "examNameYear": "বিভিন্ন মন্ত্রণালয়ের সহকারী মেইনটেন্যান্স ইঞ্জিনিয়ার- '১৭"
+    },
+    {
+      "num": "৩৯.",
+      "questionText": "শামসুর রাহমানের কাব্য-",
+      "options": [
+        "ক) রৌদ্র করোটিতে",
+        "খ) রাখালী",
+        "গ) ছায়াহরিণ",
+        "ঘ) সাঁঝের মায়া"
+      ],
+      "correctAnswer": "ক) রৌদ্র করোটিতে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "রৌদ্র করোটিতে",
+      "examNameYear": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরে পরিদর্শক- '০১"
+    },
+    {
+      "num": "৪০.",
+      "questionText": "অটোফাস উপন্যাসের লেখক কে?",
+      "options": [
+        "ক) আল মাহমুদ",
+        "খ) আবুল হাসান",
+        "গ) বেগম সুফিয়া কামাল",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "ঘ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "অটোফাস",
+      "examNameYear": "প্রাক-প্রাথমিক সহকারী শিক্ষক- '১৪"
+    },
+    {
+      "num": "৪১.",
+      "questionText": "কোনটি শামসুর রাহমানের রচনা?",
+      "options": [
+        "ক) হরফের ছড়া",
+        "খ) গোলাপ ফুটে ঝুঁকির হাতে",
+        "গ) পশারিণী",
+        "ঘ) জয়ের পথে"
+      ],
+      "correctAnswer": "খ) গোলাপ ফুটে ঝুঁকির হাতে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "গোলাপ ফুটে ঝুঁকির হাতে",
+      "examNameYear": "সরকারি মাধ্যমিক সহকারীশিক্ষক- '০৯"
+    },
+    {
+      "num": "৪২.",
+      "questionText": "'বুক তার বাংলাদেশের হৃদয়' কাব্যগ্রন্থের রচয়িতা কে?",
+      "options": [
+        "ক) সৈয়দ শামসুল হক",
+        "খ) শামসুর রাহমান",
+        "গ) হাসান হাফিজুর রহমান",
+        "ঘ) আহসান হাবীব"
+      ],
+      "correctAnswer": "গ) ঢাকা জেলায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বুক তার বাংলাদেশের হৃদয়",
+      "examNameYear": "৪৫তম বিসিএস"
+    },
+    {
+      "num": "৪৩.",
+      "questionText": "'এ আমার ছোট ছেলে যে নেই এখন, পাথরের টুকরোর মতন\nডুবে গেছে আমাদের গ্রামের পুকুরে বছর তিনেক আগে\nকাক-ডাকা গ্রীষ্মের দুপুরে' পঙ্ক্তিগুলো কোন কবির রচনা?",
+      "options": [
+        "ক) জীবনানন্দ দাশ",
+        "খ) শামসুর রাহমান",
+        "গ) সুকান্ত ভট্টাচার্য",
+        "ঘ) মোহাম্মদ মনিরুজ্জামান"
+      ],
+      "correctAnswer": "খ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "কবিতা",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক- '১২"
+    },
+    {
+      "num": "৪৪.",
+      "questionText": "শামসুর রাহমানের গদ্যগ্রন্থ-",
+      "options": [
+        "ক) প্রতিদিন ঘরহীন ঘরে",
+        "খ) স্মৃতির শহর",
+        "গ) বাংলাদেশ স্বপ্ন দ্যাখে",
+        "ঘ) বুক তার বাংলাদেশের হৃদয়"
+      ],
+      "correctAnswer": "খ) স্মৃতির শহর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "প্রবন্ধ",
+      "literaryWork": "স্মৃতির শহর",
+      "examNameYear": "বাংলাদেশ পর্যটন কর্পোরেশন: সহকারী বাণিজ্যিক কর্মকর্তা- '২০; বাংলাদেশ ব্যাংক এডি- '১৪"
+    },
+    {
+      "num": "৪৫.",
+      "questionText": "কোনটি শামসুর রাহমানের কাব্যগ্রন্থ নয়?",
+      "options": [
+        "ক) রৌদ্র করোটিতে",
+        "খ) নিজ বাসভূমে",
+        "গ) বন্দী শিবির থেকে",
+        "ঘ) বন্দীর বন্দনা"
+      ],
+      "correctAnswer": "খ) বন্দীর বন্দনা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "বন্দীর বন্দনা",
+      "examNameYear": "করা তথ্য বিষয়ক- '১০"
+    },
+    {
+      "num": "৪৬.",
+      "questionText": "শামসুর রাহমানের রচনা নয় কোনটি?",
+      "options": [
+        "ক) এলাটিং বেলাটিং",
+        "খ) রৌদ্র করোটিতে",
+        "গ) নিজ বাসভূমে",
+        "ঘ) পারাপার"
+      ],
+      "correctAnswer": "গ) পারাপার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "পারাপার",
+      "examNameYear": "উপসহকারী প্রকৌশলী (এলজিইডি)- '১২"
+    },
+    {
+      "num": "৪৭.",
+      "questionText": "একটি ফটোগ্রাফ কবিতার লেখক কে?",
+      "options": [
+        "ক) আল মাহমুদ",
+        "খ) সুফিয়া কামাল",
+        "গ) বন্দে আলী মিয়া",
+        "ঘ) শামসুর রাহমান"
+      ],
+      "correctAnswer": "ঘ) শামসুর রাহমান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "কাব্য ও কবিতা",
+      "literaryWork": "একটি ফটোগ্রাফ",
+      "examNameYear": "সিএজি ডিফেন্স ফিন্যান্স জুনিয়র অডিটর- '১৯"
+    },
+    {
+      "num": "৪৮.",
+      "questionText": "শামসুর রাহমান রচিত উপন্যাস-",
+      "options": [
+        "ক) পতঙ্গ পিঞ্জর",
+        "খ) প্রেম একটি লাল গোলাপ",
+        "গ) রৌদ্র করোটিতে",
+        "ঘ) অদ্ভুত আঁধার এক"
+      ],
+      "correctAnswer": "ঘ) অদ্ভুত আঁধার এক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "শামসুর রাহমান",
+      "chapterName": "শামসুর রাহমান",
+      "period": "আধুনিক যুগ",
+      "subtopic": "উপন্যাস",
+      "literaryWork": "অদ্ভুত আঁধার এক",
+      "examNameYear": "৪৬তম বিসিএস"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

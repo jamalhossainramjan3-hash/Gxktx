@@ -1,0 +1,13 @@
+{
+  "part": 1,
+  "pdfPage": 3,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "",
+  "mcqs": [],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite"
+}

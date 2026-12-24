@@ -1,0 +1,356 @@
+{
+  "part": 2,
+  "pdfPage": 2,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "১৫৮",
+  "heading": "ওরাকল বিসিএস",
+  "answerKeyRaw": "উত্তরপত্র: ৩৩. ক রবীন্দ্ৰনাথ ঠাকুর ৩৪. ঘ আফগানিস্তান ৩৫. ক কাবুলিওয়ালা; উত্তরপত্র: ৩৬. ঘ নষ্টনীড় ৩৭. খ চারুলতা, ৩৮. ঘ নষ্টনীড়, ৩৯. ঘ নষ্টনীড়; উত্তরপত্র: ৪০. খ রবীন্দ্ৰনাথ ঠাকুর ৪১. খ দেনাপাওনা; উত্তরপত্র: ৪২. ক রবীন্দ্ৰনাথ ঠাকুর, ৪৩. ঘ কাবুলিওয়ালা ৪৪. গ ক্ষুধিত পাষাণ, মুকুট ও সুভা ৪৫. গ রবীন্দ্ৰনাথ, ৪৬. খ ল্যাবরেটরি ৪৭. গ রবিবার ৪৮. গ দুরবস্থা ৪৯. ঘ প্রাগৈতিহাসিক, ৫০. ঘ পয়লা নম্বর, ৫১. খ যৌতুকপ্রথা, ৫২. খ চেহারা।",
+  "mcqs": [
+    {
+      "num": "৩৪.",
+      "questionText": "রবীন্দ্রনাথ রচিত ‘কাবুলিওয়ালা’ গল্পে কাবুলিওয়ালার নিজ দেশ কোনটি?",
+      "options": [
+        "ক) তিব্বত",
+        "খ) কাশ্মীর",
+        "গ) উজবেকিস্তান",
+        "ঘ) আফগানিস্তান"
+      ],
+      "correctAnswer": "ঘ) আফগানিস্তান",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "কাবুলিওয়ালা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "কাবুলিওয়ালা",
+      "examNameYear": "স্বাস্থ্য অধিদপ্তর: মেডিকেল টেকনোলজিস্ট-'২০"
+    },
+    {
+      "num": "৩৫.",
+      "questionText": "‘কিন্তু মঙ্গলের আলোকে আমার শুভ উৎসব উজ্জ্বল হইয়া উঠিল’- উদ্ধৃতাংশটি রবি ঠাকুরের কোন গল্প থেকে নেওয়া হয়েছে?",
+      "options": [
+        "ক) কাবুলিওয়ালা",
+        "খ) হৈমন্তী",
+        "গ) জন্মভূমি",
+        "ঘ) করুণাময়ীর করুণা"
+      ],
+      "correctAnswer": "ক) কাবুলিওয়ালা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "কাবুলিওয়ালা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "কাবুলিওয়ালা",
+      "examNameYear": "সহকারী প্রকৌশলী (এলজিইডি)-'২০; সহকারী রক্ষণাবেক্ষণ প্রকৌশলী (স্বাস্থ্য অধিদপ্তর)-'২১"
+    },
+    {
+      "num": "৩৬.",
+      "questionText": "রবীন্দ্রনাথের কোন ছোট গল্পটি উপন্যাসের পর্যায়ে পড়ে?",
+      "options": [
+        "ক) পোস্টমাস্টার",
+        "খ) খোকাবাবুর প্রত্যাবর্তন",
+        "গ) ছুটি",
+        "ঘ) নষ্টনীড়"
+      ],
+      "correctAnswer": "ঘ) নষ্টনীড়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "নষ্টনীড়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "নষ্টনীড়",
+      "examNameYear": "বিভিন্ন মন্ত্রণালয় / বিভাগ / অধিদপ্তরের সহকারী প্রোগ্রামার-'২২"
+    },
+    {
+      "num": "৩৭.",
+      "questionText": "রবীন্দ্রনাথ ঠাকুরের ‘নষ্টনীড়’ গল্পের একটি বিখ্যাত চরিত্র",
+      "options": [
+        "ক) বিনোদিনী",
+        "খ) হৈমন্তী",
+        "গ) আশালাতা",
+        "ঘ) চারুলতা"
+      ],
+      "correctAnswer": "খ) চারুলতা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "নষ্টনীড়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "নষ্টনীড়",
+      "examNameYear": "৪১তম বিসিএস; পরিবার পরিকল্পনা অধিদপ্তর-'২০"
+    },
+    {
+      "num": "৩৮.",
+      "questionText": "‘চারু’ ও ‘অম্ল’ চরিত্রদ্বয় রবীন্দ্রনাথ ঠাকুরের কোন ছোটগল্পের চরিত্র?",
+      "options": [
+        "ক) একরাত্রি",
+        "খ) জীবিত ও মৃত",
+        "গ) সমাপ্তি",
+        "ঘ) নষ্টনীড়"
+      ],
+      "correctAnswer": "ঘ) নষ্টনীড়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "নষ্টনীড়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "নষ্টনীড়",
+      "examNameYear": "৪১তম বিসিএস; অগ্রণী ব্যাংক লি. সিনিয়র অফিসার-'১৩"
+    },
+    {
+      "num": "৩৯.",
+      "questionText": "‘ভূপতি’ রবীন্দ্রনাথের কোন গল্পের চরিত্র?",
+      "options": [
+        "ক) পয়লা নম্বর",
+        "খ) ল্যাবরেটরি",
+        "গ) রবিবার",
+        "ঘ) নষ্টনীড়"
+      ],
+      "correctAnswer": "ঘ) নষ্টনীড়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "নষ্টনীড়",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "নষ্টনীড়",
+      "examNameYear": "বাংলাদেশ পর্যটন করপোরেশন: সহকারী বাণিজ্যিক কর্মকর্তা-'২৫"
+    },
+    {
+      "num": "৪০.",
+      "questionText": "‘দেনাপাওনা’ গল্পটির রচয়িতা কে?",
+      "options": [
+        "ক) শরৎচন্দ্র চট্টোপাধ্যায়",
+        "খ) রবীন্দ্রনাথ ঠাকুর",
+        "গ) প্রমথ চৌধুরী",
+        "ঘ) সৈয়দ মুজতবা আলী"
+      ],
+      "correctAnswer": "খ) রবীন্দ্ৰনাথ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "দেনাপাওনা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "দেনাপাওনা",
+      "examNameYear": "প্রাথমিক সহকারী শিক্ষক (খুলনা)-'০৭"
+    },
+    {
+      "num": "৪১.",
+      "questionText": "‘শাস্ত্রশিক্ষা, নীতিশিক্ষা একেবারে নাই, কাজেই- উক্তিটি কোন গল্পের?",
+      "options": [
+        "ক) বিলাসী",
+        "খ) দেনাপাওনা",
+        "গ) হৈমন্তী",
+        "ঘ) সুভা"
+      ],
+      "correctAnswer": "খ) দেনাপাওনা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "দেনাপাওনা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "দেনাপাওনা",
+      "examNameYear": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (খ ইউনিট): ১৭-১৮"
+    },
+    {
+      "num": "৪২.",
+      "questionText": "‘মুসলমানীর গল্প’ এর রচয়িতা কে?",
+      "options": [
+        "ক) রবীন্দ্ৰনাথ ঠাকুর",
+        "খ) কাজী নজরুল ইসলাম",
+        "গ) ড. মুহম্মদ শহীদুল্লাহ",
+        "ঘ) আলাওল"
+      ],
+      "correctAnswer": "ক) রবীন্দ্ৰনাথ ঠাকুর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "মুসলমানীর গল্প",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "মুসলমানীর গল্প",
+      "examNameYear": "বাংলাদেশ সুপ্রিমকোর্ট (হাইকোর্ট বিভাগ) প্রটোকল অফিসার-'২০"
+    },
+    {
+      "num": "৪৩.",
+      "questionText": "কোন গল্পটিতে মুসলমান চরিত্র আছে?",
+      "options": [
+        "ক) সমাপ্তি",
+        "খ) হৈমন্তী",
+        "গ) কাবুলিওয়ালা",
+        "ঘ) কাবুলিওয়ালা"
+      ],
+      "correctAnswer": "ঘ) কাবুলিওয়ালা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "কাবুলিওয়ালা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "কাবুলিওয়ালা",
+      "examNameYear": "রাজস্ব সহকারী কর্মকর্তা-'১৫"
+    },
+    {
+      "num": "৪৪.",
+      "questionText": "রবীন্দ্রনাথ ঠাকুরের নিম্নোক্ত কোন তিনটি গল্পে মুসলমান চরিত্র আছে?",
+      "options": [
+        "ক) মুকুট, ছুটি ও মুসলমানীর গল্প",
+        "খ) কাবুলিওয়ালা মুসলমানীর গল্প ও ছুটি",
+        "গ) ক্ষুধিত পাষাণ, মুকুট ও সুভা",
+        "ঘ) সমস্যা পূরণ, মুকুট ও সুভা"
+      ],
+      "correctAnswer": "গ) ক্ষুধিত পাষাণ, মুকুট ও সুভা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "ক্ষুধিত পাষাণ, মুকুট ও সুভা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "ক্ষুধিত পাষাণ, মুকুট ও সুভা",
+      "examNameYear": "বাংলাদেশ ব্যাংক অফিসার (ক্যাশ)-'২৩"
+    },
+    {
+      "num": "৪৫.",
+      "questionText": "গল্পগুচ্ছের লেখক কে?",
+      "options": [
+        "ক) সুনীল গঙ্গোপাধ্যায়",
+        "খ) বীরবল",
+        "গ) রবীন্দ্ৰনাথ",
+        "ঘ) সৈয়দ মুজতবা আলী"
+      ],
+      "correctAnswer": "গ) রবীন্দ্ৰনাথ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "গল্পগুচ্ছ",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "গল্পগুচ্ছ",
+      "examNameYear": "সমাজসেবা অফিসার-'০৬; সহকারী অফিসার (কর্মসংস্থান ব্যাংক)-'০১"
+    },
+    {
+      "num": "৪৬.",
+      "questionText": "রবীন্দ্রনাথ রচিত সর্বশেষ ছোটগল্প কোনটি?",
+      "options": [
+        "ক) কঙ্কাল",
+        "খ) ল্যাবরেটরি",
+        "গ) নষ্টনীড়",
+        "ঘ) স্ত্রীর পত্র"
+      ],
+      "correctAnswer": "খ) ল্যাবরেটরি",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "ল্যাবরেটরি",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "ল্যাবরেটরি",
+      "examNameYear": "সুপ্রিমকোর্ট প্রটোকল অফিসার-'২৩"
+    },
+    {
+      "num": "৪৭.",
+      "questionText": "‘অভীক’ রবীন্দ্রনাথের কোন গল্পের নায়ক?",
+      "options": [
+        "ক) নষ্টনীড়",
+        "খ) নামঞ্জুর গল্প",
+        "গ) রবিবার",
+        "ঘ) ল্যাবরেটরি"
+      ],
+      "correctAnswer": "গ) রবিবার",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "রবিবার",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "রবিবার",
+      "examNameYear": "৪৪তম বিসিএস"
+    },
+    {
+      "num": "৪৮.",
+      "questionText": "কোনটি রবীন্দ্রনাথ ঠাকুরের ছোটগল্প নয়?",
+      "options": [
+        "ক) একরাত্রি",
+        "খ) দুরাশা",
+        "গ) দুরবস্থা",
+        "ঘ) মাস্টারমশাই"
+      ],
+      "correctAnswer": "গ) দুরবস্থা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "ছোটগল্প",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "ছোটগল্প",
+      "examNameYear": "রেলওয়ে উপসহকারী প্রকৌশলী-'১৭"
+    },
+    {
+      "num": "৪৯.",
+      "questionText": "নিচের কোনটি রবীন্দ্রনাথের লেখা গল্প নয়?",
+      "options": [
+        "ক) ল্যাবরেটরি",
+        "খ) মুসলমানীর গল্প",
+        "গ) প্রাগৈতিহাসিক",
+        "ঘ) অপরিচিতা"
+      ],
+      "correctAnswer": "ঘ) প্রাগৈতিহাসিক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "গল্প",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "গল্প",
+      "examNameYear": "রূপালী ব্যাংক লি. সিনিয়র অফিসার-'১৬"
+    },
+    {
+      "num": "৫০.",
+      "questionText": "‘অনিলার’ কোন গল্পের নায়িকা?",
+      "options": [
+        "ক) স্ত্রীর পত্র",
+        "খ) বৌঠানি",
+        "গ) নষ্টনীড়",
+        "ঘ) পয়লা নম্বর"
+      ],
+      "correctAnswer": "ঘ) পয়লা নম্বর",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "পয়লা নম্বর",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "পয়লা নম্বর",
+      "examNameYear": "ডাক অধিদপ্তর উপজেলা পোস্টমাস্টার-'২৪"
+    },
+    {
+      "num": "৫১.",
+      "questionText": "রবীন্দ্রনাথের ‘অপরিচিতা’ গল্পের মূল বিষয়বস্তু কী?",
+      "options": [
+        "ক) নারীশিক্ষা",
+        "খ) যৌতুকপ্রথা",
+        "গ) গ্রামসমাজ",
+        "ঘ) কুসংস্কার"
+      ],
+      "correctAnswer": "খ) যৌতুকপ্রথা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "অপরিচিতা",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "অপরিচিতা",
+      "examNameYear": "ডিপিডিসি: কম্পেইন সুপারভাইজার-'২৫"
+    },
+    {
+      "num": "৫২.",
+      "questionText": "মানুষের মধ্যে যাহা অন্তরতম এবং অনির্বচনীয় লেখকের মতে কণ্ঠস্বর যেন তারাই",
+      "options": [
+        "ক) আওয়াজ",
+        "খ) চেহারা",
+        "গ) চক্ষু",
+        "ঘ) হৃদয়"
+      ],
+      "correctAnswer": "খ) চেহারা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "রবীন্দ্রনাথ ঠাকুর",
+      "chapterName": "গল্প",
+      "period": "আধুনিক যুগ",
+      "subtopic": "ছোটগল্প",
+      "literaryWork": "গল্প",
+      "examNameYear": "ঢাকা বিশ্ববিদ্যালয়: বি-ইউনিট-২০২৪-২৫"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

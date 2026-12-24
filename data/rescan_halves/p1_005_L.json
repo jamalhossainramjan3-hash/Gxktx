@@ -1,0 +1,428 @@
+{
+  "part": 1,
+  "pdfPage": 5,
+  "side": "L",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "B",
+  "heading": "বাংলা সাহিত্য",
+  "answerKeyRaw": "১. ক ২. খ ৩. ক ৪. ক ৫. গ ৬. গ ৭. খ ৮. খ ৯. গ ১০. ক ১১. খ ১২. ক ১৩. গ ১৪. খ ১৫. ক ১৬. ঘ ১৭. খ ১৮. গ ১৯. ঘ ২০. গ ২১. ঘ ২২. গ ২৩. খ ২৪. খ ২৫. ঘ",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "কেন্দ্রমের কোন দুটি শাখা এশিয়ার অন্তর্গত?",
+      "options": [
+        "ক) হিস্তিক ও তুখারিক",
+        "খ) তামিল ও দ্রাবিড়",
+        "গ) আর্য ও অনার্য",
+        "ঘ) মাগধী ও গৌড়ী"
+      ],
+      "correctAnswer": "ক) হিস্তিক ও তুখারিক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "৪৩তম বিসিএস"
+    },
+    {
+      "num": "২",
+      "questionText": "ভারতীয় আর্যভাষার নিদর্শন যে গ্রন্থে পাওয়া যায় তার নাম-",
+      "options": [
+        "ক) রামায়ণ",
+        "খ) মহাভারত",
+        "গ) ঋগ্বেদ",
+        "ঘ) চর্যাপদ"
+      ],
+      "correctAnswer": "খ) মহাভারত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের অধীন মহিলা বিষয়ক কর্মকর্তা-'১৮"
+    },
+    {
+      "num": "৩",
+      "questionText": "ভারতীয় উপমহাদেশে আঞ্চলিক ভাষাগুলোর আদিম উৎস কী?",
+      "options": [
+        "ক) মূল আর্যভাষা",
+        "খ) বৈদিক ভাষা",
+        "গ) অনার্য ভাষা",
+        "ঘ) সংস্কৃত ভাষা"
+      ],
+      "correctAnswer": "ক) মূল আর্যভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "পররাষ্ট্র মন্ত্রণালয়ের ব্যক্তিগত কর্মকর্তা-'০৬"
+    },
+    {
+      "num": "৪",
+      "questionText": "বাংলা ভাষার আদি উৎস কী?",
+      "options": [
+        "ক) সংস্কৃত ভাষা",
+        "খ) পালি ভাষা",
+        "গ) প্রাকৃত ভাষা",
+        "ঘ) ইন্দো-ইউরোপীয় ভাষা"
+      ],
+      "correctAnswer": "ক) সংস্কৃত ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বাংলাদেশ সরকারি কর্ম কমিশন (BPSC) সিনিয়র স্টাফ নার্স-'২০"
+    },
+    {
+      "num": "৫",
+      "questionText": "বেদ-এর ভাষাকে কী বলা হয়?",
+      "options": [
+        "ক) দেশি ভাষা",
+        "খ) বৈদিক ভাষা",
+        "গ) বেদী ভাষা",
+        "ঘ) ভোজপুরী ভাষা"
+      ],
+      "correctAnswer": "গ) বৈদিক ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "পরিবার কল্যাণ পরিদর্শিকা-'১৩"
+    },
+    {
+      "num": "৬",
+      "questionText": "বাংলা ভাষার মূল উৎস-",
+      "options": [
+        "ক) বৈদিক ভাষা",
+        "খ) অনার্য ভাষা",
+        "গ) ইন্দো-ইউরোপীয় ভাষা",
+        "ঘ) কাবাদি ভাষা"
+      ],
+      "correctAnswer": "গ) ইন্দো-ইউরোপীয় ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "পরিবার পরিকল্পনা অধিদপ্তরের মেডিকেল টেকনোলজিস্ট (ল্যাব)-'২৩"
+    },
+    {
+      "num": "৭",
+      "questionText": "বাংলা ভাষার উৎপত্তি হয়েছে যেখান থেকে-",
+      "options": [
+        "ক) দ্রাবিড়",
+        "খ) ইউরালীয়া",
+        "গ) ইন্দো-ইউরোপীয়",
+        "ঘ) সেমেটিক"
+      ],
+      "correctAnswer": "খ) বৈদিক ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সহকারী পরিবার পরিকল্পনা-'১২; ৭ম বেসরকারি শিক্ষক নিবন্ধন-'১১"
+    },
+    {
+      "num": "৮",
+      "questionText": "বাংলা ভাষার পূর্ব স্তরের নাম কী?",
+      "options": [
+        "ক) প্রত্ন-বাংলা",
+        "খ) প্রাকৃত",
+        "গ) প্রাকৃত-উড়িয়া",
+        "ঘ) বৈদিক ভাষা"
+      ],
+      "correctAnswer": "খ) বৈদিক ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "খাদ্য পরিদপ্তর/উপ-খাদ্য পরিদর্শক-'১১"
+    },
+    {
+      "num": "৯",
+      "questionText": "প্রাকৃত শব্দের অর্থ-",
+      "options": [
+        "ক) প্রাকৃত",
+        "খ) যথার্থ",
+        "গ) যা করা হয়েছে",
+        "ঘ) স্বাভাবিক"
+      ],
+      "correctAnswer": "গ) ইন্দো-ইউরোপীয় ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বিমান বাংলাদেশ এয়ারলাইন্স লি. এডমিন অ্যাসিস্ট্যান্ট-'২০"
+    },
+    {
+      "num": "১০",
+      "questionText": "বাংলা ভাষার উদ্ভব হয়েছে নিম্নোক্ত একটি ভাষা থেকে-",
+      "options": [
+        "ক) সংস্কৃত",
+        "খ) পালি",
+        "গ) প্রাকৃত",
+        "ঘ) অপভ্রংশ"
+      ],
+      "correctAnswer": "ক) প্রাকৃত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "১৭তম বিসিএস; খাদ্য মন্ত্রণালয়ের রক্ষাবেক্ষণ কর্মকর্তা/উপসহকারী প্রকৌশলী-'২২"
+    },
+    {
+      "num": "১১",
+      "questionText": "বাংলা ভাষার জন্য মাগধী প্রাকৃত থেকে - এ মতের প্রবক্তা কে?",
+      "options": [
+        "ক) জর্জ গ্রিয়ার্সন",
+        "খ) ড. শহীদুল্লাহ",
+        "গ) সুকুমার সেন",
+        "ঘ) সুনীতিকুমার চট্টোপাধ্যায়"
+      ],
+      "correctAnswer": "১১. খ) স্বাভাবিক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বেসরকারি প্রভাষক নিবন্ধন-'১৩"
+    },
+    {
+      "num": "১২",
+      "questionText": "ড. মুহম্মদ শহীদুল্লাহর মতে বাংলা ভাষার উৎপত্তি কোন প্রাকৃত স্তর থেকে?",
+      "options": [
+        "ক) গৌড়ীয় অপভ্রংশ",
+        "খ) মাগধী অপভ্রংশ",
+        "গ) গৌড় অপভ্রংশ",
+        "ঘ) প্রাচীন অবহট্ট"
+      ],
+      "correctAnswer": "১২. ক) প্রাকৃত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বাংলাদেশ রেলওয়ে-এর সহকারী স্টেশন মাস্টার-'২২"
+    },
+    {
+      "num": "১৩",
+      "questionText": "গৌড়ী প্রাকৃত বলতে বোঝায়",
+      "options": [
+        "ক) গৌড় অঞ্চলের মুখের ভাষা",
+        "খ) গৌড় সাহিত্যের স্বাভাবিক রীতি",
+        "গ) গৌড় ভাষার লিখিত নমুনা",
+        "ঘ) গৌড় ভাষার বিকৃত উচ্চারণ"
+      ],
+      "correctAnswer": "১৩. গ) সুনীতিকুমার চট্টোপাধ্যায়",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "৪৭তম বিসিএস"
+    },
+    {
+      "num": "১৪",
+      "questionText": "কোন ভাষা থেকে বাংলা ভাষার জন্ম হয়েছে?",
+      "options": [
+        "ক) অসমীয়া",
+        "খ) সংস্কৃত",
+        "গ) কেন্তুম",
+        "ঘ) বঙ্গ-কামরূপী"
+      ],
+      "correctAnswer": "১৪. খ) গৌড় অপভ্রংশ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সমম্বিত ৮টি ব্যাংক ও ১টি আর্থিক প্রতিষ্ঠান: সিনিয়র অফিসার-'২৫; যুব উন্নয়ন অধিদপ্তর ক্যাশিয়ার-'২২"
+    },
+    {
+      "num": "১৫",
+      "questionText": "বাংলার আদি জনগোষ্ঠীর ভাষা কী?",
+      "options": [
+        "ক) সংস্কৃত",
+        "খ) বাংলা",
+        "গ) অষ্ট্রিক",
+        "ঘ) হিন্দি"
+      ],
+      "correctAnswer": "১৫. ক) গৌড় অঞ্চলের মুখের ভাষা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সহকারী পরিবার পরিকল্পনা অফিসার-'১৮"
+    },
+    {
+      "num": "১৬",
+      "questionText": "ড. মুহম্মদ শহীদুল্লাহর মতে, বাংলা ভাষার উৎপত্তি কবে?",
+      "options": [
+        "ক) সপ্তম শতাব্দীতে",
+        "খ) অষ্টম শতাব্দীতে",
+        "গ) নবম শতাব্দীতে",
+        "ঘ) ষষ্ঠ শতাব্দীতে"
+      ],
+      "correctAnswer": "১৬. ঘ) বঙ্গ-কামরূপী",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "ডিপ্লোম্যাটিক শিক্ষা রায়ো: অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক-'২১"
+    },
+    {
+      "num": "১৭",
+      "questionText": "বাংলা ভাষার আদি স্তরের স্থিতিকাল কোনটি?",
+      "options": [
+        "ক) নবম থেকে ত্রয়োদশ",
+        "খ) দশম থেকে চতুর্দশ",
+        "গ) একাদশ থেকে পঞ্চদশ",
+        "ঘ) সপ্তম থেকে দশম"
+      ],
+      "correctAnswer": "১৭. খ) বাংলা",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "১৪তম বিসিএস"
+    },
+    {
+      "num": "১৮",
+      "questionText": "বাংলা ভাষা ও সাহিত্য কার কাছে প্রত্যক্ষভাবে ঋণী?",
+      "options": [
+        "ক) পালি",
+        "খ) অপভ্রংশ",
+        "গ) অবহট্ট",
+        "ঘ) সংস্কৃত"
+      ],
+      "correctAnswer": "১৮. গ) অষ্ট্রিক",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সহকারী আবহাওয়াবিদ-'০৪"
+    },
+    {
+      "num": "১৯",
+      "questionText": "'অপভ্রংশ' কথাটির অর্থ-",
+      "options": [
+        "ক) উন্নত",
+        "খ) বিবৃত",
+        "গ) সাধারণ",
+        "ঘ) বিকৃত"
+      ],
+      "correctAnswer": "১৯. খ) অষ্টম শতাব্দীতে",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "পরিবার পরিকল্পনা পরিদর্শিকা-'১৩"
+    },
+    {
+      "num": "২০",
+      "questionText": "নিচের কোনটি সহোদর ভাষাগোষ্ঠী?",
+      "options": [
+        "ক) বাংলা ও উর্দু",
+        "খ) বাংলা ও হিন্দি",
+        "গ) বাংলা ও অসমিয়া",
+        "ঘ) বাংলা ও সংস্কৃত"
+      ],
+      "correctAnswer": "২০. ঘ) দশম থেকে চতুর্দশ",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "সমাজ সংগঠক (সমাজসেবা অধিদপ্তর)-'০৫"
+    },
+    {
+      "num": "২১",
+      "questionText": "বাংলা চলিত ভাষার জন্ম কোন অঞ্চলকে ভিত্তি করে?",
+      "options": [
+        "ক) মৈথিলী",
+        "খ) নদীয়া",
+        "গ) ঢাকা",
+        "ঘ) কলকাতা"
+      ],
+      "correctAnswer": "২১. গ) অবহট্ট",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বিসিআইসি: Assistant Manager-'২৫"
+    },
+    {
+      "num": "২২",
+      "questionText": "দ্রাবিড় ভাষার অনেক শব্দ এখনও বাংলায় প্রচলিত আছে। এদের মধ্যে একটি হলো-",
+      "options": [
+        "ক) গঙ্গা",
+        "খ) ঝিঙ্গা",
+        "গ) খোকাখুকি",
+        "ঘ) ডাঙ্গা"
+      ],
+      "correctAnswer": "২২. ঘ) বিকৃত",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "Exam Name/Year Not Provided"
+    },
+    {
+      "num": "২৩",
+      "questionText": "বাংলা শব্দের উৎপত্তি সম্পর্কে কোন গ্রন্থে উল্লেখ আছে?",
+      "options": [
+        "ক) আকবরনামা",
+        "খ) তুজুক-ই আকবরী",
+        "গ) আকবর-ই তুজুক",
+        "ঘ) আইন-ই আকবরী"
+      ],
+      "correctAnswer": "২৩. খ) বাংলা ও অসমিয়া",
+      "originalExplanation": "Explanation not available",
+      "writerName": "",
+      "chapterName": "ওরাকল বিসিএস",
+      "period": "প্রাচীন যুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "",
+      "examNameYear": "বিসিআইসি: Assistant Manager-'২৫"
+    }
+  ],
+  "written": [],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

@@ -1,0 +1,133 @@
+{
+  "part": 1,
+  "pdfPage": 18,
+  "side": "R",
+  "isUpsideDown": false,
+  "neededRotateCW": 0,
+  "printedPage": "৩৩",
+  "heading": "চণ্ডীদাস / দ্বিজ চণ্ডীদাস",
+  "answerKeyRaw": "উত্তরপত্র: ১. চণ্ডীদাস, ২. ৫ জন, ৩. চণ্ডীদাস, ৪. ৫ চণ্ডীদাস, ৫. চণ্ডীদাস, ৬. দ্বিজ চণ্ডীদাস, ৭. চণ্ডীদাস",
+  "mcqs": [
+    {
+      "num": "১",
+      "questionText": "বাংলা ভাষার প্রবাদপ্রতিম কবি কে?",
+      "options": [
+        "ক) চণ্ডীদাস",
+        "খ) বিদ্যাপতি",
+        "গ) জ্ঞানদাস"
+      ],
+      "correctAnswer": "ক) চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "জীবনী",
+      "literaryWork": "চণ্ডীদাস",
+      "examNameYear": "২২তম বিসিএস"
+    },
+    {
+      "num": "৫",
+      "questionText": "চণ্ডীদাস সমস্যা কী?",
+      "options": [
+        "ক) চণ্ডীদাস",
+        "খ) বিদ্যাপতি",
+        "গ) জ্ঞানদাস",
+        "ঘ) গোবিন্দদাস"
+      ],
+      "correctAnswer": "ক) চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চণ্ডীদাস",
+      "examNameYear": "১৪তম বিসিএস"
+    },
+    {
+      "num": "৬",
+      "questionText": "'আমার ভণিতায় আছে আমারই ইচ্ছা / সব চণ্ডীদাস ভনিতা দিয়া / সব চণ্ডীদাস ভনিতা দিয়া / আমার ভণিতায় আছে আমারই ইচ্ছা' - কার লেখা?",
+      "options": [
+        "ক) চণ্ডীদাস",
+        "খ) বিদ্যাপতি",
+        "গ) জ্ঞানদাস",
+        "ঘ) গোবিন্দদাস"
+      ],
+      "correctAnswer": "গ) জ্ঞানদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "জ্ঞানদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চণ্ডীদাস",
+      "examNameYear": "৪৭তম বিসিএস"
+    },
+    {
+      "num": "৭",
+      "questionText": "যেই জন চণ্ডীদাস নাম- ভনিতার রচয়িতা কে?",
+      "options": [
+        "ক) মুকুন্দ দাস",
+        "খ) বৃন্দাবন দাস",
+        "গ) চণ্ডীদাস",
+        "ঘ) গোবিন্দ দাস"
+      ],
+      "correctAnswer": "খ) বৃন্দাবন দাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "বৃন্দাবন দাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "সাহিত্যকর্ম",
+      "literaryWork": "চণ্ডীদাস",
+      "examNameYear": "প্রাথমিক"
+    },
+    {
+      "num": "৮",
+      "questionText": "সবার উপরে মানুষ সত্য তাহার উপরে নাই- কার উক্তি?",
+      "options": [
+        "ক) চণ্ডীদাস",
+        "খ) বিদ্যাপতি",
+        "গ) বিদ্যাসাগর",
+        "ঘ) রামকৃষ্ণ পরমহংস"
+      ],
+      "correctAnswer": "ক) চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "চণ্ডীদাস",
+      "examNameYear": "৩৪তম বিসিএস; ৪৬তম বিসিএস; ৪৪তম বিসিএস; ৪৩তম বিসিএস; ৩৮তম বিসিএস; ৩৭তম বিসিএস; ২৯তম বিসিএস; ২৮তম বিসিএস; ২৭তম বিসিএস; ২৫তম বিসিএস; ২০তম বিসিএস"
+    },
+    {
+      "num": "৯",
+      "questionText": "'সবার উপরে মানুষ সত্য তাহার উপরে নাই' - কার লেখা?",
+      "options": [
+        "ক) দ্বিজ চণ্ডীদাস",
+        "খ) বড় চণ্ডীদাস",
+        "গ) নীল চণ্ডীদাস",
+        "ঘ) লালন ফকির"
+      ],
+      "correctAnswer": "ক) দ্বিজ চণ্ডীদাস",
+      "originalExplanation": "Explanation not available",
+      "writerName": "দ্বিজ চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "রচনা ও উক্তি",
+      "literaryWork": "চণ্ডীদাস",
+      "examNameYear": "১৫তম বিসিএস"
+    }
+  ],
+  "written": [
+    {
+      "num": "২",
+      "questionText": "আরশয় মহীকয় মঠে রয়তু চণ্ডীদাস নাম কওহ কবি বিরচন?",
+      "printedAnswer": "৯৪তম লিখিত",
+      "writerName": "চণ্ডীদাস",
+      "chapterName": "চণ্ডীদাস",
+      "period": "মধ্যযুগ",
+      "subtopic": "গুরুত্বপূর্ণ তথ্য",
+      "literaryWork": "চণ্ডীদাস",
+      "examNameYear": "৯৪তম লিখিত"
+    }
+  ],
+  "_model": "gemini-3.1-flash-lite-preview"
+}

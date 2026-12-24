@@ -1,0 +1,2656 @@
+{
+  "p1_3": {
+    "part": 1,
+    "pdfPage": 3,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "প্রাচীন যুগ: বাঙালি জাতির উদ্ভব",
+    "printedPages": "",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_003_L.jpg",
+      "/tmp/rescan_splits_p1/page_003_R.jpg"
+    ]
+  },
+  "p1_1": {
+    "part": 1,
+    "pdfPage": 1,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": false,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": true,
+    "heading": "সূচিপত্র - বাংলা সাহিত্য",
+    "printedPages": "",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_001_L.jpg",
+      "/tmp/rescan_splits_p1/page_001_R.jpg"
+    ]
+  },
+  "p1_2": {
+    "part": 1,
+    "pdfPage": 2,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": false,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": true,
+    "heading": "রবীন্দ্রনাথ ঠাকুর জীবন ও সাহিত্যকর্ম",
+    "printedPages": "১৯৪-৩৩১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_002_L.jpg",
+      "/tmp/rescan_splits_p1/page_002_R.jpg"
+    ]
+  },
+  "p1_5": {
+    "part": 1,
+    "pdfPage": 5,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা লিপির উদ্ভব",
+    "printedPages": "৮-৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_005_L.jpg",
+      "/tmp/rescan_splits_p1/page_005_R.jpg"
+    ]
+  },
+  "p1_6": {
+    "part": 1,
+    "pdfPage": 6,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্যের যুগবিভাগ",
+    "printedPages": "৩-৪",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_006_L.jpg",
+      "/tmp/rescan_splits_p1/page_006_R.jpg"
+    ]
+  },
+  "p1_4": {
+    "part": 1,
+    "pdfPage": 4,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা ভাষার উদ্ভব",
+    "printedPages": "১৮১-১৮২",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_004_L.jpg",
+      "/tmp/rescan_splits_p1/page_004_R.jpg"
+    ]
+  },
+  "p1_7": {
+    "part": 1,
+    "pdfPage": 7,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": false,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": true,
+    "heading": "চর্যাপদ",
+    "printedPages": "৮-৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_007_L.jpg",
+      "/tmp/rescan_splits_p1/page_007_R.jpg"
+    ]
+  },
+  "p1_10": {
+    "part": 1,
+    "pdfPage": 10,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 270,
+    "hasMcq": false,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "ক্ষেত্র ৪ঃ নব পদ্যের প্রস্তুতি অংশ",
+    "printedPages": "২৪-২৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_010_L.jpg",
+      "/tmp/rescan_splits_p1/page_010_R.jpg"
+    ]
+  },
+  "p1_8": {
+    "part": 1,
+    "pdfPage": 8,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৯-৩০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_008_upright.jpg"
+    ]
+  },
+  "p1_9": {
+    "part": 1,
+    "pdfPage": 9,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "চর্যাপদ",
+    "printedPages": "১৪-১৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_009_upright.jpg"
+    ]
+  },
+  "p1_11": {
+    "part": 1,
+    "pdfPage": 11,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "৩৮-৩৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_011_upright.jpg"
+    ]
+  },
+  "p1_14": {
+    "part": 1,
+    "pdfPage": 14,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 270,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "শ্রীকৃষ্ণকীর্তন কাব্য",
+    "printedPages": "২২-২৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_014_L.jpg",
+      "/tmp/rescan_splits_p1/page_014_R.jpg"
+    ]
+  },
+  "p1_12": {
+    "part": 1,
+    "pdfPage": 12,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মধ্যযুগের বাংলা সাহিত্য",
+    "printedPages": "২৬-২৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_012_L.jpg",
+      "/tmp/rescan_splits_p1/page_012_R.jpg"
+    ]
+  },
+  "p1_13": {
+    "part": 1,
+    "pdfPage": 13,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা ও অদ্য কাব্য রচনা",
+    "printedPages": "২০-২১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_013_upright.jpg"
+    ]
+  },
+  "p1_16": {
+    "part": 1,
+    "pdfPage": 16,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "সৈয়দ শামসুল হক",
+    "printedPages": "২৬-২৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_016_L.jpg",
+      "/tmp/rescan_splits_p1/page_016_R.jpg"
+    ]
+  },
+  "p1_15": {
+    "part": 1,
+    "pdfPage": 15,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 270,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "শ্রীকৃষ্ণকীর্তন কাব্যের বিশেষত্ব",
+    "printedPages": "২৫-২৬",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_015_L.jpg",
+      "/tmp/rescan_splits_p1/page_015_R.jpg"
+    ]
+  },
+  "p1_17": {
+    "part": 1,
+    "pdfPage": 17,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 270,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বিদ্যাসাগর (১৮২০/১৮১০ - ১৮৯১ খ্রি.)",
+    "printedPages": "১৮-১৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_017_L.jpg",
+      "/tmp/rescan_splits_p1/page_017_R.jpg"
+    ]
+  },
+  "p1_18": {
+    "part": 1,
+    "pdfPage": 18,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় / মাইকেল মধুসূদন দত্ত",
+    "printedPages": "২৯-৩০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_018_L.jpg",
+      "/tmp/rescan_splits_p1/page_018_R.jpg"
+    ]
+  },
+  "p1_20": {
+    "part": 1,
+    "pdfPage": 20,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "অষ্টম পরিচ্ছেদ",
+    "printedPages": "৩৪-৩৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_020_upright.jpg"
+    ]
+  },
+  "p1_19": {
+    "part": 1,
+    "pdfPage": 19,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মদনমোহন তর্কালঙ্কার",
+    "printedPages": "৩২-৩৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_019_upright.jpg"
+    ]
+  },
+  "p1_21": {
+    "part": 1,
+    "pdfPage": 21,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য - প্রমথ চৌধুরী ও অন্যান্য",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_021_upright.jpg"
+    ]
+  },
+  "p1_22": {
+    "part": 1,
+    "pdfPage": 22,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "অন্নদামঙ্গল কাব্য / ভারতচন্দ্র রায়গুণাকর",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_022_L.jpg",
+      "/tmp/rescan_splits_p1/page_022_R.jpg"
+    ]
+  },
+  "p1_23": {
+    "part": 1,
+    "pdfPage": 23,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কালিকামঙ্গল কাব্য ও জীবনী সাহিত্য",
+    "printedPages": "৮২-৮৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_023_L.jpg",
+      "/tmp/rescan_splits_p1/page_023_R.jpg"
+    ]
+  },
+  "p1_25": {
+    "part": 1,
+    "pdfPage": 25,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মহাকাব্য",
+    "printedPages": "৬৪-৬৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_025_L.jpg",
+      "/tmp/rescan_splits_p1/page_025_R.jpg"
+    ]
+  },
+  "p1_24": {
+    "part": 1,
+    "pdfPage": 24,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মধ্যযুগ ও অনুবাদ সাহিত্য",
+    "printedPages": "১৩৩-১৩৪",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_024_L.jpg",
+      "/tmp/rescan_splits_p1/page_024_R.jpg"
+    ]
+  },
+  "p1_26": {
+    "part": 1,
+    "pdfPage": 26,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মধ্যযুগ",
+    "printedPages": "৮৬-৮৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_026_L.jpg",
+      "/tmp/rescan_splits_p1/page_026_R.jpg"
+    ]
+  },
+  "p1_27": {
+    "part": 1,
+    "pdfPage": 27,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "মধ্যযুগ",
+    "printedPages": "১২৪-১২৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_027_L.jpg",
+      "/tmp/rescan_splits_p1/page_027_R.jpg"
+    ]
+  },
+  "p1_28": {
+    "part": 1,
+    "pdfPage": 28,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মধ্যযুগ",
+    "printedPages": "৫০-৫১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_028_L.jpg",
+      "/tmp/rescan_splits_p1/page_028_R.jpg"
+    ]
+  },
+  "p1_29": {
+    "part": 1,
+    "pdfPage": 29,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রোসাঙ্গ রাজসভায় বাংলা সাহিত্য",
+    "printedPages": "২৯-৩০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_029_L.jpg",
+      "/tmp/rescan_splits_p1/page_029_R.jpg"
+    ]
+  },
+  "p1_30": {
+    "part": 1,
+    "pdfPage": 30,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "সৈয়দ আলাওল",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_030_L.jpg",
+      "/tmp/rescan_splits_p1/page_030_R.jpg"
+    ]
+  },
+  "p1_31": {
+    "part": 1,
+    "pdfPage": 31,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মধ্যযুগ",
+    "printedPages": "১৬০-১৬১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_031_L.jpg",
+      "/tmp/rescan_splits_p1/page_031_R.jpg"
+    ]
+  },
+  "p1_32": {
+    "part": 1,
+    "pdfPage": 32,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "শাক পদাবলি ও মসিয়া সাহিত্য",
+    "printedPages": "",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_032_L.jpg",
+      "/tmp/rescan_splits_p1/page_032_R.jpg"
+    ]
+  },
+  "p1_33": {
+    "part": 1,
+    "pdfPage": 33,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "লোকসাহিত্য ও গীতিগা",
+    "printedPages": "৬০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_033_L.jpg",
+      "/tmp/rescan_splits_p1/page_033_R.jpg"
+    ]
+  },
+  "p1_34": {
+    "part": 1,
+    "pdfPage": 34,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "মৈমনসিংহ গীতিকা",
+    "printedPages": "৩২-৩৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_034_L.jpg",
+      "/tmp/rescan_splits_p1/page_034_R.jpg"
+    ]
+  },
+  "p1_36": {
+    "part": 1,
+    "pdfPage": 36,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "লালন শাহ ও শাহ আব্দুল করিম",
+    "printedPages": "৬৬-৬৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_036_L.jpg",
+      "/tmp/rescan_splits_p1/page_036_R.jpg"
+    ]
+  },
+  "p1_35": {
+    "part": 1,
+    "pdfPage": 35,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "উপেন্দ্রকিশোর রায় চৌধুরী ও লোক গান",
+    "printedPages": "১০-১১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_035_L.jpg",
+      "/tmp/rescan_splits_p1/page_035_R.jpg"
+    ]
+  },
+  "p1_38": {
+    "part": 1,
+    "pdfPage": 38,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কবিগান ও শায়ের",
+    "printedPages": "৭৯-৮০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_038_L.jpg",
+      "/tmp/rescan_splits_p1/page_038_R.jpg"
+    ]
+  },
+  "p1_37": {
+    "part": 1,
+    "pdfPage": 37,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "প্রাচীন ও মধ্যযুগের সাহিত্য",
+    "printedPages": "১৬০-১৬১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_037_L.jpg",
+      "/tmp/rescan_splits_p1/page_037_R.jpg"
+    ]
+  },
+  "p1_39": {
+    "part": 1,
+    "pdfPage": 39,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "ঈশ্বরচন্দ্র গুপ্ত",
+    "printedPages": "৭২-৭৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_039_L.jpg",
+      "/tmp/rescan_splits_p1/page_039_R.jpg"
+    ]
+  },
+  "p1_40": {
+    "part": 1,
+    "pdfPage": 40,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "আধুনিক যুগ (১৮০০-বর্তমান)",
+    "printedPages": "৭৪-৭৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_040_L.jpg",
+      "/tmp/rescan_splits_p1/page_040_R.jpg"
+    ]
+  },
+  "p1_41": {
+    "part": 1,
+    "pdfPage": 41,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৬২-২৬৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_041_L.jpg",
+      "/tmp/rescan_splits_p1/page_041_R.jpg"
+    ]
+  },
+  "p1_43": {
+    "part": 1,
+    "pdfPage": 43,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মৃত্যুঞ্জয় বিদ্যালঙ্কার, রামরাম বসু, উইলিয়াম কেরি",
+    "printedPages": "",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_043_L.jpg",
+      "/tmp/rescan_splits_p1/page_043_R.jpg"
+    ]
+  },
+  "p1_42": {
+    "part": 1,
+    "pdfPage": 42,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "ফোর্ট উইলিয়াম কলেজ",
+    "printedPages": "১৩৪-১৩৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_042_L.jpg",
+      "/tmp/rescan_splits_p1/page_042_R.jpg"
+    ]
+  },
+  "p1_44": {
+    "part": 1,
+    "pdfPage": 44,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "সমসাময়িক পত্রপত্রিকা ও ইয়াং বেঙ্গল",
+    "printedPages": "৮২-৮৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_044_L.jpg",
+      "/tmp/rescan_splits_p1/page_044_R.jpg"
+    ]
+  },
+  "p1_45": {
+    "part": 1,
+    "pdfPage": 45,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রাজা রামমোহন রায় ও ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "printedPages": "৭১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_045_L.jpg",
+      "/tmp/rescan_splits_p1/page_045_R.jpg"
+    ]
+  },
+  "p1_46": {
+    "part": 1,
+    "pdfPage": 46,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "printedPages": "৩৪৮-৩৪৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_046_L.jpg",
+      "/tmp/rescan_splits_p1/page_046_R.jpg"
+    ]
+  },
+  "p1_47": {
+    "part": 1,
+    "pdfPage": 47,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্যে বিদ্যাসাগর ও অন্যান্য",
+    "printedPages": "NULL",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_047_L.jpg",
+      "/tmp/rescan_splits_p1/page_047_R.jpg"
+    ]
+  },
+  "p1_48": {
+    "part": 1,
+    "pdfPage": 48,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্র পূর্ববর্তী সাহিত্য",
+    "printedPages": "১০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_048_L.jpg",
+      "/tmp/rescan_splits_p1/page_048_R.jpg"
+    ]
+  },
+  "p1_49": {
+    "part": 1,
+    "pdfPage": 49,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "৩২২-৩২৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_049_L.jpg",
+      "/tmp/rescan_splits_p1/page_049_R.jpg"
+    ]
+  },
+  "p1_50": {
+    "part": 1,
+    "pdfPage": 50,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "প্যারিচাঁদ মিত্র ও হুতোম প্যাঁচার নকশা",
+    "printedPages": "৩৪-৩৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_050_L.jpg",
+      "/tmp/rescan_splits_p1/page_050_R.jpg"
+    ]
+  },
+  "p1_51": {
+    "part": 1,
+    "pdfPage": 51,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বঙ্কিমের সাহিত্যকর্ম",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_051_L.jpg",
+      "/tmp/rescan_splits_p1/page_051_R.jpg"
+    ]
+  },
+  "p1_52": {
+    "part": 1,
+    "pdfPage": 52,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বঙ্কিমচন্দ্র",
+    "printedPages": "২০৬-২০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_052_L.jpg",
+      "/tmp/rescan_splits_p1/page_052_R.jpg"
+    ]
+  },
+  "p1_53": {
+    "part": 1,
+    "pdfPage": 53,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+    "printedPages": "৩০০-৩০১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_053_L.jpg",
+      "/tmp/rescan_splits_p1/page_053_R.jpg"
+    ]
+  },
+  "p1_54": {
+    "part": 1,
+    "pdfPage": 54,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মীর মশাররফ হোসেন",
+    "printedPages": "৩০২-৩০৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_054_L.jpg",
+      "/tmp/rescan_splits_p1/page_054_R.jpg"
+    ]
+  },
+  "p1_55": {
+    "part": 1,
+    "pdfPage": 55,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মীর মশাররফ হোসেন",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_055_L.jpg",
+      "/tmp/rescan_splits_p1/page_055_R.jpg"
+    ]
+  },
+  "p1_56": {
+    "part": 1,
+    "pdfPage": 56,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্র পূর্ববর্তী কবিতা",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_056_L.jpg",
+      "/tmp/rescan_splits_p1/page_056_R.jpg"
+    ]
+  },
+  "p1_57": {
+    "part": 1,
+    "pdfPage": 57,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কায়কোবাদ",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_057_L.jpg",
+      "/tmp/rescan_splits_p1/page_057_R.jpg"
+    ]
+  },
+  "p1_58": {
+    "part": 1,
+    "pdfPage": 58,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৯০-২৯১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_058_L.jpg",
+      "/tmp/rescan_splits_p1/page_058_R.jpg"
+    ]
+  },
+  "p1_59": {
+    "part": 1,
+    "pdfPage": 59,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কালীপ্রসন্ন ঘোষ, দ্বিজেন্দ্রলাল রায় ও রবীন্দ্র পূর্ববর্তী নাটক",
+    "printedPages": "১৯২-১৯৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_059_L.jpg",
+      "/tmp/rescan_splits_p1/page_059_R.jpg"
+    ]
+  },
+  "p1_60": {
+    "part": 1,
+    "pdfPage": 60,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা নাটক",
+    "printedPages": "৩১৮-৩১৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_060_L.jpg",
+      "/tmp/rescan_splits_p1/page_060_R.jpg"
+    ]
+  },
+  "p1_61": {
+    "part": 1,
+    "pdfPage": 61,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "নীলদর্পণ",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_061_L.jpg",
+      "/tmp/rescan_splits_p1/page_061_R.jpg"
+    ]
+  },
+  "p1_62": {
+    "part": 1,
+    "pdfPage": 62,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মাইকেল মধুসূদন দত্ত",
+    "printedPages": "২১৮-২১৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_062_L.jpg",
+      "/tmp/rescan_splits_p1/page_062_R.jpg"
+    ]
+  },
+  "p1_63": {
+    "part": 1,
+    "pdfPage": 63,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মাইকেল মধুসূদন দত্ত",
+    "printedPages": "১২০-১২১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_063_L.jpg",
+      "/tmp/rescan_splits_p1/page_063_R.jpg"
+    ]
+  },
+  "p1_64": {
+    "part": 1,
+    "pdfPage": 64,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "মাইকেল মধুসূদন দত্ত",
+    "printedPages": "১২২-১২৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_064_L.jpg",
+      "/tmp/rescan_splits_p1/page_064_R.jpg"
+    ]
+  },
+  "p1_65": {
+    "part": 1,
+    "pdfPage": 65,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মাইকেল মধুসূদন দত্ত",
+    "printedPages": "১২৪-১২৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_065_L.jpg",
+      "/tmp/rescan_splits_p1/page_065_R.jpg"
+    ]
+  },
+  "p1_66": {
+    "part": 1,
+    "pdfPage": 66,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২২৬-২২৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_066_L.jpg",
+      "/tmp/rescan_splits_p1/page_066_R.jpg"
+    ]
+  },
+  "p1_67": {
+    "part": 1,
+    "pdfPage": 67,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুরের জীবন ও সাহিত্যকর্ম",
+    "printedPages": "২৯২-২৯৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_067_L.jpg",
+      "/tmp/rescan_splits_p1/page_067_R.jpg"
+    ]
+  },
+  "p1_68": {
+    "part": 1,
+    "pdfPage": 68,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_068_L.jpg",
+      "/tmp/rescan_splits_p1/page_068_R.jpg"
+    ]
+  },
+  "p1_69": {
+    "part": 1,
+    "pdfPage": 69,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ",
+    "printedPages": "৩০৫-৩০৬",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_069_L.jpg",
+      "/tmp/rescan_splits_p1/page_069_R.jpg"
+    ]
+  },
+  "p1_70": {
+    "part": 1,
+    "pdfPage": 70,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": false,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথের কাব্যগ্রন্থ ও কবিতা",
+    "printedPages": "৩০৮-৩০৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_070_L.jpg",
+      "/tmp/rescan_splits_p1/page_070_R.jpg"
+    ]
+  },
+  "p1_71": {
+    "part": 1,
+    "pdfPage": 71,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_071_L.jpg",
+      "/tmp/rescan_splits_p1/page_071_R.jpg"
+    ]
+  },
+  "p1_72": {
+    "part": 1,
+    "pdfPage": 72,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_072_L.jpg",
+      "/tmp/rescan_splits_p1/page_072_R.jpg"
+    ]
+  },
+  "p1_73": {
+    "part": 1,
+    "pdfPage": 73,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "printedPages": "১৩৮-১৩৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_073_L.jpg",
+      "/tmp/rescan_splits_p1/page_073_R.jpg"
+    ]
+  },
+  "p1_74": {
+    "part": 1,
+    "pdfPage": 74,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_074_L.jpg",
+      "/tmp/rescan_splits_p1/page_074_R.jpg"
+    ]
+  },
+  "p1_75": {
+    "part": 1,
+    "pdfPage": 75,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথের নাটক",
+    "printedPages": "১৪৪-১৪৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_075_L.jpg",
+      "/tmp/rescan_splits_p1/page_075_R.jpg"
+    ]
+  },
+  "p1_76": {
+    "part": 1,
+    "pdfPage": 76,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথের সাহিত্যকর্ম",
+    "printedPages": "১৯৬-১৯৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_076_L.jpg",
+      "/tmp/rescan_splits_p1/page_076_R.jpg"
+    ]
+  },
+  "p1_77": {
+    "part": 1,
+    "pdfPage": 77,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুরের উপন্যাস",
+    "printedPages": "১০৫-১০৬",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_077_L.jpg",
+      "/tmp/rescan_splits_p1/page_077_R.jpg"
+    ]
+  },
+  "p1_78": {
+    "part": 1,
+    "pdfPage": 78,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_078_L.jpg",
+      "/tmp/rescan_splits_p1/page_078_R.jpg"
+    ]
+  },
+  "p1_79": {
+    "part": 1,
+    "pdfPage": 79,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথের প্রবন্ধ",
+    "printedPages": "১৬২-১৬৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_079_L.jpg",
+      "/tmp/rescan_splits_p1/page_079_R.jpg"
+    ]
+  },
+  "p2_1": {
+    "part": 2,
+    "pdfPage": 1,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "printedPages": "১৩৮-১৩৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_001_L.jpg",
+      "/tmp/rescan_splits_p2/page_001_R.jpg"
+    ]
+  },
+  "p1_80": {
+    "part": 1,
+    "pdfPage": 80,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রনাথের ছোটগল্প",
+    "printedPages": "২৬৭-২৬৮",
+    "splitFiles": [
+      "/tmp/rescan_splits_p1/page_080_L.jpg",
+      "/tmp/rescan_splits_p1/page_080_R.jpg"
+    ]
+  },
+  "p2_2": {
+    "part": 2,
+    "pdfPage": 2,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রপর্বের সাহিত্যকর্ম",
+    "printedPages": "১৬৮",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_002_L.jpg",
+      "/tmp/rescan_splits_p2/page_002_R.jpg"
+    ]
+  },
+  "p2_3": {
+    "part": 2,
+    "pdfPage": 3,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্র-পর্বের উপন্যাস ও ছোটগল্প",
+    "printedPages": "৯০০-৯০১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_003_L.jpg",
+      "/tmp/rescan_splits_p2/page_003_R.jpg"
+    ]
+  },
+  "p2_4": {
+    "part": 2,
+    "pdfPage": 4,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বেগম রোকেয়া",
+    "printedPages": "২৬৪-২৬৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_004_upright.jpg"
+    ]
+  },
+  "p2_5": {
+    "part": 2,
+    "pdfPage": 5,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "প্রমথ চৌধুরী",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_005_upright.jpg"
+    ]
+  },
+  "p2_7": {
+    "part": 2,
+    "pdfPage": 7,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "৩১৮-৩১৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_007_upright.jpg"
+    ]
+  },
+  "p2_6": {
+    "part": 2,
+    "pdfPage": 6,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কাজী নজরুল ইসলাম",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_006_upright.jpg"
+    ]
+  },
+  "p2_8": {
+    "part": 2,
+    "pdfPage": 8,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৬৮-২৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_008_upright.jpg"
+    ]
+  },
+  "p2_9": {
+    "part": 2,
+    "pdfPage": 9,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রবীন্দ্রোত্তর নাটক ও নাট্যকার",
+    "printedPages": "২৫৪-২৫৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_009_upright.jpg"
+    ]
+  },
+  "p2_13": {
+    "part": 2,
+    "pdfPage": 13,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কাজী নজরুল ইসলাম",
+    "printedPages": "২৬০-২৬১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_013_upright.jpg"
+    ]
+  },
+  "p2_14": {
+    "part": 2,
+    "pdfPage": 14,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "কাজী নজরুল ইসলাম",
+    "printedPages": "২৮৫-২৮৬",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_014_upright.jpg"
+    ]
+  },
+  "p2_15": {
+    "part": 2,
+    "pdfPage": 15,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": false,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "অ্যালেন গিন্সবার্গ",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_015_upright.jpg"
+    ]
+  },
+  "p2_16": {
+    "part": 2,
+    "pdfPage": 16,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "অগ্নি-বীণা কাব্যগ্রন্থ",
+    "printedPages": "১৬৮-১৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_016_upright.jpg"
+    ]
+  },
+  "p2_17": {
+    "part": 2,
+    "pdfPage": 17,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_017_upright.jpg"
+    ]
+  },
+  "p2_18": {
+    "part": 2,
+    "pdfPage": 18,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "১১৮-১১৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_018_upright.jpg"
+    ]
+  },
+  "p2_20": {
+    "part": 2,
+    "pdfPage": 20,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৬৪-২৬৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_020_upright.jpg"
+    ]
+  },
+  "p2_19": {
+    "part": 2,
+    "pdfPage": 19,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কাজী নজরুল ইসলাম",
+    "printedPages": "২৯২-২৯৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_019_upright.jpg"
+    ]
+  },
+  "p2_22": {
+    "part": 2,
+    "pdfPage": 22,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "'৪৭ পরবর্তী উপন্যাস ও ছোটগল্প",
+    "printedPages": "null",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_022_L.jpg",
+      "/tmp/rescan_splits_p2/page_022_R.jpg"
+    ]
+  },
+  "p2_23": {
+    "part": 2,
+    "pdfPage": 23,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২০০-২০১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_023_L.jpg",
+      "/tmp/rescan_splits_p2/page_023_R.jpg"
+    ]
+  },
+  "p2_24": {
+    "part": 2,
+    "pdfPage": 24,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "আনোয়ার পাশা ও আবু ইসহাক",
+    "printedPages": "২০২-২০৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_024_L.jpg",
+      "/tmp/rescan_splits_p2/page_024_R.jpg"
+    ]
+  },
+  "p2_26": {
+    "part": 2,
+    "pdfPage": 26,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বুদ্ধদেব বসু ও মানিক বন্দ্যোপাধ্যায়",
+    "printedPages": "২০০-২০১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_026_L.jpg",
+      "/tmp/rescan_splits_p2/page_026_R.jpg"
+    ]
+  },
+  "p2_25": {
+    "part": 2,
+    "pdfPage": 25,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "শহীদুল্লা কায়সার ও বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+    "printedPages": "২০৪-২০৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_025_L.jpg",
+      "/tmp/rescan_splits_p2/page_025_R.jpg"
+    ]
+  },
+  "p2_27": {
+    "part": 2,
+    "pdfPage": 27,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "পদ্মানদীর মাঝি",
+    "printedPages": "২০৮-২০৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_027_L.jpg",
+      "/tmp/rescan_splits_p2/page_027_R.jpg"
+    ]
+  },
+  "p2_28": {
+    "part": 2,
+    "pdfPage": 28,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "সৈয়দ ওয়ালীউল্লাহ",
+    "printedPages": "২৯০-২৯১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_028_L.jpg",
+      "/tmp/rescan_splits_p2/page_028_R.jpg"
+    ]
+  },
+  "p2_29": {
+    "part": 2,
+    "pdfPage": 29,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২২২-২২৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_029_L.jpg",
+      "/tmp/rescan_splits_p2/page_029_R.jpg"
+    ]
+  },
+  "p2_30": {
+    "part": 2,
+    "pdfPage": 30,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "জহির রায়হান ও সৈয়দ মুজতবা আলী",
+    "printedPages": "২৯৪-২৯৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_030_L.jpg",
+      "/tmp/rescan_splits_p2/page_030_R.jpg"
+    ]
+  },
+  "p2_31": {
+    "part": 2,
+    "pdfPage": 31,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "সৈয়দ মুজতবা আলী ও আবুল মনসুর আহমদ",
+    "printedPages": "২৯৬-২৯৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_031_L.jpg",
+      "/tmp/rescan_splits_p2/page_031_R.jpg"
+    ]
+  },
+  "p2_32": {
+    "part": 2,
+    "pdfPage": 32,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "শওকত ওসমান",
+    "printedPages": "২৯৮-২৯৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_032_L.jpg",
+      "/tmp/rescan_splits_p2/page_032_R.jpg"
+    ]
+  },
+  "p2_36": {
+    "part": 2,
+    "pdfPage": 36,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "অক্তারুজ্জামান ইলিয়াস",
+    "printedPages": "২২৬-২২৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_036_L.jpg",
+      "/tmp/rescan_splits_p2/page_036_R.jpg"
+    ]
+  },
+  "p2_38": {
+    "part": 2,
+    "pdfPage": 38,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২০০-২০১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_038_L.jpg",
+      "/tmp/rescan_splits_p2/page_038_R.jpg"
+    ]
+  },
+  "p2_37": {
+    "part": 2,
+    "pdfPage": 37,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "আখতারুজ্জামান ইলিয়াস, শওকত আলী ও হুমায়ূন আহমেদ",
+    "printedPages": "২২৮-২২৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_037_L.jpg",
+      "/tmp/rescan_splits_p2/page_037_R.jpg"
+    ]
+  },
+  "p2_39": {
+    "part": 2,
+    "pdfPage": 39,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রাজশেখর বসু, হুমায়ূন আজাদ, অন্নদাশঙ্কর রায়",
+    "printedPages": "২০২-২০০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_039_L.jpg",
+      "/tmp/rescan_splits_p2/page_039_R.jpg"
+    ]
+  },
+  "p2_40": {
+    "part": 2,
+    "pdfPage": 40,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "আবু জাফর শামসুদ্দীন, আবদুল গাফফার চৌধুরী, দিিলারা হাশেম",
+    "printedPages": "২০৮-২০৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_040_L.jpg",
+      "/tmp/rescan_splits_p2/page_040_R.jpg"
+    ]
+  },
+  "p2_41": {
+    "part": 2,
+    "pdfPage": 41,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "সাহিত্যিক পরিচিতি",
+    "printedPages": "২০৬-২০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_041_L.jpg",
+      "/tmp/rescan_splits_p2/page_041_R.jpg"
+    ]
+  },
+  "p2_43": {
+    "part": 2,
+    "pdfPage": 43,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "শহীদুল জহির",
+    "printedPages": "২৪০-২৪১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_043_L.jpg",
+      "/tmp/rescan_splits_p2/page_043_R.jpg"
+    ]
+  },
+  "p2_44": {
+    "part": 2,
+    "pdfPage": 44,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "৪৭ পরবর্তী কবিতা",
+    "printedPages": "২৪২-২৪৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_044_L.jpg",
+      "/tmp/rescan_splits_p2/page_044_R.jpg"
+    ]
+  },
+  "p2_46": {
+    "part": 2,
+    "pdfPage": 46,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "গোলাম মোস্তফা, আবুল হাসান ও সুকান্ত ভট্টাচার্য",
+    "printedPages": "২৬৮-২৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_046_L.jpg",
+      "/tmp/rescan_splits_p2/page_046_R.jpg"
+    ]
+  },
+  "p2_47": {
+    "part": 2,
+    "pdfPage": 47,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "জীবনানন্দ দাশ",
+    "printedPages": "২৯৮-২৯৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_047_L.jpg",
+      "/tmp/rescan_splits_p2/page_047_R.jpg"
+    ]
+  },
+  "p2_48": {
+    "part": 2,
+    "pdfPage": 48,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "জীবনানন্দ দাশ",
+    "printedPages": "২৬০-২৬১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_048_upright.jpg"
+    ]
+  },
+  "p2_49": {
+    "part": 2,
+    "pdfPage": 49,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "জীবনানন্দ দাশ",
+    "printedPages": "২৫৯-২৬০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_049_upright.jpg"
+    ]
+  },
+  "p2_50": {
+    "part": 2,
+    "pdfPage": 50,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "জসীমউদ্দীন",
+    "printedPages": "২৩৪-২৩৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_050_upright.jpg"
+    ]
+  },
+  "p2_51": {
+    "part": 2,
+    "pdfPage": 51,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৬০-২৬১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_051_upright.jpg"
+    ]
+  },
+  "p2_52": {
+    "part": 2,
+    "pdfPage": 52,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য (বিসিএস লিখিত প্রস্তুতি)",
+    "printedPages": "২৬৭-২৬৮",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_052_upright.jpg"
+    ]
+  },
+  "p2_53": {
+    "part": 2,
+    "pdfPage": 53,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৬২-২৬৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_053_upright.jpg"
+    ]
+  },
+  "p2_54": {
+    "part": 2,
+    "pdfPage": 54,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২০৪-২০৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_054_upright.jpg"
+    ]
+  },
+  "p2_55": {
+    "part": 2,
+    "pdfPage": 55,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য (বিসিএস)",
+    "printedPages": "২০৪-২০৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_055_upright.jpg"
+    ]
+  },
+  "p2_56": {
+    "part": 2,
+    "pdfPage": 56,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "অমল মাহমুদ এবং সৈয়দ মুজতবা সিরাজ",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_056_upright.jpg"
+    ]
+  },
+  "p2_57": {
+    "part": 2,
+    "pdfPage": 57,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "হাসান হাফিজুর রহমান ও সামসুর রাহমান",
+    "printedPages": "২০৭-২০৮",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_057_upright.jpg"
+    ]
+  },
+  "p2_58": {
+    "part": 2,
+    "pdfPage": 58,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "অব্যয় সাহিত্যিক",
+    "printedPages": "২৫২-২৫৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_058_upright.jpg"
+    ]
+  },
+  "p2_59": {
+    "part": 2,
+    "pdfPage": 59,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৬৭-২৬৮",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_059_upright.jpg"
+    ]
+  },
+  "p2_60": {
+    "part": 2,
+    "pdfPage": 60,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "৪৭ পরবর্তী নাটক, প্রবন্ধ ও অন্যান্য",
+    "printedPages": "২৭৪-২৭৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_060_L.jpg",
+      "/tmp/rescan_splits_p2/page_060_R.jpg"
+    ]
+  },
+  "p2_61": {
+    "part": 2,
+    "pdfPage": 61,
+    "width": 1240,
+    "height": 1754,
+    "layout": "single",
+    "rotateCW": 0,
+    "hasMcq": false,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": true,
+    "heading": "মুনীর চৌধুরী",
+    "printedPages": "",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_061_upright.jpg"
+    ]
+  },
+  "p2_62": {
+    "part": 2,
+    "pdfPage": 62,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "মুনীর চৌধুরী ও সেলিম আল দীন",
+    "printedPages": "২৭৮-২৭৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_062_L.jpg",
+      "/tmp/rescan_splits_p2/page_062_R.jpg"
+    ]
+  },
+  "p2_63": {
+    "part": 2,
+    "pdfPage": 63,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "আখতারুজ্জামান ইলিয়াস",
+    "printedPages": "২৮২-২৮৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_063_upright.jpg"
+    ]
+  },
+  "p2_64": {
+    "part": 2,
+    "pdfPage": 64,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "মুহম্মদ শহীদুল্লাহ",
+    "printedPages": "২৬৮-২৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_064_upright.jpg"
+    ]
+  },
+  "p2_65": {
+    "part": 2,
+    "pdfPage": 65,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৩০-২৩১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_065_upright.jpg"
+    ]
+  },
+  "p2_66": {
+    "part": 2,
+    "pdfPage": 66,
+    "width": 1240,
+    "height": 1754,
+    "layout": "single",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "ভাষা আন্দোলনভিত্তিক সাহিত্য",
+    "printedPages": "২৯৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_066_upright.jpg"
+    ]
+  },
+  "p2_67": {
+    "part": 2,
+    "pdfPage": 67,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "মুক্তিযুদ্ধভিত্তিক সাহিত্য",
+    "printedPages": "২৬৮-২৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_067_upright.jpg"
+    ]
+  },
+  "p2_68": {
+    "part": 2,
+    "pdfPage": 68,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "মুহম্মদ জাফর ইকবাল",
+    "printedPages": "২৩৩-২৩৪",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_068_upright.jpg"
+    ]
+  },
+  "p2_69": {
+    "part": 2,
+    "pdfPage": 69,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "২৩২-২৩৩",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_069_upright.jpg"
+    ]
+  },
+  "p2_70": {
+    "part": 2,
+    "pdfPage": 70,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য ও বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+    "printedPages": "৩৩১-৩৩২",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_070_upright.jpg"
+    ]
+  },
+  "p2_71": {
+    "part": 2,
+    "pdfPage": 71,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "কয়েকটি বিখ্যাত প্রবন্ধগ্রন্থ",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_071_upright.jpg"
+    ]
+  },
+  "p2_72": {
+    "part": 2,
+    "pdfPage": 72,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": false,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": true,
+    "heading": "বাংলা সাহিত্যে প্রথম ও তথ্যভাণ্ডার",
+    "printedPages": "২৬৮-২৬৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_072_L.jpg",
+      "/tmp/rescan_splits_p2/page_072_R.jpg"
+    ]
+  },
+  "p2_73": {
+    "part": 2,
+    "pdfPage": 73,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": false,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": true,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "৩০৬-৩০৭",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_073_upright.jpg"
+    ]
+  },
+  "p2_74": {
+    "part": 2,
+    "pdfPage": 74,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "সাহিত্যিক ও সাহিত্যকর্ম পরিচিতি",
+    "printedPages": "৩৩৯-৩৪০",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_074_upright.jpg"
+    ]
+  },
+  "p2_75": {
+    "part": 2,
+    "pdfPage": 75,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "বাংলা সাহিত্য",
+    "printedPages": "৩০৮-৩০৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_075_upright.jpg"
+    ]
+  },
+  "p2_76": {
+    "part": 2,
+    "pdfPage": 76,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": true,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "রস",
+    "printedPages": "৩০৪-৩০৫",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_076_L.jpg",
+      "/tmp/rescan_splits_p2/page_076_R.jpg"
+    ]
+  },
+  "p2_77": {
+    "part": 2,
+    "pdfPage": 77,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "উপাধি ও ছদ্মনাম",
+    "printedPages": "৩১৮-৩১৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_077_L.jpg",
+      "/tmp/rescan_splits_p2/page_077_R.jpg"
+    ]
+  },
+  "p2_78": {
+    "part": 2,
+    "pdfPage": 78,
+    "width": 1754,
+    "height": 1240,
+    "layout": "spread",
+    "rotateCW": 0,
+    "hasMcq": true,
+    "hasWritten": false,
+    "hasAnswerKey": true,
+    "isTableOrNotesOnly": false,
+    "heading": "পত্রপত্রিকা ও সাহিত্য সমিতি",
+    "printedPages": "৩৩৮-৩৩৯",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_078_L.jpg",
+      "/tmp/rescan_splits_p2/page_078_R.jpg"
+    ]
+  },
+  "p2_79": {
+    "part": 2,
+    "pdfPage": 79,
+    "width": 1240,
+    "height": 1754,
+    "layout": "spread",
+    "rotateCW": 90,
+    "hasMcq": false,
+    "hasWritten": true,
+    "hasAnswerKey": false,
+    "isTableOrNotesOnly": false,
+    "heading": "উৎসভাষায় নামি-দামি ও পত্রিকা",
+    "printedPages": "৩২০-৩২১",
+    "splitFiles": [
+      "/tmp/rescan_splits_p2/page_079_L.jpg",
+      "/tmp/rescan_splits_p2/page_079_R.jpg"
+    ]
+  }
+}
