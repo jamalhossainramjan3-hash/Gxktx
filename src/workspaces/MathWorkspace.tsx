@@ -1,7 +1,8 @@
-import React, { Suspense, lazy, useEffect } from 'react';
+import React, { Suspense, useEffect } from 'react';
 import { MathProvider, useMath } from '../context/MathContext';
 import { MathView } from '../types/math';
 import { MathShell } from '../components/math/MathShell';
+import { lazyRetry, safePrefetch } from '../utils/lazyRetry';
 
 const loadMathDashboardView = () => import('../components/math/MathDashboardView').then((m) => ({ default: m.MathDashboardView }));
 const loadMathQuestionBankView = () => import('../components/math/MathQuestionBankView').then((m) => ({ default: m.MathQuestionBankView }));
@@ -14,16 +15,16 @@ const loadMathAiGeneratorView = () => import('../components/math/MathAiGenerator
 const loadMathProgressView = () => import('../components/math/MathProgressView').then((m) => ({ default: m.MathProgressView }));
 const loadMathSettingsView = () => import('../components/math/MathSettingsView').then((m) => ({ default: m.MathSettingsView }));
 
-const MathDashboardView = lazy(loadMathDashboardView);
-const MathQuestionBankView = lazy(loadMathQuestionBankView);
-const MathTopicsView = lazy(loadMathTopicsView);
-const MathPracticeView = lazy(loadMathPracticeView);
-const MathMockExamView = lazy(loadMathMockExamView);
-const MathWrongRevisionView = lazy(loadMathWrongRevisionView);
-const MathImportantView = lazy(loadMathImportantView);
-const MathAiGeneratorView = lazy(loadMathAiGeneratorView);
-const MathProgressView = lazy(loadMathProgressView);
-const MathSettingsView = lazy(loadMathSettingsView);
+const MathDashboardView = lazyRetry(loadMathDashboardView);
+const MathQuestionBankView = lazyRetry(loadMathQuestionBankView);
+const MathTopicsView = lazyRetry(loadMathTopicsView);
+const MathPracticeView = lazyRetry(loadMathPracticeView);
+const MathMockExamView = lazyRetry(loadMathMockExamView);
+const MathWrongRevisionView = lazyRetry(loadMathWrongRevisionView);
+const MathImportantView = lazyRetry(loadMathImportantView);
+const MathAiGeneratorView = lazyRetry(loadMathAiGeneratorView);
+const MathProgressView = lazyRetry(loadMathProgressView);
+const MathSettingsView = lazyRetry(loadMathSettingsView);
 
 const ViewFallback: React.FC = () => (
   <div className="py-16 flex items-center justify-center">
@@ -32,13 +33,13 @@ const ViewFallback: React.FC = () => (
 );
 
 const MathRouter: React.FC<{ onReturnToHub: () => void }> = ({ onReturnToHub }) => {
-  const { activeView, navDirection } = useMath();
+  const { activeView, navDirection, isBankLoading } = useMath();
 
   useEffect(() => {
     const warm = () => {
-      void loadMathTopicsView();
-      void loadMathQuestionBankView();
-      void loadMathSettingsView();
+      safePrefetch(loadMathTopicsView);
+      safePrefetch(loadMathQuestionBankView);
+      safePrefetch(loadMathSettingsView);
     };
     const ric = (
       window as unknown as {
@@ -69,24 +70,28 @@ const MathRouter: React.FC<{ onReturnToHub: () => void }> = ({ onReturnToHub }) 
 
   return (
     <MathShell onReturnToHub={onReturnToHub}>
-      <Suspense fallback={<ViewFallback />}>
-        <div key={viewKey} className={animClass}>
-          {activeView === 'dashboard' && <MathDashboardView />}
-          {isBank && (
-            <MathQuestionBankView
-              initialTab={activeView === 'additional_practice' ? 'practice' : 'main'}
-            />
-          )}
-          {activeView === 'chapters' && <MathTopicsView />}
-          {activeView === 'practice' && <MathPracticeView />}
-          {activeView === 'mock_exam' && <MathMockExamView />}
-          {activeView === 'wrong_questions' && <MathWrongRevisionView />}
-          {activeView === 'important' && <MathImportantView />}
-          {activeView === 'ai_generator' && <MathAiGeneratorView />}
-          {activeView === 'progress' && <MathProgressView />}
-          {activeView === 'settings' && <MathSettingsView />}
-        </div>
-      </Suspense>
+      {isBankLoading ? (
+        <ViewFallback />
+      ) : (
+        <Suspense fallback={<ViewFallback />}>
+          <div key={viewKey} className={animClass}>
+            {activeView === 'dashboard' && <MathDashboardView />}
+            {isBank && (
+              <MathQuestionBankView
+                initialTab={activeView === 'additional_practice' ? 'practice' : 'main'}
+              />
+            )}
+            {activeView === 'chapters' && <MathTopicsView />}
+            {activeView === 'practice' && <MathPracticeView />}
+            {activeView === 'mock_exam' && <MathMockExamView />}
+            {activeView === 'wrong_questions' && <MathWrongRevisionView />}
+            {activeView === 'important' && <MathImportantView />}
+            {activeView === 'ai_generator' && <MathAiGeneratorView />}
+            {activeView === 'progress' && <MathProgressView />}
+            {activeView === 'settings' && <MathSettingsView />}
+          </div>
+        </Suspense>
+      )}
     </MathShell>
   );
 };

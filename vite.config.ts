@@ -44,7 +44,7 @@ const PWA_MANIFEST = {
 };
 
 const DEV_OFFLINE_SW = `
-const DEV_CACHE = 'iba-dev-offline-v11';
+const DEV_CACHE = 'iba-dev-offline-v12';
 const CORE_SHELL_URLS = [
   '/',
   '/index.html',
@@ -84,22 +84,8 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => {
-        const hadOld = keys.some((k) => k !== DEV_CACHE);
-        return Promise.all(
-          keys
-            .filter((k) => k !== DEV_CACHE)
-            .map((k) => caches.delete(k))
-        ).then(() => hadOld);
-      })
-      .then(async (hadOld) => {
+      .then(async () => {
         await self.clients.claim();
-        if (hadOld) {
-          const clients = await self.clients.matchAll({ type: 'window' });
-          await Promise.all(
-            clients.map((client) => client.navigate(client.url).catch(() => {}))
-          );
-        }
       })
   );
 });
@@ -158,7 +144,7 @@ self.addEventListener('fetch', (event) => {
           ? await Promise.race([
               networkPromise,
               new Promise((resolve) => {
-                timerId = setTimeout(() => resolve(null), 2000);
+                timerId = setTimeout(() => resolve(null), 800);
               }),
             ])
           : await networkPromise;
@@ -225,6 +211,7 @@ export default defineConfig(() => {
           navigateFallback: 'index.html',
           navigateFallbackDenylist: [
             /^\/api\//,
+            /^\/assets\//,
             /^\/__\/auth/,
             /^\/__\/firebase/,
             /^\/assets\/aistudio\//,
@@ -243,8 +230,8 @@ export default defineConfig(() => {
                 !url.pathname.endsWith('.zip'),
               handler: 'NetworkFirst',
               options: {
-                cacheName: 'iba-nav-runtime',
-                networkTimeoutSeconds: 1,
+                cacheName: 'iba-nav-runtime-v2',
+                networkTimeoutSeconds: 3,
                 expiration: {
                   maxEntries: 20,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
@@ -257,9 +244,9 @@ export default defineConfig(() => {
             {
               urlPattern: ({ url, sameOrigin }) =>
                 sameOrigin && url.pathname.startsWith('/data/') && url.pathname.endsWith('.json'),
-              handler: 'CacheFirst',
+              handler: 'StaleWhileRevalidate',
               options: {
-                cacheName: 'iba-data-runtime-v2',
+                cacheName: 'iba-data-runtime-v4',
                 expiration: {
                   maxEntries: 20,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
@@ -274,13 +261,13 @@ export default defineConfig(() => {
                 sameOrigin && url.pathname.startsWith('/assets/') && !url.pathname.startsWith('/assets/aistudio/'),
               handler: 'CacheFirst',
               options: {
-                cacheName: 'iba-assets-runtime',
+                cacheName: 'iba-assets-runtime-v2',
                 expiration: {
                   maxEntries: 120,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
                 },
                 cacheableResponse: {
-                  statuses: [0, 200],
+                  statuses: [200],
                 },
               },
             },
@@ -294,7 +281,7 @@ export default defineConfig(() => {
                 !url.pathname.endsWith('.zip'),
               handler: 'StaleWhileRevalidate',
               options: {
-                cacheName: 'iba-local-runtime',
+                cacheName: 'iba-local-runtime-v2',
                 expiration: {
                   maxEntries: 80,
                   maxAgeSeconds: 60 * 60 * 24 * 365,
@@ -356,7 +343,7 @@ self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== 'iba-dev-offline-v10').map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== 'iba-dev-offline-v12').map((k) => caches.delete(k))))
       .then(() => self.registration.unregister())
       .then(() => self.clients.matchAll({ type: 'window' }))
       .then((clients) => clients.forEach((client) => client.navigate(client.url)))
@@ -436,7 +423,7 @@ self.addEventListener('activate', (event) => {
               },
               {
                 name: 'math-data',
-                test: /src[\\/]data[\\/]math/,
+                test: /src[\\/]data[\\/]math(?!TypeClassifier|BankLoader)/,
                 priority: 25,
               },
               {

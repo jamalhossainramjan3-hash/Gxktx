@@ -36,7 +36,13 @@ export type MathChapter =
   | 'Partnership'
   | 'Time and Work'
   | 'Pipes & Cisterns'
-  | 'Time, Speed and Distance';
+  | 'Time, Speed and Distance'
+  | 'Boats and Streams'
+  | 'Problem on Trains'
+  | 'Mixture'
+  | 'Simple Interest'
+  | 'Compound Interest'
+  | 'Profit-Loss';
 
 export const MATH_CHAPTERS: ReadonlyArray<{
   id: MathChapter;
@@ -163,6 +169,48 @@ export const MATH_CHAPTERS: ReadonlyArray<{
     description:
       'Complete Time, Speed and Distance chapter (Book Chapter 17, pp. 716–735): 75 main exam questions and 25 practice questions.',
   },
+  {
+    id: 'Boats and Streams',
+    chapterNumber: 'Chapter 18',
+    shortLabel: 'Boats & Streams',
+    description:
+      'Complete Boats and Streams chapter (Book Chapter 18, pp. 736–740): 16 main exam questions (2 starred).',
+  },
+  {
+    id: 'Problem on Trains',
+    chapterNumber: 'Chapter 19',
+    shortLabel: 'Problem on Trains',
+    description:
+      'Complete Problem on Trains chapter (Book Chapter 19, pp. 741–748): 34 main exam questions (5 starred).',
+  },
+  {
+    id: 'Mixture',
+    chapterNumber: 'Chapter 20',
+    shortLabel: 'Mixture',
+    description:
+      'Complete Mixture chapter (Book Chapter 20, pp. 749–759): 44 main exam questions and 12 practice questions (13 starred).',
+  },
+  {
+    id: 'Simple Interest',
+    chapterNumber: 'Chapter 21',
+    shortLabel: 'Simple Interest',
+    description:
+      'Complete Simple Interest chapter (Book Chapter 21, pp. 760–767): 41 main exam questions and 5 practice questions (1 starred).',
+  },
+  {
+    id: 'Compound Interest',
+    chapterNumber: 'Chapter 22',
+    shortLabel: 'Compound Interest',
+    description:
+      'Complete Compound Interest chapter (Book Chapter 22, pp. 768–769): 6 main exam questions and 2 practice questions.',
+  },
+  {
+    id: 'Profit-Loss',
+    chapterNumber: 'Chapter 23',
+    shortLabel: 'Profit-Loss',
+    description:
+      'Complete Profit-Loss chapter (Book Chapter 23, pp. 770–794): 112 main exam questions and 25 practice questions.',
+  },
 ];
 
 export const MATH_BOOK_INDEX: ReadonlyArray<{
@@ -188,12 +236,12 @@ export const MATH_BOOK_INDEX: ReadonlyArray<{
   { indexNumber: 15, title: 'Time and Work', bookPage: 680, chapterId: 'Time and Work' },
   { indexNumber: 16, title: 'Pipes & Cisterns', bookPage: 709, chapterId: 'Pipes & Cisterns' },
   { indexNumber: 17, title: 'Time, Speed and Distance', bookPage: 716, chapterId: 'Time, Speed and Distance' },
-  { indexNumber: 18, title: 'Boats and Streams', bookPage: 736 },
-  { indexNumber: 19, title: 'Problem on Trains', bookPage: 740 },
-  { indexNumber: 20, title: 'Mixture', bookPage: 749 },
-  { indexNumber: 21, title: 'Simple Interest', bookPage: 760 },
-  { indexNumber: 22, title: 'Compound Interest', bookPage: 768 },
-  { indexNumber: 23, title: 'Profit-Loss', bookPage: 770 },
+  { indexNumber: 18, title: 'Boats and Streams', bookPage: 736, chapterId: 'Boats and Streams' },
+  { indexNumber: 19, title: 'Problem on Trains', bookPage: 740, chapterId: 'Problem on Trains' },
+  { indexNumber: 20, title: 'Mixture', bookPage: 749, chapterId: 'Mixture' },
+  { indexNumber: 21, title: 'Simple Interest', bookPage: 760, chapterId: 'Simple Interest' },
+  { indexNumber: 22, title: 'Compound Interest', bookPage: 768, chapterId: 'Compound Interest' },
+  { indexNumber: 23, title: 'Profit-Loss', bookPage: 770, chapterId: 'Profit-Loss' },
   { indexNumber: 24, title: 'Permutation and Combination', bookPage: 795 },
   { indexNumber: 25, title: 'Probability and Statistics', bookPage: 798 },
   { indexNumber: 26, title: 'Trigonometry', bookPage: 804 },
@@ -220,6 +268,7 @@ export interface RawMathQuestionInput {
   explanation: string;
   examReference: string;
   difficulty: MathDifficulty;
+  hasStarMark?: boolean;
   hasMissingOptionInSource?: boolean;
   missingExplicitAnswerLineInSource?: boolean;
   duplicateGroup?: string;

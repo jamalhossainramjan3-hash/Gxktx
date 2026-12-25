@@ -1,7 +1,8 @@
-import React, { Suspense, lazy, useEffect } from 'react';
+import React, { Suspense, useEffect } from 'react';
 import { ToeflProvider, useToefl } from '../context/ToeflContext';
 import { ToeflView } from '../types/toefl';
 import { ToeflShell } from '../components/toefl/ToeflShell';
+import { lazyRetry, safePrefetch } from '../utils/lazyRetry';
 
 const loadToeflDashboardView = () => import('../components/toefl/ToeflDashboardView').then((m) => ({ default: m.ToeflDashboardView }));
 const loadToeflStudyView = () => import('../components/toefl/ToeflStudyView').then((m) => ({ default: m.ToeflStudyView }));
@@ -14,16 +15,16 @@ const loadToeflProgressView = () => import('../components/toefl/ToeflProgressVie
 const loadToeflSettingsView = () => import('../components/toefl/ToeflSettingsView').then((m) => ({ default: m.ToeflSettingsView }));
 const loadToeflGeneratorView = () => import('../components/toefl/ToeflGeneratorView').then((m) => ({ default: m.ToeflGeneratorView }));
 
-const ToeflDashboardView = lazy(loadToeflDashboardView);
-const ToeflStudyView = lazy(loadToeflStudyView);
-const ToeflPracticeView = lazy(loadToeflPracticeView);
-const ToeflMockExamView = lazy(loadToeflMockExamView);
-const ToeflWrongRevisionView = lazy(loadToeflWrongRevisionView);
-const ToeflBookmarksView = lazy(loadToeflBookmarksView);
-const ToeflFlashcardsView = lazy(loadToeflFlashcardsView);
-const ToeflProgressView = lazy(loadToeflProgressView);
-const ToeflSettingsView = lazy(loadToeflSettingsView);
-const ToeflGeneratorView = lazy(loadToeflGeneratorView);
+const ToeflDashboardView = lazyRetry(loadToeflDashboardView);
+const ToeflStudyView = lazyRetry(loadToeflStudyView);
+const ToeflPracticeView = lazyRetry(loadToeflPracticeView);
+const ToeflMockExamView = lazyRetry(loadToeflMockExamView);
+const ToeflWrongRevisionView = lazyRetry(loadToeflWrongRevisionView);
+const ToeflBookmarksView = lazyRetry(loadToeflBookmarksView);
+const ToeflFlashcardsView = lazyRetry(loadToeflFlashcardsView);
+const ToeflProgressView = lazyRetry(loadToeflProgressView);
+const ToeflSettingsView = lazyRetry(loadToeflSettingsView);
+const ToeflGeneratorView = lazyRetry(loadToeflGeneratorView);
 
 const ViewFallback: React.FC = () => (
   <div className="py-16 flex items-center justify-center">
@@ -36,8 +37,8 @@ const ToeflRouter: React.FC<{ onReturnToHub: () => void }> = ({ onReturnToHub })
 
   useEffect(() => {
     const warm = () => {
-      void loadToeflStudyView();
-      void loadToeflSettingsView();
+      safePrefetch(loadToeflStudyView);
+      safePrefetch(loadToeflSettingsView);
     };
     const ric = (
       window as unknown as {

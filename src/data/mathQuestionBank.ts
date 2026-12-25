@@ -55,6 +55,18 @@ import { MATH_TIME_WORK_PRACTICE_P1_TO_15 } from './mathTimeWorkPracticeP1To15';
 import { MATH_TIME_WORK_Q1_TO_55 } from './mathTimeWorkQ1To55';
 import { MATH_TIME_WORK_Q56_TO_92 } from './mathTimeWorkQ56To92';
 import { MATH_TIME_WORK_Q93_TO_126 } from './mathTimeWorkQ93To126';
+import { MATH_BOATS_STREAMS_Q1_TO_16 } from './mathBoatsStreamsQ1To16';
+import { MATH_COMPOUND_INTEREST_PRACTICE_P1_TO_2 } from './mathCompoundInterestPracticeP1To2';
+import { MATH_COMPOUND_INTEREST_Q1_TO_6 } from './mathCompoundInterestQ1To6';
+import { MATH_MIXTURE_PRACTICE_P1_TO_12 } from './mathMixturePracticeP1To12';
+import { MATH_MIXTURE_Q1_TO_44 } from './mathMixtureQ1To44';
+import { MATH_PROFIT_LOSS_PRACTICE_P1_TO_25 } from './mathProfitLossPracticeP1To25';
+import { MATH_PROFIT_LOSS_Q1_TO_40 } from './mathProfitLossQ1To40';
+import { MATH_PROFIT_LOSS_Q41_TO_80 } from './mathProfitLossQ41To80';
+import { MATH_PROFIT_LOSS_Q81_TO_112 } from './mathProfitLossQ81To112';
+import { MATH_SIMPLE_INTEREST_PRACTICE_P1_TO_5 } from './mathSimpleInterestPracticeP1To5';
+import { MATH_SIMPLE_INTEREST_Q1_TO_41 } from './mathSimpleInterestQ1To41';
+import { MATH_TRAINS_Q1_TO_34 } from './mathTrainsQ1To34';
 import { classifyMathQuestionType } from './mathTypeClassifier';
 
 const RAW_MAIN_QUESTIONS: RawMathQuestionInput[] = [
@@ -106,6 +118,14 @@ const RAW_MAIN_QUESTIONS: RawMathQuestionInput[] = [
     ...q,
     chapter: 'Time, Speed and Distance' as const,
   })),
+  ...MATH_BOATS_STREAMS_Q1_TO_16.map((q) => ({ ...q, chapter: 'Boats and Streams' as const })),
+  ...MATH_TRAINS_Q1_TO_34.map((q) => ({ ...q, chapter: 'Problem on Trains' as const })),
+  ...MATH_MIXTURE_Q1_TO_44.map((q) => ({ ...q, chapter: 'Mixture' as const })),
+  ...MATH_SIMPLE_INTEREST_Q1_TO_41.map((q) => ({ ...q, chapter: 'Simple Interest' as const })),
+  ...MATH_COMPOUND_INTEREST_Q1_TO_6.map((q) => ({ ...q, chapter: 'Compound Interest' as const })),
+  ...MATH_PROFIT_LOSS_Q1_TO_40.map((q) => ({ ...q, chapter: 'Profit-Loss' as const })),
+  ...MATH_PROFIT_LOSS_Q41_TO_80.map((q) => ({ ...q, chapter: 'Profit-Loss' as const })),
+  ...MATH_PROFIT_LOSS_Q81_TO_112.map((q) => ({ ...q, chapter: 'Profit-Loss' as const })),
 ];
 
 const RAW_PRACTICE_QUESTIONS: RawMathQuestionInput[] = [
@@ -148,6 +168,16 @@ const RAW_PRACTICE_QUESTIONS: RawMathQuestionInput[] = [
     ...q,
     chapter: 'Time, Speed and Distance' as const,
   })),
+  ...MATH_MIXTURE_PRACTICE_P1_TO_12.map((q) => ({ ...q, chapter: 'Mixture' as const })),
+  ...MATH_SIMPLE_INTEREST_PRACTICE_P1_TO_5.map((q) => ({
+    ...q,
+    chapter: 'Simple Interest' as const,
+  })),
+  ...MATH_COMPOUND_INTEREST_PRACTICE_P1_TO_2.map((q) => ({
+    ...q,
+    chapter: 'Compound Interest' as const,
+  })),
+  ...MATH_PROFIT_LOSS_PRACTICE_P1_TO_25.map((q) => ({ ...q, chapter: 'Profit-Loss' as const })),
 ];
 
 function parseExamTags(examReference: string): string[] {
@@ -248,6 +278,9 @@ function hydrateRawQuestion(raw: RawMathQuestionInput): MathQuestion {
   const isIbaMba = isIbaMbaReference(raw.examReference);
 
   const autoRecommendReasons: string[] = [];
+  if (raw.hasStarMark) {
+    autoRecommendReasons.push('Starred in source PDF');
+  }
   if (/\bIBA\s*\(MBA\)/i.test(raw.examReference)) {
     autoRecommendReasons.push(`Tagged IBA (MBA) exam: ${raw.examReference}`);
   } else if (/\bMBA\s*\d{2}(?:-\d{2})?\b/i.test(raw.examReference)) {

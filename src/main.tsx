@@ -1,28 +1,18 @@
 import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
+import { recoverFromStaleChunk } from './utils/lazyRetry';
 
-// In dev preview, if an older service worker was controlling this tab, update it right away
-// and reload once when the new service worker takes over so Vite bundle hashes never mismatch.
+// Recover automatically (at most once per 15s) when a newly deployed build invalidates old chunk hashes.
+if (typeof window !== 'undefined') {
+  window.addEventListener('vite:preloadError', (event) => {
+    event.preventDefault();
+    void recoverFromStaleChunk();
+  });
+}
+
+// In dev preview, gently check for a newer service worker without forcing abrupt reloads mid-import.
 if (typeof window !== 'undefined' && import.meta.env.DEV && 'serviceWorker' in navigator) {
-  const hadController = Boolean(navigator.serviceWorker.controller);
-  if (hadController) {
-    navigator.serviceWorker.addEventListener(
-      'controllerchange',
-      () => {
-        try {
-          const last = Number(sessionStorage.getItem('iba_sw_reload_ts') || '0');
-          if (Date.now() - last > 8000) {
-            sessionStorage.setItem('iba_sw_reload_ts', String(Date.now()));
-            window.location.reload();
-          }
-        } catch {
-          window.location.reload();
-        }
-      },
-      { once: true }
-    );
-  }
   void navigator.serviceWorker
     .getRegistration()
     .then((reg) => reg?.update())

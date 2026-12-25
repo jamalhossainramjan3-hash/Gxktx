@@ -16,7 +16,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useMath } from '../../context/MathContext';
-import { formatOptionLetter, splitSolutionSteps } from '../../data/mathQuestionBank';
+import { formatOptionLetter, splitSolutionSteps } from '../../utils/mathFormat';
 import { soundService } from '../../services/soundService';
 import {
   MATH_BOOK_INDEX,

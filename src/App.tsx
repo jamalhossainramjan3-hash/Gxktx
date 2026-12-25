@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useCallback, useEffect, useRef, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { AppPreferencesProvider } from './context/AppPreferencesContext';
 import { SubjectHubView } from './components/SubjectHubView';
 import { AppView } from './types';
@@ -12,6 +12,15 @@ import {
   replaceCurrentHash,
   setOnExternalHashChange,
 } from './utils/navHistory';
+import {
+  canAutoReloadForChunkError,
+  clearChunkReloadGuard,
+  isChunkLoadError,
+  lazyRetry,
+  recoverFromStaleChunk,
+  safePrefetch,
+} from './utils/lazyRetry';
+import { preloadMathBank } from './data/mathBankLoader';
 
 const loadVocabWorkspace = () => import('./workspaces/VocabWorkspace');
 const loadMathWorkspace = () => import('./workspaces/MathWorkspace');
@@ -20,25 +29,30 @@ const loadBanglaWorkspace = () => import('./workspaces/BanglaWorkspace');
 const loadHubSettingsView = () =>
   import('./components/HubSettingsView').then((m) => ({ default: m.HubSettingsView }));
 
-const VocabWorkspace = lazy(loadVocabWorkspace);
-const MathWorkspace = lazy(loadMathWorkspace);
-const ToeflWorkspace = lazy(loadToeflWorkspace);
-const BanglaWorkspace = lazy(loadBanglaWorkspace);
-const HubSettingsView = lazy(loadHubSettingsView);
+const VocabWorkspace = lazyRetry(loadVocabWorkspace);
+const MathWorkspace = lazyRetry(loadMathWorkspace);
+const ToeflWorkspace = lazyRetry(loadToeflWorkspace);
+const BanglaWorkspace = lazyRetry(loadBanglaWorkspace);
+const HubSettingsView = lazyRetry(loadHubSettingsView);
 
 function preloadSubjectWorkspace(subject: Exclude<SubjectModule, 'hub'>, eagerData = false) {
   if (subject === 'vocab') {
-    void loadVocabWorkspace();
+    safePrefetch(loadVocabWorkspace);
   } else if (subject === 'math') {
-    void loadMathWorkspace();
+    safePrefetch(loadMathWorkspace);
+    if (eagerData) {
+      void preloadMathBank().catch(() => {});
+    }
   } else if (subject === 'toefl') {
-    void loadToeflWorkspace();
+    safePrefetch(loadToeflWorkspace);
   } else if (subject === 'bangla') {
-    void loadBanglaWorkspace().then((mod) => {
-      if (eagerData && typeof mod.preloadBanglaBank === 'function') {
-        void mod.preloadBanglaBank();
-      }
-    });
+    void loadBanglaWorkspace()
+      .then((mod) => {
+        if (eagerData && typeof mod.preloadBanglaBank === 'function') {
+          void mod.preloadBanglaBank().catch(() => {});
+        }
+      })
+      .catch(() => {});
   }
 }
 
@@ -95,6 +109,37 @@ const CompetitiveExamRoot: React.FC = () => {
     });
     return () => setOnExternalHashChange(null);
   }, [restoreHubScroll]);
+
+  // Gently warm lightweight subject shells + compact math JSON during idle time on the Hub
+  useEffect(() => {
+    if (activeSubject !== 'hub' || showHubSettings) return;
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+    const isSlowOrSaveData = Boolean(conn?.saveData) || /2g/i.test(conn?.effectiveType || '');
+    if (isSlowOrSaveData) return;
+
+    const warm = () => {
+      safePrefetch(loadVocabWorkspace);
+      safePrefetch(loadMathWorkspace);
+      safePrefetch(loadToeflWorkspace);
+      safePrefetch(loadBanglaWorkspace);
+      void preloadMathBank().catch(() => {});
+    };
+
+    const ric = (
+      window as unknown as {
+        requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+        cancelIdleCallback?: (id: number) => void;
+      }
+    ).requestIdleCallback;
+    if (ric) {
+      const id = ric(warm, { timeout: 2200 });
+      return () => {
+        (window as unknown as { cancelIdleCallback?: (id: number) => void }).cancelIdleCallback?.(id);
+      };
+    }
+    const timer = window.setTimeout(warm, 1100);
+    return () => window.clearTimeout(timer);
+  }, [activeSubject, showHubSettings]);
 
   const openSubject = useCallback(
     (
@@ -237,7 +282,7 @@ const CompetitiveExamRoot: React.FC = () => {
         onOpenSettings={openHubSettings}
         onPreloadSubject={preloadSubjectWorkspace}
         onPreloadSettings={() => {
-          void loadHubSettingsView();
+          safePrefetch(loadHubSettingsView);
         }}
       />
     </div>
@@ -254,6 +299,16 @@ class AppErrorBoundary extends React.Component<{ children: React.ReactNode }, Er
 
   static getDerivedStateFromError(error: Error): ErrorBoundaryState {
     return { hasError: true, message: error?.message || 'Unexpected rendering error' };
+  }
+
+  componentDidMount() {
+    clearChunkReloadGuard();
+  }
+
+  componentDidCatch(error: Error) {
+    if (isChunkLoadError(error) && canAutoReloadForChunkError()) {
+      void recoverFromStaleChunk();
+    }
   }
 
   handleReturnHome = () => {
@@ -281,6 +336,7 @@ class AppErrorBoundary extends React.Component<{ children: React.ReactNode }, Er
     }
     try {
       clearAllNavLayers('');
+      clearChunkReloadGuard();
     } catch {
       // Ignore
     }
@@ -289,27 +345,42 @@ class AppErrorBoundary extends React.Component<{ children: React.ReactNode }, Er
 
   render() {
     if (this.state.hasError) {
+      const isChunk = isChunkLoadError(this.state.message);
       return (
         <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex items-center justify-center p-6">
           <div className="max-w-md w-full rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-4">
-            <h1 className="text-lg font-bold">Unable to display view</h1>
+            <h1 className="text-lg font-bold">
+              {isChunk ? 'New version available' : 'Unable to display view'}
+            </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400 break-words">
-              {this.state.message}
+              {isChunk
+                ? 'A newer version of the app was deployed. Tap below to reload the latest files.'
+                : this.state.message}
             </p>
             <div className="space-y-2.5">
+              {isChunk ? (
+                <button
+                  type="button"
+                  onClick={() => void this.handleRecover()}
+                  className="w-full min-h-[44px] rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-sm font-semibold transition hover:opacity-90 cursor-pointer"
+                >
+                  Update &amp; Reload
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={this.handleReturnHome}
+                  className="w-full min-h-[44px] rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-sm font-semibold transition hover:opacity-90 cursor-pointer"
+                >
+                  Return to Home
+                </button>
+              )}
               <button
                 type="button"
-                onClick={this.handleReturnHome}
-                className="w-full min-h-[44px] rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-sm font-semibold transition hover:opacity-90"
+                onClick={() => void (isChunk ? this.handleReturnHome() : this.handleRecover())}
+                className="w-full min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold transition cursor-pointer"
               >
-                Return to Home
-              </button>
-              <button
-                type="button"
-                onClick={() => void this.handleRecover()}
-                className="w-full min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold transition"
-              >
-                Clear Cache &amp; Reload
+                {isChunk ? 'Return to Home' : 'Clear Cache & Reload'}
               </button>
             </div>
           </div>

@@ -148,6 +148,54 @@ export const CHAPTER_TYPE_ORDER: Record<MathChapter, readonly string[]> = {
     'Relative Speed: Opposite Direction & Meeting',
     'Walk & Ride / Ratios of Speed & Time',
   ],
+  'Boats and Streams': [
+    'Boat & Stream Speed Basics',
+    'Round-Trip & Total Time',
+    'Loaded vs. Empty / Ratio & Time Comparison',
+    'System of Upstream & Downstream Equations',
+    'Source Misplaced (LCM / Periodic Meeting)',
+  ],
+  'Problem on Trains': [
+    'Unit Conversion & Crossing a Pole/Man',
+    'Crossing a Platform or Bridge',
+    'Relative Speed: Moving Person or Train',
+    'Two Trains Meeting & Catch-Up',
+    'Speed Ratios & Multi-Part Journeys',
+    'Speed Change & Time Difference',
+  ],
+  Mixture: [
+    'Adding Water, Salt, Sugar or Acid',
+    'Evaporation & Concentration Change',
+    'Replacement & Successive Mixing',
+    'Alligation & Price Ratio',
+    'Mixing & Selling for Profit/Loss',
+    'Weight, Specific Gravity & Ratios',
+    'Source Misplaced (Discount / Successive %)',
+  ],
+  'Simple Interest': [
+    'Basic Interest, Principal, Rate & Time',
+    'Amount at Two Different Times',
+    'Doubling, Tripling & Fractional Growth',
+    'Split Investments & Blended Rates',
+    'Comparing Equal Interest & Combined Sums',
+    'Short-Term, Tax & Rate Change',
+  ],
+  'Compound Interest': [
+    'Annual Compound Amount & Interest',
+    'Semiannual & Monthly Compounding',
+    'Finding Time, Rate & Present Value',
+  ],
+  'Profit-Loss': [
+    'Basic Cost, Selling Price & Profit/Loss %',
+    'Price Difference (Loss to Profit Shift)',
+    'Marked Price, Discount & Commission',
+    'Quantity-Based (Cost vs. Selling of n Items)',
+    'Two Items, Ratios & Overall Gain/Loss',
+    'If Bought Cheaper & Sold Lower/Higher',
+    'Spoilage, Theft & Mixed Goods',
+    'Successive % Change & Markup/Markdown',
+    'Source Misplaced (Partnership)',
+  ],
 };
 
 function classifyNumberSystem(text: string): string {
@@ -358,6 +406,120 @@ function classifyTimeSpeedDistance(text: string): string {
   return 'Basic Speed, Time & Distance';
 }
 
+function classifyBoatsStreams(text: string): string {
+  if (/stadium|circular|252|মিলিত/i.test(text)) {
+    return 'Source Misplaced (LCM / Periodic Meeting)';
+  }
+  if (/10\s*km.*25\s*km|15\s*km.*50\s*km|40%/i.test(text)) {
+    return 'System of Upstream & Downstream Equations';
+  }
+  if (/twice as fast|empty|cargo|unloading|twice as long|দ্বিগুণ|মালামাল|খালি/i.test(text)) {
+    return 'Loaded vs. Empty / Ratio & Time Comparison';
+  }
+  if (/return|starting point|48|72|144|ফিরে\s*আস/i.test(text)) {
+    return 'Round-Trip & Total Time';
+  }
+  return 'Boat & Stream Speed Basics';
+}
+
+function classifyTrains(text: string): string {
+  if (/delayed|on time|takes 1 more hour|round-trip|ফেরার\s*পথে|দেরি|স্বাভাবিক/i.test(text)) {
+    return 'Speed Change & Time Difference';
+  }
+  if (/ratio of.*speed|বেগের\s*অনুপাত|travels for 1 hour|constant velocity|সমবেগে/i.test(text)) {
+    return 'Speed Ratios & Multi-Part Journeys';
+  }
+  if (/towards each other|same direction.*stations|from.*to.*at \d|cross each other|মিলিত|পরস্পরের\s*দিকে|কর্ণফুলী|মধুমতি|কমলাপুর/i.test(text)) {
+    return 'Two Trains Meeting & Catch-Up';
+  }
+  if (/jogger|passerby|running at \d|walking at \d|moving in opposite|বিপরীত\s*দিকে|একই\s*দিকে/i.test(text)) {
+    return 'Relative Speed: Moving Person or Train';
+  }
+  if (/platform|bridge|প্ল্যাটফর্ম|সেতু/i.test(text)) {
+    return 'Crossing a Platform or Bridge';
+  }
+  return 'Unit Conversion & Crossing a Pole/Man';
+}
+
+function classifyMixture(text: string): string {
+  if (/bookstore|listed price/i.test(text)) {
+    return 'Source Misplaced (Discount / Successive %)';
+  }
+  if (/replaced|replace|ফেলে\s*দিয়ে|প্রতিস্থাপন/i.test(text)) {
+    return 'Replacement & Successive Mixing';
+  }
+  if (/evaporat|বাষ্পীভূত/i.test(text)) {
+    return 'Evaporation & Concentration Change';
+  }
+  if (/profit|gain|selling|sold|লাভ|মুনাফা|বিক্রি|বিক্রয়/i.test(text)) {
+    return 'Mixing & Selling for Profit/Loss';
+  }
+  if (/times as heavy|gravel|cement|olive-oil|veg food|calories|peanut|ভারী|নুড়ি|নিরামিষ|অলিভ/i.test(text)) {
+    return 'Weight, Specific Gravity & Ratios';
+  }
+  if (/proportion|in what ratio|average cost|per pound|per kg.*cost|কি\s*অনুপাতে|কোন\s*অনুপাতে|গড়/i.test(text)) {
+    return 'Alligation & Price Ratio';
+  }
+  return 'Adding Water, Salt, Sugar or Acid';
+}
+
+function classifySimpleInterest(text: string): string {
+  if (/120-day|120\s*দিন|tax|levy|1 july|১\s*জুলাই|rate increases|2%\s*বাড়লে/i.test(text)) {
+    return 'Short-Term, Tax & Rate Change';
+  }
+  if (/split|part of|two accounts|two banks|additional|excess|অতিরিক্ত|দুটি\s*হিসাব|বাকি\s*অংশ|অপর\s*অংশ/i.test(text)) {
+    return 'Split Investments & Blended Rates';
+  }
+  if (/double|triple|4 times|7\/5|equal to the principal|equal the deposit|দ্বিগুণ|তিনগুণ|চারগুণ|এক-চতুর্থাংশ|আসলের\s*সমান/i.test(text)) {
+    return 'Doubling, Tripling & Fractional Growth';
+  }
+  if (/in \d+ years and.*in \d+ years|after 2 years.*3 more|3 years.*5 years|3 বছরে.*5 বছরে|2 বছরে.*3 বছর/i.test(text)) {
+    return 'Amount at Two Different Times';
+  }
+  if (/same interest|plus.*interest|equal sums|একত্রে|সমান\s*সুদ|সমপরিমাণ/i.test(text)) {
+    return 'Comparing Equal Interest & Combined Sums';
+  }
+  return 'Basic Interest, Principal, Rate & Time';
+}
+
+function classifyCompoundInterest(text: string): string {
+  if (/how many years|double|present|today|need to invest|কত\s*বছরে|দ্বিগুণ/i.test(text)) {
+    return 'Finding Time, Rate & Present Value';
+  }
+  if (/semiannually|monthly|অর্ধবার্ষিক|ষাণ্মাসিক|মাসিক/i.test(text)) {
+    return 'Semiannual & Monthly Compounding';
+  }
+  return 'Annual Compound Amount & Interest';
+}
+
+function classifyProfitLoss(text: string): string {
+  if (/invest.*22,000|বিনিয়োগ করে/i.test(text)) {
+    return 'Source Misplaced (Partnership)';
+  }
+  if (/bought.*cheaper|bought.*less|bought.*for 20%|কমে\s*কিনে/i.test(text)) {
+    return 'If Bought Cheaper & Sold Lower/Higher';
+  }
+  if (/spoil|stolen|damaged|discarded|unsold|নষ্ট|চুরি|অবিক্রীত/i.test(text)) {
+    return 'Spoilage, Theft & Mixed Goods';
+  }
+  if (/marked price|list price|tag price|discount|commission|printed price|asking price|ছাড়|কমিশন|লিখিত|ধার্যমূল্য|তালিকা/i.test(text)) {
+    return 'Marked Price, Discount & Commission';
+  }
+  if (/more.*would|higher.*would|বেশিতে\s*বিক্রি|বেশি\s*দামে\s*বিক্রি|5000\s*টাকার\s*বদলে/i.test(text)) {
+    return 'Price Difference (Loss to Profit Shift)';
+  }
+  if (/two tables|two lamps|two chairs|two bicycles|two computers|two items|50 red|part at 8%|1,000 kg|cost ratio|costs of p and q|দুটি\s*(?:টেবিল|বাতি|চেয়ার|সাইকেল|কম্পিউটার|পণ্যের)/i.test(text)) {
+    return 'Two Items, Ratios & Overall Gain/Loss';
+  }
+  if (/marked up.*then|rises 25%.*drops|rises 20%.*cut|successive|both manufacturer|20%\s*বাড়|25%\s*বাড়/i.test(text)) {
+    return 'Successive % Change & Markup/Markdown';
+  }
+  if (/(?:cost|selling)\s*(?:price)?\s*of\s*\d+|per\s*tk\.|lemons|bananas|mangoes|chocolates|chilies|pens\s*are\s*bought|টাকায়\s*\d+টি|\d+টি\s*(?:কলম|চেয়ার|পেন্সিল|শার্ট|লেবু|কমলা|বল)\s*(?:বিক্রি|ক্রয়|বিক্রয়)/i.test(text)) {
+    return 'Quantity-Based (Cost vs. Selling of n Items)';
+  }
+  return 'Basic Cost, Selling Price & Profit/Loss %';
+}
+
 export function classifyMathQuestionType(q: {
   chapter: MathChapter;
   questionType?: string;
@@ -391,6 +553,18 @@ export function classifyMathQuestionType(q: {
       return classifyPipes(combined);
     case 'Time, Speed and Distance':
       return classifyTimeSpeedDistance(combined);
+    case 'Boats and Streams':
+      return classifyBoatsStreams(combined);
+    case 'Problem on Trains':
+      return classifyTrains(combined);
+    case 'Mixture':
+      return classifyMixture(combined);
+    case 'Simple Interest':
+      return classifySimpleInterest(combined);
+    case 'Compound Interest':
+      return classifyCompoundInterest(combined);
+    case 'Profit-Loss':
+      return classifyProfitLoss(combined);
     default:
       return CHAPTER_TYPE_ORDER[q.chapter]?.[0] ?? 'General Problems';
   }

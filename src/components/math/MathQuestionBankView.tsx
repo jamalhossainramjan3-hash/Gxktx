@@ -9,8 +9,7 @@ import {
   X,
 } from 'lucide-react';
 import { useMath } from '../../context/MathContext';
-import { MATH_PDF_IMPORT_AUDIT } from '../../data/mathQuestionBank';
-import { classifyMathQuestionType, groupQuestionsByType } from '../../data/mathTypeClassifier';
+import { classifyMathQuestionType, groupQuestionsByType, MathTypeGroup } from '../../data/mathTypeClassifier';
 import { MATH_CHAPTERS, MathChapter, MathQuestion } from '../../types/math';
 import { dropNavLayers, popNavLayer, pushNavLayer } from '../../utils/navHistory';
 import { MathQuestionCard } from './MathQuestionCard';
@@ -47,6 +46,7 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
     mainQuestions,
     practiceQuestions,
     generatedQuestions,
+    auditSummary,
     state,
     getQuestionStats,
     toggleBookmark,
@@ -180,23 +180,35 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
     return [];
   }, [section, mainQuestions, practiceQuestions, generatedQuestions]);
 
-  const chapterDirectory = useMemo(() => {
+  const chapterGroupsMap = useMemo(() => {
     const byChapter = new Map<MathChapter, MathQuestion[]>();
     for (const item of baseList) {
       const list = byChapter.get(item.chapter);
       if (list) list.push(item);
       else byChapter.set(item.chapter, [item]);
     }
+    const groupsMap = new Map<MathChapter, MathTypeGroup[]>();
+    for (const meta of MATH_CHAPTERS) {
+      const list = byChapter.get(meta.id);
+      if (list && list.length > 0) {
+        groupsMap.set(meta.id, groupQuestionsByType(meta.id, list));
+      }
+    }
+    return groupsMap;
+  }, [baseList]);
+
+  const chapterDirectory = useMemo(() => {
     return MATH_CHAPTERS.map((meta) => {
-      const list = byChapter.get(meta.id) ?? [];
-      const typeGroups = list.length > 0 ? groupQuestionsByType(meta.id, list) : [];
+      const groups = chapterGroupsMap.get(meta.id) ?? [];
+      let questionCount = 0;
+      for (const g of groups) questionCount += g.questions.length;
       return {
         meta,
-        questionCount: list.length,
-        typeCount: typeGroups.length,
+        questionCount,
+        typeCount: groups.length,
       };
     }).filter((row) => row.questionCount > 0);
-  }, [baseList]);
+  }, [chapterGroupsMap]);
 
   const activeChapterMeta = useMemo(
     () =>
@@ -206,9 +218,8 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
 
   const chapterTypeGroups = useMemo(() => {
     if (!selectedChapter) return [];
-    const list = baseList.filter((q) => q.chapter === selectedChapter);
-    return groupQuestionsByType(selectedChapter, list);
-  }, [selectedChapter, baseList]);
+    return chapterGroupsMap.get(selectedChapter) ?? [];
+  }, [selectedChapter, chapterGroupsMap]);
 
   const activeTypeIndex = useMemo(() => {
     if (!selectedType) return -1;
@@ -222,27 +233,35 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
       ? chapterTypeGroups[activeTypeIndex + 1]
       : null;
 
+  const searchIndex = useMemo(() => {
+    const ordered: Array<{ item: MathQuestion; hay: string }> = [];
+    for (const meta of MATH_CHAPTERS) {
+      const groups = chapterGroupsMap.get(meta.id);
+      if (!groups) continue;
+      for (const tg of groups) {
+        for (const item of tg.questions) {
+          const typeLabel = item.questionType || classifyMathQuestionType(item);
+          const hay = `${item.originalNumber} ${item.questionEn || ''} ${item.questionBn || ''} ${item.examReference} ${item.examYear || ''} ${item.chapter} ${typeLabel}`
+            .toLowerCase()
+            .replace(/[–—−]/g, '-');
+          ordered.push({ item, hay });
+        }
+      }
+    }
+    return ordered;
+  }, [chapterGroupsMap]);
+
   const trimmedSearch = search.trim();
 
   const searchResults = useMemo(() => {
     if (!trimmedSearch || selectedChapter !== null) return [];
-    const normalize = (value: string) => value.toLowerCase().replace(/[–—−]/g, '-');
-    const q = normalize(trimmedSearch);
-    const matched = baseList.filter((item) => {
-      const typeLabel = classifyMathQuestionType(item);
-      const hay = normalize(`${item.originalNumber} ${item.questionEn || ''} ${item.questionBn || ''} ${item.examReference} ${item.examYear || ''} ${item.chapter} ${typeLabel}`);
-      return hay.includes(q);
-    });
-    const ordered: MathQuestion[] = [];
-    for (const meta of MATH_CHAPTERS) {
-      const list = matched.filter((m) => m.chapter === meta.id);
-      if (list.length === 0) continue;
-      for (const tg of groupQuestionsByType(meta.id, list)) {
-        ordered.push(...tg.questions);
-      }
+    const q = trimmedSearch.toLowerCase().replace(/[–—−]/g, '-');
+    const results: MathQuestion[] = [];
+    for (const entry of searchIndex) {
+      if (entry.hay.includes(q)) results.push(entry.item);
     }
-    return ordered;
-  }, [trimmedSearch, selectedChapter, baseList]);
+    return results;
+  }, [trimmedSearch, selectedChapter, searchIndex]);
 
   const stepBackOneLevel = useCallback(
     (fromPopstate: boolean): boolean => {
@@ -494,6 +513,13 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
 
   /* Dedicated Screen: PDF Import Audit */
   if (section === 'audit') {
+    if (!auditSummary) {
+      return (
+        <div className="py-16 flex items-center justify-center">
+          <div className="h-7 w-7 rounded-full border-2 border-emerald-600 border-t-transparent animate-spin" />
+        </div>
+      );
+    }
     return (
       <div key="bank-audit" className={`max-w-4xl mx-auto space-y-5 ${enterClass}`}>
         <button
@@ -520,31 +546,31 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
             <div className="rounded-xl bg-slate-50 dark:bg-slate-950/60 p-3.5">
               <div className="text-xs text-slate-500 dark:text-slate-400">Main Bank</div>
               <div className="mt-0.5 text-lg font-bold tabular-nums text-slate-900 dark:text-slate-100">
-                {MATH_PDF_IMPORT_AUDIT.actualMainCount}
+                {auditSummary.actualMainCount}
               </div>
             </div>
             <div className="rounded-xl bg-slate-50 dark:bg-slate-950/60 p-3.5">
               <div className="text-xs text-slate-500 dark:text-slate-400">Extra Questions</div>
               <div className="mt-0.5 text-lg font-bold tabular-nums text-slate-900 dark:text-slate-100">
-                {MATH_PDF_IMPORT_AUDIT.actualPracticeCount}
+                {auditSummary.actualPracticeCount}
               </div>
             </div>
             <div className="rounded-xl bg-slate-50 dark:bg-slate-950/60 p-3.5">
               <div className="text-xs text-slate-500 dark:text-slate-400">Total Imported</div>
               <div className="mt-0.5 text-lg font-bold tabular-nums text-emerald-700 dark:text-emerald-400">
-                {MATH_PDF_IMPORT_AUDIT.totalPdfQuestions}
+                {auditSummary.totalPdfQuestions}
               </div>
             </div>
             <div className="rounded-xl bg-slate-50 dark:bg-slate-950/60 p-3.5">
               <div className="text-xs text-slate-500 dark:text-slate-400">4-opt / 5-opt</div>
               <div className="mt-0.5 text-lg font-bold tabular-nums text-slate-900 dark:text-slate-100">
-                {MATH_PDF_IMPORT_AUDIT.fourOptionCount} / {MATH_PDF_IMPORT_AUDIT.fiveOptionCount}
+                {auditSummary.fourOptionCount} / {auditSummary.fiveOptionCount}
               </div>
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            {MATH_PDF_IMPORT_AUDIT.chapterCounts.map((ch) => (
+            {auditSummary.chapterCounts.map((ch) => (
               <div
                 key={ch.chapter}
                 className="rounded-xl border border-slate-200 dark:border-slate-800 px-3.5 py-2.5 flex items-center justify-between gap-2 text-xs sm:text-sm"
@@ -562,10 +588,10 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
 
           <div className="space-y-2">
             <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
-              Source Notes &amp; Corrections ({MATH_PDF_IMPORT_AUDIT.sourceDiscrepancyNotes.length})
+              Source Notes &amp; Corrections ({auditSummary.sourceDiscrepancyNotes.length})
             </h3>
             <div className="divide-y divide-slate-100 dark:divide-slate-800 border border-slate-200 dark:border-slate-800 rounded-xl">
-              {MATH_PDF_IMPORT_AUDIT.sourceDiscrepancyNotes.map((entry) => (
+              {auditSummary.sourceDiscrepancyNotes.map((entry) => (
                 <div key={entry.id} className="p-3 text-xs sm:text-sm flex items-start gap-2.5">
                   <AlertCircle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
                   <div>
@@ -579,14 +605,14 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
             </div>
           </div>
 
-          {MATH_PDF_IMPORT_AUDIT.duplicateClustersInSource.length > 0 && (
+          {auditSummary.duplicateClustersInSource.length > 0 && (
             <div className="space-y-2">
               <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
                 Duplicate Questions in Source (
-                {MATH_PDF_IMPORT_AUDIT.duplicateClustersInSource.length})
+                {auditSummary.duplicateClustersInSource.length})
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
-                {MATH_PDF_IMPORT_AUDIT.duplicateClustersInSource.map((cl, idx) => (
+                {auditSummary.duplicateClustersInSource.map((cl, idx) => (
                   <div
                     key={idx}
                     className="rounded-xl border border-slate-200 dark:border-slate-800 p-3 text-xs space-y-1"
@@ -965,7 +991,7 @@ export const MathQuestionBankView: React.FC<MathQuestionBankViewProps> = ({
                     PDF Import Audit
                   </div>
                   <div className="text-xs text-slate-500 dark:text-slate-400 tabular-nums mt-0.5">
-                    {MATH_PDF_IMPORT_AUDIT.sourceDiscrepancyNotes.length} notes &amp; corrections
+                    {auditSummary ? `${auditSummary.sourceDiscrepancyNotes.length} notes & corrections` : 'Source audit & counts'}
                   </div>
                 </div>
                 <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-amber-600 dark:group-hover:text-amber-400 shrink-0" />

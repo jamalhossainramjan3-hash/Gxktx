@@ -198,6 +198,12 @@
   font-family: "Noto Serif Bengali", "Noto Sans Bengali", Georgia, serif;
 }
 
+/* Smooth offscreen rendering skip for long question card lists */
+.iba-cv-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
+}
+
 .bornosathi-scope .font-mono-num {
   font-family: "Noto Sans Bengali", "IBM Plex Mono", ui-monospace, sans-serif;
 }

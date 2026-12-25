@@ -37,6 +37,7 @@ export const QuestionBankView: React.FC = () => {
   const [diffFilter, setDiffFilter] = useState<'all' | DifficultyLevel>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [pickedAnswers, setPickedAnswers] = useState<Record<string, number>>({});
+  const [visibleCount, setVisibleCount] = useState<number>(25);
   const [learningOption, setLearningOption] = useState<OptionInspectContext | null>(null);
 
   const activeSource = useMemo(
@@ -79,6 +80,7 @@ export const QuestionBankView: React.FC = () => {
     soundService.playClick();
     setQbankSection(sec);
     setYearFilter('all');
+    setVisibleCount(25);
   };
 
   const handleAnswer = (
@@ -281,7 +283,7 @@ export const QuestionBankView: React.FC = () => {
             No questions matched the selected filters.
           </div>
         ) : (
-          filtered.map((q) => {
+          filtered.slice(0, visibleCount).map((q) => {
             const chosen = pickedAnswers[q.id];
             const answered = chosen !== undefined;
             const isBookmarked =
@@ -294,7 +296,7 @@ export const QuestionBankView: React.FC = () => {
             return (
               <article
                 key={q.id}
-                className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4"
+                className="iba-cv-card rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="space-y-1">
@@ -413,6 +415,15 @@ export const QuestionBankView: React.FC = () => {
               </article>
             );
           })
+        )}
+        {filtered.length > visibleCount && (
+          <button
+            type="button"
+            onClick={() => setVisibleCount((c) => c + 25)}
+            className="w-full min-h-[44px] rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold text-slate-700 dark:text-slate-200 transition cursor-pointer"
+          >
+            Show {Math.min(25, filtered.length - visibleCount)} more ({visibleCount} of {filtered.length})
+          </button>
         )}
       </div>
 

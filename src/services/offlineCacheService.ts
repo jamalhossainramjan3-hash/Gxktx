@@ -7,7 +7,7 @@ export interface OfflineCacheStatus {
   quotaMB: number | null;
 }
 
-const DEV_CACHE_NAME = 'iba-dev-offline-v11';
+const DEV_CACHE_NAME = 'iba-dev-offline-v12';
 let swOfflineReady = false;
 let initialized = false;
 const listeners = new Set<() => void>();

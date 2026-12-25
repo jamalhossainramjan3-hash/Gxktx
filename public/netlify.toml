@@ -1,4 +1,10 @@
 [[redirects]]
+  from = "/assets/*"
+  to = "/__missing_asset"
+  status = 404
+  force = false
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
@@ -7,6 +13,16 @@
   for = "/*"
   [headers.values]
     Cross-Origin-Opener-Policy = "same-origin-allow-popups"
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
 
 [[headers]]
   for = "/manifest.webmanifest"

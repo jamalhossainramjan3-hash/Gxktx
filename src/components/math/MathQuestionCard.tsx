@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
   AlertCircle,
   Bookmark,
@@ -14,7 +14,7 @@ import {
   extractExamYearLabel,
   formatOptionLetter,
   splitSolutionSteps,
-} from '../../data/mathQuestionBank';
+} from '../../utils/mathFormat';
 import { MathQuestion, MathQuestionStats } from '../../types/math';
 
 interface MathQuestionCardProps {
@@ -32,7 +32,7 @@ interface MathQuestionCardProps {
   extraMeta?: React.ReactNode;
 }
 
-export const MathQuestionCard: React.FC<MathQuestionCardProps> = ({
+const MathQuestionCardBase: React.FC<MathQuestionCardProps> = ({
   question,
   stats,
   isBookmarked,
@@ -47,7 +47,10 @@ export const MathQuestionCard: React.FC<MathQuestionCardProps> = ({
   extraMeta,
 }) => {
   const [showSolution, setShowSolution] = useState(defaultShowSolution);
-  const steps = splitSolutionSteps(question.explanation);
+  const steps = useMemo(
+    () => (showSolution ? splitSolutionSteps(question.explanation) : []),
+    [showSolution, question.explanation]
+  );
   const hasEnglish = Boolean(question.questionEn && question.questionEn.trim().length > 0);
   const hasBangla = Boolean(question.questionBn && question.questionBn.trim().length > 0);
   const examYear = question.examYear || extractExamYearLabel(question.examReference);
@@ -59,13 +62,19 @@ export const MathQuestionCard: React.FC<MathQuestionCardProps> = ({
       : 'AI Generated';
 
   return (
-    <article className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 space-y-4">
+    <article className="iba-cv-card rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 space-y-4">
       {/* Header Row: Unboxed clean metadata + Action icons */}
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0 space-y-1">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 dark:text-slate-400">
-            <span className="font-bold text-slate-900 dark:text-slate-100 tabular-nums">
+            <span className="font-bold text-slate-900 dark:text-slate-100 tabular-nums inline-flex items-center gap-1">
               {question.originalNumber}
+              {question.hasStarMark && (
+                <Star
+                  className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400 fill-current shrink-0"
+                  aria-label="Starred in source PDF"
+                />
+              )}
             </span>
             {examYear && (
               <>
@@ -288,3 +297,5 @@ export const MathQuestionCard: React.FC<MathQuestionCardProps> = ({
     </article>
   );
 };
+
+export const MathQuestionCard = React.memo(MathQuestionCardBase);

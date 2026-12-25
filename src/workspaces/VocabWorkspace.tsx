@@ -1,8 +1,9 @@
-import React, { Suspense, lazy, useEffect } from 'react';
+import React, { Suspense, useEffect } from 'react';
 import { VocabProvider, useVocab } from '../context/VocabContext';
 import { AppView } from '../types';
 import { TopBar } from '../components/AppShell';
 import { ConfirmModal } from '../components/ConfirmModal';
+import { lazyRetry, safePrefetch } from '../utils/lazyRetry';
 
 const loadHomeView = () => import('../components/HomeView').then((m) => ({ default: m.HomeView }));
 const loadGroupsView = () => import('../components/GroupsView').then((m) => ({ default: m.GroupsView }));
@@ -18,19 +19,19 @@ const loadFlashcardsView = () => import('../components/FlashcardsView').then((m)
 const loadWordGamesView = () => import('../components/WordGamesView').then((m) => ({ default: m.WordGamesView }));
 const loadSettingsView = () => import('../components/SettingsView').then((m) => ({ default: m.SettingsView }));
 
-const HomeView = lazy(loadHomeView);
-const GroupsView = lazy(loadGroupsView);
-const WordDetailView = lazy(loadWordDetailView);
-const TodaysWordsView = lazy(loadTodaysWordsView);
-const PracticeView = lazy(loadPracticeView);
-const MockExamView = lazy(loadMockExamView);
-const QuestionBankView = lazy(loadQuestionBankView);
-const WeakWordsView = lazy(loadWeakWordsView);
-const BookmarksView = lazy(loadBookmarksView);
-const ProgressView = lazy(loadProgressView);
-const FlashcardsView = lazy(loadFlashcardsView);
-const WordGamesView = lazy(loadWordGamesView);
-const SettingsView = lazy(loadSettingsView);
+const HomeView = lazyRetry(loadHomeView);
+const GroupsView = lazyRetry(loadGroupsView);
+const WordDetailView = lazyRetry(loadWordDetailView);
+const TodaysWordsView = lazyRetry(loadTodaysWordsView);
+const PracticeView = lazyRetry(loadPracticeView);
+const MockExamView = lazyRetry(loadMockExamView);
+const QuestionBankView = lazyRetry(loadQuestionBankView);
+const WeakWordsView = lazyRetry(loadWeakWordsView);
+const BookmarksView = lazyRetry(loadBookmarksView);
+const ProgressView = lazyRetry(loadProgressView);
+const FlashcardsView = lazyRetry(loadFlashcardsView);
+const WordGamesView = lazyRetry(loadWordGamesView);
+const SettingsView = lazyRetry(loadSettingsView);
 
 const ViewFallback: React.FC = () => (
   <div className="py-16 flex items-center justify-center">
@@ -43,11 +44,11 @@ const VocabRouter: React.FC<{ onReturnToHub: () => void }> = ({ onReturnToHub })
 
   useEffect(() => {
     const warm = () => {
-      void loadGroupsView();
-      void loadTodaysWordsView();
-      void loadBookmarksView();
-      void loadProgressView();
-      void loadSettingsView();
+      safePrefetch(loadGroupsView);
+      safePrefetch(loadTodaysWordsView);
+      safePrefetch(loadBookmarksView);
+      safePrefetch(loadProgressView);
+      safePrefetch(loadSettingsView);
     };
     const ric = (
       window as unknown as {

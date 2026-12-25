@@ -8,10 +8,10 @@ import React, {
   useState,
 } from 'react';
 import {
-  ALL_PDF_MATH_QUESTIONS,
-  MATH_MAIN_QUESTIONS,
-  MATH_PRACTICE_QUESTIONS,
-} from '../data/mathQuestionBank';
+  getCachedMathBank,
+  MathBankPayload,
+  preloadMathBank,
+} from '../data/mathBankLoader';
 import { computeMathAnalytics, MathAnalyticsSnapshot } from '../services/mathAnalyticsService';
 import {
   applyMathOutcomeToState,
@@ -34,6 +34,7 @@ import { useAppPreferences } from './AppPreferencesContext';
 import { dropNavLayers, popNavLayer, pushNavLayer } from '../utils/navHistory';
 import {
   MathGeneratedQuestion,
+  MathImportAuditSummary,
   MathMockAttempt,
   MathMockPreset,
   MathPersistedState,
@@ -66,6 +67,8 @@ interface MathContextValue {
   generatedQuestions: MathGeneratedQuestion[];
   allQuestions: MathQuestion[];
   questionById: Map<string, MathQuestion>;
+  auditSummary: MathImportAuditSummary | null;
+  isBankLoading: boolean;
   analytics: MathAnalyticsSnapshot;
   activeView: MathView;
   navDirection: 'forward' | 'back' | 'fade';
@@ -111,6 +114,8 @@ interface MathContextValue {
   showNotice: (title: string, message: string) => Promise<void>;
 }
 
+const EMPTY_QUESTIONS: MathQuestion[] = [];
+
 const MathContext = createContext<MathContextValue | null>(null);
 
 export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: MathView }> = ({
@@ -119,6 +124,7 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
 }) => {
   const { updateHubSummary } = useAppPreferences();
   const [state, setState] = useState<MathPersistedState>(() => loadMathPersistedState());
+  const [bankData, setBankData] = useState<MathBankPayload | null>(() => getCachedMathBank());
   const [activeView, setActiveView] = useState<MathView>(initialView);
   const [navDirection, setNavDirection] = useState<'forward' | 'back' | 'fade'>('fade');
   const [history, setHistory] = useState<MathHistoryEntry[]>([]);
@@ -139,9 +145,18 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
     setCanGoBackSub(Boolean(handler && active));
   }, []);
 
-  // Hydrate from IndexedDB if localStorage was cleared + sync total backup restores
+  // Hydrate math question bank JSON + IndexedDB fallback + sync total backup restores
   useEffect(() => {
     let mounted = true;
+    if (!bankData) {
+      void preloadMathBank()
+        .then((payload) => {
+          if (mounted) setBankData(payload);
+        })
+        .catch(() => {
+          // Keep safe empty fallback if load fails unexpectedly
+        });
+    }
     const hasLocal = typeof window !== 'undefined' && Boolean(localStorage.getItem(MATH_STORAGE_KEY));
     if (!hasLocal) {
       void loadMathStateFromIndexedDB().then((idbState) => {
@@ -162,7 +177,7 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
       mounted = false;
       window.removeEventListener(BACKUP_UPDATED_EVENT, onBackupUpdated);
     };
-  }, []);
+  }, [bankData]);
 
   useEffect(() => {
     if (!didMountRef.current) {
@@ -187,9 +202,15 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
     };
   }, []);
 
+  const mainQuestions = bankData?.main ?? EMPTY_QUESTIONS;
+  const practiceQuestions = bankData?.practice ?? EMPTY_QUESTIONS;
+  const isBankLoading = bankData === null;
+  const auditSummary = bankData?.audit ?? null;
+
   const allQuestions = useMemo<MathQuestion[]>(() => {
-    return [...ALL_PDF_MATH_QUESTIONS, ...state.generatedQuestions];
-  }, [state.generatedQuestions]);
+    if (!bankData) return state.generatedQuestions;
+    return [...bankData.main, ...bankData.practice, ...state.generatedQuestions];
+  }, [bankData, state.generatedQuestions]);
 
   const questionById = useMemo(() => {
     const map = new Map<string, MathQuestion>();
@@ -200,11 +221,28 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
   }, [allQuestions]);
 
   const analytics = useMemo(
-    () => computeMathAnalytics(allQuestions, state),
-    [allQuestions, state]
+    () =>
+      computeMathAnalytics(allQuestions, {
+        ...state,
+        questionStats: state.questionStats,
+        wrongRevisions: state.wrongRevisions,
+        manualImportantIds: state.manualImportantIds,
+        bookmarkedIds: state.bookmarkedIds,
+        mockHistory: state.mockHistory,
+      }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [
+      allQuestions,
+      state.questionStats,
+      state.wrongRevisions,
+      state.manualImportantIds,
+      state.bookmarkedIds,
+      state.mockHistory,
+    ]
   );
 
   useEffect(() => {
+    if (isBankLoading) return;
     updateHubSummary({
       math: {
         totalQuestions: analytics.totalQuestions,
@@ -215,6 +253,7 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
       },
     });
   }, [
+    isBankLoading,
     analytics.totalQuestions,
     analytics.chapterRows.length,
     analytics.attemptedUniqueCount,
@@ -378,12 +417,18 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
     });
   }, []);
 
+  const bankDataRef = useRef<MathBankPayload | null>(bankData);
+  bankDataRef.current = bankData;
+
   const addGeneratedQuestions = useCallback(
     (items: MathGeneratedQuestion[]) => {
       let addedCount = 0;
       setState((prev) => {
         const sigs = new Set<string>();
-        for (const q of [...ALL_PDF_MATH_QUESTIONS, ...prev.generatedQuestions]) {
+        const pdfBase = bankDataRef.current
+          ? [...bankDataRef.current.main, ...bankDataRef.current.practice]
+          : [];
+        for (const q of [...pdfBase, ...prev.generatedQuestions]) {
           const s = normalizePromptSignature(q.questionEn || q.questionBn || '');
           if (s) sigs.add(s);
         }
@@ -485,45 +530,91 @@ export const MathProvider: React.FC<{ children: React.ReactNode; initialView?: M
     [dialogResolver]
   );
 
-  const value: MathContextValue = {
-    state,
-    mainQuestions: MATH_MAIN_QUESTIONS,
-    practiceQuestions: MATH_PRACTICE_QUESTIONS,
-    generatedQuestions: state.generatedQuestions,
-    allQuestions,
-    questionById,
-    analytics,
-    activeView,
-    navDirection,
-    canGoBack: history.length > 0 || canGoBackSub,
-    canGoBackSub,
-    registerSubBackHandler,
-    practicePreset,
-    mockPreset,
-    activeMockAttemptId,
-    setActiveMockAttemptId,
-    clearPracticePreset: () => setPracticePreset(null),
-    clearMockPreset: () => setMockPreset(null),
-    navigateTo,
-    goBack,
-    getQuestionStats: getStats,
-    recordAttempt,
-    saveMockAttempt,
-    toggleBookmark,
-    toggleManualImportant,
-    graduateWrongQuestion,
-    requeueWrongQuestion,
-    addGeneratedQuestions,
-    deleteGeneratedQuestion,
-    updateSettings,
-    exportBackup,
-    importBackup,
-    resetProgress,
-    dialog,
-    resolveDialog,
-    askConfirm,
-    showNotice,
-  };
+  const clearPracticePreset = useCallback(() => setPracticePreset(null), []);
+  const clearMockPreset = useCallback(() => setMockPreset(null), []);
+
+  const value = useMemo<MathContextValue>(
+    () => ({
+      state,
+      mainQuestions,
+      practiceQuestions,
+      generatedQuestions: state.generatedQuestions,
+      allQuestions,
+      questionById,
+      auditSummary,
+      isBankLoading,
+      analytics,
+      activeView,
+      navDirection,
+      canGoBack: history.length > 0 || canGoBackSub,
+      canGoBackSub,
+      registerSubBackHandler,
+      practicePreset,
+      mockPreset,
+      activeMockAttemptId,
+      setActiveMockAttemptId,
+      clearPracticePreset,
+      clearMockPreset,
+      navigateTo,
+      goBack,
+      getQuestionStats: getStats,
+      recordAttempt,
+      saveMockAttempt,
+      toggleBookmark,
+      toggleManualImportant,
+      graduateWrongQuestion,
+      requeueWrongQuestion,
+      addGeneratedQuestions,
+      deleteGeneratedQuestion,
+      updateSettings,
+      exportBackup,
+      importBackup,
+      resetProgress,
+      dialog,
+      resolveDialog,
+      askConfirm,
+      showNotice,
+    }),
+    [
+      state,
+      mainQuestions,
+      practiceQuestions,
+      allQuestions,
+      questionById,
+      auditSummary,
+      isBankLoading,
+      analytics,
+      activeView,
+      navDirection,
+      history.length,
+      canGoBackSub,
+      registerSubBackHandler,
+      practicePreset,
+      mockPreset,
+      activeMockAttemptId,
+      clearPracticePreset,
+      clearMockPreset,
+      navigateTo,
+      goBack,
+      getStats,
+      recordAttempt,
+      saveMockAttempt,
+      toggleBookmark,
+      toggleManualImportant,
+      graduateWrongQuestion,
+      requeueWrongQuestion,
+      addGeneratedQuestions,
+      deleteGeneratedQuestion,
+      updateSettings,
+      exportBackup,
+      importBackup,
+      resetProgress,
+      dialog,
+      resolveDialog,
+      askConfirm,
+      showNotice,
+    ]
+  );
 
   return <MathContext.Provider value={value}>{children}</MathContext.Provider>;
 };
